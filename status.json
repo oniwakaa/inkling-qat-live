@@ -1,0 +1,124 @@
+{
+  "updated_at": "2026-11-28T13:02:00.739920+00:00",
+  "state": "RUNNING",
+  "overall_pct": 8.56,
+  "current_stage": "2b. Cache Chunk 0",
+  "elapsed_str": "3h 38m",
+  "eta_left_str": "42h 50m",
+  "eta_finish_local": "Nov 30, 08:52 CET",
+  "gpu": {
+    "util_pct": 99,
+    "vram_used_gib": 81.5,
+    "vram_total_gib": 95.6,
+    "temp_c": 60,
+    "power_w": 396
+  },
+  "throughput_str": "2,368 tok/s",
+  "throughput_sub": "Teacher cache Chunk 0 (bs=2)",
+  "cu": {
+    "balance": 941.16,
+    "rate_hr": 11.2,
+    "est_run_total": 525
+  },
+  "matrix": [
+    {
+      "name": "1. HF Sync & Setup",
+      "status": "done",
+      "pct": 100.0,
+      "detail": "24/24 GPTQ layers + teacher ready"
+    },
+    {
+      "name": "2a. On-Policy Rollouts",
+      "status": "done",
+      "pct": 100.0,
+      "detail": "350 clean / 512 (47m)"
+    },
+    {
+      "name": "2b. Cache Chunk 0",
+      "status": "running",
+      "pct": 95.05080301540478,
+      "detail": "23.76/25M tok \u00b7 2,368 tok/s \u00b7 167.2m"
+    },
+    {
+      "name": "2b. Cache Chunk 1",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0 / 25M tok"
+    },
+    {
+      "name": "2b. Cache Chunk 2",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0 / 25M tok"
+    },
+    {
+      "name": "3. Train C1 L6..11",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/250 steps"
+    },
+    {
+      "name": "3. Train C1 L12..17",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/250 steps"
+    },
+    {
+      "name": "3. Train C2 L6..11",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/300 steps"
+    },
+    {
+      "name": "3. Train C2 L12..17",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/300 steps"
+    },
+    {
+      "name": "3. Train C3 L6..11",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/300 steps"
+    },
+    {
+      "name": "3. Train C3 L12..17",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/300 steps"
+    }
+  ],
+  "kl_history": [],
+  "scoreboard": [
+    {
+      "label": "Teacher (NVFP4+MXFP8)",
+      "direct": "17/20",
+      "code": "4/4",
+      "think": "6/7",
+      "closed": "6/7",
+      "tool": "2/2"
+    },
+    {
+      "label": "Base Ternary (t5_g64)",
+      "direct": "13/20",
+      "code": "1/4",
+      "think": "1/7",
+      "closed": "1/7",
+      "tool": "\u2014"
+    }
+  ],
+  "log_tail": [
+    "    [cache 0] 5250/6102 seqs (21.50M tok) | 2,361 tok/s | 151.8m",
+    "    [cache 0] 5300/6102 seqs (21.71M tok) | 2,362 tok/s | 153.2m",
+    "    [cache 0] 5350/6102 seqs (21.91M tok) | 2,362 tok/s | 154.6m",
+    "    [cache 0] 5400/6102 seqs (22.12M tok) | 2,363 tok/s | 156.0m",
+    "    [cache 0] 5450/6102 seqs (22.32M tok) | 2,364 tok/s | 157.4m",
+    "    [cache 0] 5500/6102 seqs (22.53M tok) | 2,364 tok/s | 158.8m",
+    "    [cache 0] 5550/6102 seqs (22.73M tok) | 2,365 tok/s | 160.2m",
+    "    [cache 0] 5600/6102 seqs (22.94M tok) | 2,366 tok/s | 161.6m",
+    "    [cache 0] 5650/6102 seqs (23.14M tok) | 2,366 tok/s | 163.0m",
+    "    [cache 0] 5700/6102 seqs (23.35M tok) | 2,367 tok/s | 164.4m",
+    "    [cache 0] 5750/6102 seqs (23.55M tok) | 2,367 tok/s | 165.8m",
+    "    [cache 0] 5800/6102 seqs (23.76M tok) | 2,368 tok/s | 167.2m"
+  ]
+}
