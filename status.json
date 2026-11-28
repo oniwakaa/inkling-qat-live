@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-28T17:15:13.687359+00:00",
+  "updated_at": "2026-11-28T17:25:15.639866+00:00",
   "state": "RUNNING",
-  "overall_pct": 6.86,
+  "overall_pct": 7.8,
   "current_stage": "3. Train C1 L6..9",
-  "elapsed_str": "2h 56m",
-  "eta_left_str": "32h 55m",
-  "eta_finish_local": "Nov 30, 03:10 CET",
+  "elapsed_str": "3h 06m",
+  "eta_left_str": "32h 32m",
+  "eta_finish_local": "Nov 30, 02:56 CET",
   "gpu": {
-    "util_pct": 99,
-    "vram_used_gib": 93.4,
+    "util_pct": 98,
+    "vram_used_gib": 93.7,
     "vram_total_gib": 95.6,
-    "temp_c": 65,
-    "power_w": 395
+    "temp_c": 63,
+    "power_w": 377
   },
-  "throughput_str": "497 tok/s",
+  "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c1_L6..9 (4 layers)",
   "cu": {
-    "balance": 906.28,
+    "balance": 904.43,
     "rate_hr": 11.2,
-    "est_run_total": 396
+    "est_run_total": 395
   },
   "matrix": [
     {
@@ -42,8 +42,8 @@
     {
       "name": "3. Train C1 L6..9",
       "status": "running",
-      "pct": 1.0,
-      "detail": "step 0001/100 \u00b7 KL 0.9836 \u00b7 497 tok/s \u00b7 89.5GB"
+      "pct": 10.0,
+      "detail": "step 0010/100 \u00b7 KL 0.7550 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C1 L10..13",
@@ -99,6 +99,11 @@
       "stage": "c1_L6..9",
       "step": 1,
       "kl": 0.9836
+    },
+    {
+      "stage": "c1_L6..9",
+      "step": 10,
+      "kl": 0.755
     }
   ],
   "scoreboard": [
@@ -120,7 +125,6 @@
     }
   ],
   "log_tail": [
-    "=== Loading Student (~5.8 GB VRAM: 4-Bit-Parity Non-Experts + Packed t5_g64 Experts) ===",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
     "  [student] installed pure-PyTorch seq_idx ShortConvolution fallback (causal_conv1d absent)",
     "  [grouped_mm parity] ok=True | max_diffs=[0.0, 0.00391, 0.0, 0.01551, 0.01368, 0.01556] | grad_cos=0.999999",
@@ -131,6 +135,7 @@
     "  [L08] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.1%)",
     "  [L09] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.2%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
-    "  [c1_L6..9] step 0001/100 | kl=0.9836 | gn=1.539 | lr=5.00e-05 | 497 tok/s | peak=89.5 GB"
+    "  [c1_L6..9] step 0001/100 | kl=0.9836 | gn=1.539 | lr=5.00e-05 | 497 tok/s | peak=89.5 GB",
+    "  [c1_L6..9] step 0010/100 | kl=0.7550 | gn=2.415 | lr=1.49e-04 | 498 tok/s | peak=97.8 GB"
   ]
 }
