@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<title>Inkling-2-Mini 1.6-Bit STE-QAT · Live Tracker</title>
+<style>
+  :root {
+    --bg: #0b0d12; --card: #131722; --card2: #191f2e; --border: #252d40;
+    --text: #e6ebf5; --muted: #8a95ad; --green: #22c55e; --blue: #3b82f6;
+    --amber: #f59e0b; --red: #ef4444; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+    padding: 14px; max-width: 780px; margin: 0 auto; line-height: 1.4;
+  }
+  .hdr { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 14px; }
+  h1 { font-size: 18px; font-weight: 700; letter-spacing: -0.02em; }
+  .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px;
+    border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.04em;
+    background: rgba(34,197,94,.14); color: var(--green); border: 1px solid rgba(34,197,94,.35);
+    white-space: nowrap;
+  }
+  .pill.warn { background: rgba(245,158,11,.14); color: var(--amber); border-color: rgba(245,158,11,.35); }
+  .pill.done { background: rgba(59,130,246,.14); color: var(--blue); border-color: rgba(59,130,246,.35); }
+  .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 14px; margin-bottom: 12px;
+  }
+  .card-title { font-size: 11px; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); font-weight: 700; margin-bottom: 10px; display: flex; justify-content: space-between; }
+  .hero-top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px; }
+  .pct { font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .stage-lbl { font-size: 13px; color: var(--blue); font-weight: 600; }
+  .bar-bg { height: 10px; background: #1e2536; border-radius: 999px; overflow: hidden; }
+  .bar-fg { height: 100%; background: linear-gradient(90deg, var(--blue), var(--green)); border-radius: 999px; transition: width .5s ease; }
+  .hero-meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+  .kv { background: var(--card2); border-radius: 8px; padding: 8px 10px; }
+  .kv .k { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .05em; }
+  .kv .v { font-size: 14px; font-weight: 700; margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+  .stat { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 12px; }
+  .stat .k { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; }
+  .stat .v { font-size: 20px; font-weight: 800; margin-top: 4px; font-variant-numeric: tabular-nums; }
+  .stat .s { font-size: 11px; color: var(--muted); margin-top: 2px; font-variant-numeric: tabular-nums; }
+  .matrix { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .matrix th { text-align: left; font-size: 10px; text-transform: uppercase; color: var(--muted); padding: 6px 6px; border-bottom: 1px solid var(--border); }
+  .matrix td { padding: 8px 6px; border-bottom: 1px solid rgba(37,45,64,.5); vertical-align: middle; font-variant-numeric: tabular-nums; }
+  .matrix tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; padding: 2px 7px; border-radius: 6px; font-size: 10px; font-weight: 700; text-transform: uppercase; }
+  .b-done { background: rgba(34,197,94,.16); color: var(--green); }
+  .b-run  { background: rgba(59,130,246,.2); color: #60a5fa; }
+  .b-pend { background: rgba(138,149,173,.14); color: var(--muted); }
+  .mbar { width: 68px; height: 6px; background: #1e2536; border-radius: 99px; overflow: hidden; display: inline-block; vertical-align: middle; margin-right: 6px; }
+  .mbar > i { display: block; height: 100%; background: var(--blue); border-radius: 99px; }
+  .b-done-bar > i { background: var(--green); }
+  .scores { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .scores th, .scores td { padding: 7px 6px; border-bottom: 1px solid rgba(37,45,64,.5); text-align: left; font-variant-numeric: tabular-nums; }
+  .scores th { font-size: 10px; text-transform: uppercase; color: var(--muted); }
+  .log {
+    background: #07090d; border: 1px solid var(--border); border-radius: 8px; padding: 10px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px;
+    color: #b7c3db; overflow-x: auto; white-space: pre; line-height: 1.45;
+  }
+  .spark { width: 100%; height: 84px; display: block; }
+  .foot { text-align: center; font-size: 11px; color: var(--muted); margin-top: 10px; }
+</style>
+</head>
+<body>
+  <div class="hdr">
+    <div>
+      <h1>Inkling-2-Mini 1.6-Bit STE-QAT</h1>
+      <div class="sub">26.4B Looped MoE → 6.28 GiB Ternary · RTX PRO 6000 96 GB</div>
+    </div>
+    <div id="statusPill" class="pill"><span class="dot"></span><span id="statusTxt">LOADING</span></div>
+  </div>
+
+  <div class="card">
+    <div class="hero-top">
+      <div class="pct" id="overallPct">—%</div>
+      <div class="stage-lbl" id="currentStage">Syncing…</div>
+    </div>
+    <div class="bar-bg"><div class="bar-fg" id="overallBar" style="width:0%"></div></div>
+    <div class="hero-meta">
+      <div class="kv"><div class="k">Elapsed</div><div class="v" id="elapsed">—</div></div>
+      <div class="kv"><div class="k">ETA Left</div><div class="v" id="etaLeft">—</div></div>
+      <div class="kv"><div class="k">Est. Finish</div><div class="v" id="etaFinish">—</div></div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="stat">
+      <div class="k">GPU Utilization</div>
+      <div class="v" id="gpuUtil">—</div>
+      <div class="s" id="gpuPower">—</div>
+    </div>
+    <div class="stat">
+      <div class="k">VRAM Usage</div>
+      <div class="v" id="vram">—</div>
+      <div class="s" id="vramFree">—</div>
+    </div>
+    <div class="stat">
+      <div class="k">Throughput</div>
+      <div class="v" id="tps">—</div>
+      <div class="s" id="tpsSub">—</div>
+    </div>
+    <div class="stat">
+      <div class="k">Compute Units</div>
+      <div class="v" id="cusLeft">—</div>
+      <div class="s" id="cusMeta">—</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><span>Pipeline Completion Matrix</span><span id="matrixSummary"></span></div>
+    <table class="matrix">
+      <thead><tr><th>Stage</th><th>Status</th><th>Progress</th><th>Metric / Detail</th></tr></thead>
+      <tbody id="matrixBody"></tbody>
+    </table>
+  </div>
+
+  <div class="card" id="klCard" style="display:none">
+    <div class="card-title"><span>Training KL Divergence Curve</span><span id="klRange"></span></div>
+    <svg id="klSvg" class="spark" viewBox="0 0 400 84" preserveAspectRatio="none"></svg>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><span>31-Task Capability Scoreboard</span><span>Target: ≥16/20 · ≥5/7 · 2/2</span></div>
+    <table class="scores">
+      <thead><tr><th>Checkpoint</th><th>Direct</th><th>Code</th><th>Think</th><th>Closed</th><th>Tool</th></tr></thead>
+      <tbody id="scoresBody"></tbody>
+    </table>
+  </div>
+
+  <div class="card">
+    <div class="card-title"><span>Live Log Tail</span><span id="updatedAt">—</span></div>
+    <div class="log" id="logTail">Loading…</div>
+  </div>
+
+  <div class="foot">Auto-refreshes every 60s · Telemetry synced from Colab G4 every 10m</div>
+
+<script>
+const $ = id => document.getElementById(id);
+function fmtRel(iso) {
+  const s = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 1000));
+  if (s < 60) return `${s}s ago`;
+  if (s < 3600) return `${Math.floor(s/60)}m ago`;
+  return `${(s/3600).toFixed(1)}h ago`;
+}
+function renderKL(pts) {
+  if (!pts || pts.length < 2) { $('klCard').style.display = 'none'; return; }
+  $('klCard').style.display = '';
+  const ys = pts.map(p => p.kl), mn = Math.min(...ys), mx = Math.max(...ys), span = Math.max(mx - mn, 1e-4);
+  $('klRange').textContent = `${ys[0].toFixed(3)} → ${ys[ys.length-1].toFixed(3)} (min ${mn.toFixed(3)})`;
+  const poly = pts.map((p, i) => `${(i/(pts.length-1))*396+2},${78 - ((p.kl-mn)/span)*70}`).join(' ');
+  $('klSvg').innerHTML = `<polyline fill="none" stroke="#22c55e" stroke-width="2.2" points="${poly}" />`;
+}
+async function refresh() {
+  try {
+    const r = await fetch(`./status.json?t=${Date.now()}`, {cache: 'no-store'});
+    const d = await r.json();
+    const pill = $('statusPill');
+    pill.className = 'pill ' + (d.state === 'DONE' ? 'done' : d.state === 'RUNNING' ? '' : 'warn');
+    $('statusTxt').textContent = d.state;
+    $('overallPct').textContent = `${d.overall_pct.toFixed(1)}%`;
+    $('overallBar').style.width = `${Math.min(100, d.overall_pct)}%`;
+    $('currentStage').textContent = d.current_stage;
+    $('elapsed').textContent = d.elapsed_str;
+    $('etaLeft').textContent = d.eta_left_str;
+    $('etaFinish').textContent = d.eta_finish_local;
+    $('gpuUtil').textContent = `${d.gpu.util_pct}%`;
+    $('gpuPower').textContent = `${d.gpu.power_w} W · ${d.gpu.temp_c}°C`;
+    $('vram').textContent = `${d.gpu.vram_used_gib} / ${d.gpu.vram_total_gib} GiB`;
+    $('vramFree').textContent = `${(d.gpu.vram_total_gib - d.gpu.vram_used_gib).toFixed(1)} GiB headroom`;
+    $('tps').textContent = d.throughput_str;
+    $('tpsSub').textContent = d.throughput_sub;
+    $('cusLeft').textContent = `${d.cu.balance.toFixed(1)} CUs`;
+    $('cusMeta').textContent = `Burn ${d.cu.rate_hr}/hr · ~${d.cu.est_run_total} est total`;
+
+    const doneCnt = d.matrix.filter(x => x.status === 'done').length;
+    $('matrixSummary').textContent = `${doneCnt}/${d.matrix.length} done`;
+    $('matrixBody').innerHTML = d.matrix.map(m => {
+      const bc = m.status === 'done' ? 'b-done' : m.status === 'running' ? 'b-run' : 'b-pend';
+      const barCls = m.status === 'done' ? 'mbar b-done-bar' : 'mbar';
+      return `<tr>
+        <td><b>${m.name}</b></td>
+        <td><span class="badge ${bc}">${m.status}</span></td>
+        <td><span class="${barCls}"><i style="width:${m.pct}%"></i></span>${m.pct.toFixed(0)}%</td>
+        <td style="color:var(--muted)">${m.detail}</td>
+      </tr>`;
+    }).join('');
+
+    $('scoresBody').innerHTML = d.scoreboard.map(s => `<tr>
+      <td><b>${s.label}</b></td><td>${s.direct}</td><td>${s.code}</td><td>${s.think}</td><td>${s.closed}</td><td>${s.tool}</td>
+    </tr>`).join('');
+
+    renderKL(d.kl_history);
+    $('logTail').textContent = (d.log_tail || []).join('\n');
+    $('updatedAt').textContent = `Updated ${fmtRel(d.updated_at)}`;
+  } catch (e) {
+    $('statusTxt').textContent = 'OFFLINE';
+    $('statusPill').className = 'pill warn';
+  }
+}
+refresh();
+setInterval(refresh, 60000);
+</script>
+</body>
+</html>
