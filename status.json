@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T16:25:19.290850+00:00",
+  "updated_at": "2026-11-28T16:35:09.159413+00:00",
   "state": "RUNNING",
-  "overall_pct": 6.94,
+  "overall_pct": 7.48,
   "current_stage": "2b. Cache Chunk 0",
-  "elapsed_str": "2h 06m",
-  "eta_left_str": "28h 39m",
+  "elapsed_str": "2h 16m",
+  "eta_left_str": "28h 29m",
   "eta_finish_local": "Nov 29, 22:04 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 68.1,
     "vram_total_gib": 95.6,
-    "temp_c": 64,
-    "power_w": 399
+    "temp_c": 65,
+    "power_w": 404
   },
-  "throughput_str": "2,382 tok/s",
+  "throughput_str": "2,386 tok/s",
   "throughput_sub": "Teacher cache Chunk 0 (bs=2)",
   "cu": {
-    "balance": 915.59,
+    "balance": 913.77,
     "rate_hr": 11.2,
     "est_run_total": 345
   },
@@ -36,8 +36,8 @@
     {
       "name": "2b. Cache Chunk 0",
       "status": "running",
-      "pct": 89.10282671036461,
-      "detail": "17.82/20.00M tok \u00b7 2,382 tok/s \u00b7 124.6m"
+      "pct": 96.2720196640721,
+      "detail": "19.25/20.00M tok \u00b7 2,386 tok/s \u00b7 134.5m"
     },
     {
       "name": "3. Train C1 L6..11",
@@ -96,17 +96,17 @@
     }
   ],
   "log_tail": [
-    "    [cache 0] 3800/4882 seqs (15.56M tok) | 2,375 tok/s | 109.2m",
-    "    [cache 0] 3850/4882 seqs (15.77M tok) | 2,376 tok/s | 110.6m",
-    "    [cache 0] 3900/4882 seqs (15.97M tok) | 2,376 tok/s | 112.0m",
-    "    [cache 0] 3950/4882 seqs (16.18M tok) | 2,377 tok/s | 113.4m",
-    "    [cache 0] 4000/4882 seqs (16.38M tok) | 2,378 tok/s | 114.8m",
-    "    [cache 0] 4050/4882 seqs (16.59M tok) | 2,379 tok/s | 116.2m",
-    "    [cache 0] 4100/4882 seqs (16.79M tok) | 2,379 tok/s | 117.6m",
     "    [cache 0] 4150/4882 seqs (17.00M tok) | 2,380 tok/s | 119.0m",
     "    [cache 0] 4200/4882 seqs (17.20M tok) | 2,381 tok/s | 120.4m",
     "    [cache 0] 4250/4882 seqs (17.41M tok) | 2,381 tok/s | 121.8m",
     "    [cache 0] 4300/4882 seqs (17.61M tok) | 2,382 tok/s | 123.2m",
-    "    [cache 0] 4350/4882 seqs (17.82M tok) | 2,382 tok/s | 124.6m"
+    "    [cache 0] 4350/4882 seqs (17.82M tok) | 2,382 tok/s | 124.6m",
+    "    [cache 0] 4400/4882 seqs (18.02M tok) | 2,383 tok/s | 126.0m",
+    "    [cache 0] 4450/4882 seqs (18.23M tok) | 2,384 tok/s | 127.4m",
+    "    [cache 0] 4500/4882 seqs (18.43M tok) | 2,384 tok/s | 128.9m",
+    "    [cache 0] 4550/4882 seqs (18.64M tok) | 2,385 tok/s | 130.3m",
+    "    [cache 0] 4600/4882 seqs (18.84M tok) | 2,385 tok/s | 131.7m",
+    "    [cache 0] 4650/4882 seqs (19.05M tok) | 2,386 tok/s | 133.1m",
+    "    [cache 0] 4700/4882 seqs (19.25M tok) | 2,386 tok/s | 134.5m"
   ]
 }
