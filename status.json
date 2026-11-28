@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-28T14:35:09.237588+00:00",
+  "updated_at": "2026-11-28T14:45:15.753027+00:00",
   "state": "RUNNING",
-  "overall_pct": 0.94,
+  "overall_pct": 1.47,
   "current_stage": "2b. Cache Chunk 0",
-  "elapsed_str": "16m",
-  "eta_left_str": "31h 01m",
-  "eta_finish_local": "Nov 29, 22:35 CET",
+  "elapsed_str": "26m",
+  "eta_left_str": "30h 35m",
+  "eta_finish_local": "Nov 29, 22:20 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 68.1,
     "vram_total_gib": 95.6,
-    "temp_c": 62,
-    "power_w": 398
+    "temp_c": 67,
+    "power_w": 404
   },
-  "throughput_str": "1,955 tok/s",
+  "throughput_str": "2,154 tok/s",
   "throughput_sub": "Teacher cache Chunk 0 (bs=2)",
   "cu": {
-    "balance": 936.12,
+    "balance": 934.25,
     "rate_hr": 11.2,
-    "est_run_total": 351
+    "est_run_total": 348
   },
   "matrix": [
     {
@@ -36,8 +36,8 @@
     {
       "name": "2b. Cache Chunk 0",
       "status": "running",
-      "pct": 8.193363375665712,
-      "detail": "1.64/20.00M tok \u00b7 1,955 tok/s \u00b7 14.0m"
+      "pct": 15.362556329373207,
+      "detail": "3.07/20.00M tok \u00b7 2,154 tok/s \u00b7 23.8m"
     },
     {
       "name": "3. Train C1 L6..11",
@@ -96,17 +96,17 @@
     }
   ],
   "log_tail": [
-    "  [data] connected chat: allenai/tulu-3-sft-mixture (train)",
-    "  [data] connected chat: HuggingFaceTB/smoltalk (train)",
-    "  [data] connected long_doc: zai-org/LongAlign-10k (train)",
-    "  [data] connected web: HuggingFaceFW/fineweb-edu (train)",
-    "    [cache 0] 50/4882 seqs (0.20M tok) | 817 tok/s | 4.2m",
-    "    [cache 0] 100/4882 seqs (0.41M tok) | 1,223 tok/s | 5.6m",
-    "    [cache 0] 150/4882 seqs (0.61M tok) | 1,467 tok/s | 7.0m",
     "    [cache 0] 200/4882 seqs (0.82M tok) | 1,630 tok/s | 8.4m",
     "    [cache 0] 250/4882 seqs (1.02M tok) | 1,746 tok/s | 9.8m",
     "    [cache 0] 300/4882 seqs (1.23M tok) | 1,833 tok/s | 11.2m",
     "    [cache 0] 350/4882 seqs (1.43M tok) | 1,901 tok/s | 12.6m",
-    "    [cache 0] 400/4882 seqs (1.64M tok) | 1,955 tok/s | 14.0m"
+    "    [cache 0] 400/4882 seqs (1.64M tok) | 1,955 tok/s | 14.0m",
+    "    [cache 0] 450/4882 seqs (1.84M tok) | 1,999 tok/s | 15.4m",
+    "    [cache 0] 500/4882 seqs (2.05M tok) | 2,036 tok/s | 16.8m",
+    "    [cache 0] 550/4882 seqs (2.25M tok) | 2,067 tok/s | 18.2m",
+    "    [cache 0] 600/4882 seqs (2.46M tok) | 2,093 tok/s | 19.6m",
+    "    [cache 0] 650/4882 seqs (2.66M tok) | 2,117 tok/s | 21.0m",
+    "    [cache 0] 700/4882 seqs (2.87M tok) | 2,137 tok/s | 22.4m",
+    "    [cache 0] 750/4882 seqs (3.07M tok) | 2,154 tok/s | 23.8m"
   ]
 }
