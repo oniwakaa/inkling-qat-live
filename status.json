@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-28T14:21:18.320930+00:00",
+  "updated_at": "2026-11-28T14:25:10.532250+00:00",
   "state": "RUNNING",
-  "overall_pct": 0.19,
-  "current_stage": "Starting\u2026",
-  "elapsed_str": "2m",
-  "eta_left_str": "30h 45m",
-  "eta_finish_local": "Nov 29, 22:06 CET",
+  "overall_pct": 0.37,
+  "current_stage": "2b. Cache Chunk 0",
+  "elapsed_str": "6m",
+  "eta_left_str": "35h 08m",
+  "eta_finish_local": "Nov 30, 02:32 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 54.6,
+    "util_pct": 99,
+    "vram_used_gib": 68.1,
     "vram_total_gib": 95.6,
-    "temp_c": 36,
-    "power_w": 87
+    "temp_c": 62,
+    "power_w": 396
   },
-  "throughput_str": "\u2014",
-  "throughput_sub": "warming up",
+  "throughput_str": "817 tok/s",
+  "throughput_sub": "Teacher cache Chunk 0 (bs=2)",
   "cu": {
-    "balance": 938.94,
+    "balance": 938.0,
     "rate_hr": 11.2,
-    "est_run_total": 345
+    "est_run_total": 395
   },
   "matrix": [
     {
@@ -35,9 +35,9 @@
     },
     {
       "name": "2b. Cache Chunk 0",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "0 / 20.00M tok"
+      "status": "running",
+      "pct": 1.024170421958214,
+      "detail": "0.20/20.00M tok \u00b7 817 tok/s \u00b7 4.2m"
     },
     {
       "name": "3. Train C1 L6..11",
@@ -96,17 +96,17 @@
     }
   ],
   "log_tail": [
-    "  [teacher] installed pure-PyTorch seq_idx ShortConvolution fallback (causal_conv1d absent)",
-    "  Teacher loaded on CUDA (52.19 GB VRAM)",
-    "  [on-policy] loaded 350 cached teacher rollouts",
-    "  [cache chunk 0] 4882 x 4096 = 20.00M tok -> /content/inkling_qat_work/teacher_cache/chunk_00",
-    "  [data] connected think_general: open-thoughts/OpenThoughts3-1.2M (train)",
-    "  [data] connected think_code: nvidia/OpenCodeReasoning (split_0)",
     "  [data] connected think_math: nvidia/OpenMathReasoning (cot)",
     "  [data] connected think_math: open-r1/OpenR1-Math-220k (train)",
     "  [data] connected native_tool_think: nvidia/Nemotron-Post-Training-Dataset-v1 (tool_calling)",
     "  [data] connected direct_code: ise-uiuc/Magicoder-OSS-Instruct-75K (train)",
     "  [data] connected direct_code: nvidia/Nemotron-Post-Training-Dataset-v1 (code)",
-    "  [data] connected json_biz: NousResearch/Hermes-3-Dataset (train)"
+    "  [data] connected json_biz: NousResearch/Hermes-3-Dataset (train)",
+    "  [data] WARN skipped nvidia/Nemotron-Post-Training-Dataset-v1 ()",
+    "  [data] connected chat: allenai/tulu-3-sft-mixture (train)",
+    "  [data] connected chat: HuggingFaceTB/smoltalk (train)",
+    "  [data] connected long_doc: zai-org/LongAlign-10k (train)",
+    "  [data] connected web: HuggingFaceFW/fineweb-edu (train)",
+    "    [cache 0] 50/4882 seqs (0.20M tok) | 817 tok/s | 4.2m"
   ]
 }
