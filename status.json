@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T18:35:16.101283+00:00",
+  "updated_at": "2026-11-28T18:45:16.757883+00:00",
   "state": "RUNNING",
-  "overall_pct": 10.91,
+  "overall_pct": 11.94,
   "current_stage": "3. Train C1 L6..9",
-  "elapsed_str": "4h 16m",
-  "eta_left_str": "31h 26m",
-  "eta_finish_local": "Nov 30, 03:01 CET",
+  "elapsed_str": "4h 26m",
+  "eta_left_str": "31h 04m",
+  "eta_finish_local": "Nov 30, 02:49 CET",
   "gpu": {
-    "util_pct": 98,
+    "util_pct": 99,
     "vram_used_gib": 93.7,
     "vram_total_gib": 95.6,
-    "temp_c": 66,
-    "power_w": 372
+    "temp_c": 62,
+    "power_w": 383
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c1_L6..9 (4 layers)",
   "cu": {
-    "balance": 891.37,
+    "balance": 889.48,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -42,8 +42,8 @@
     {
       "name": "3. Train C1 L6..9",
       "status": "running",
-      "pct": 40.0,
-      "detail": "step 0040/100 \u00b7 KL 0.4358 \u00b7 498 tok/s \u00b7 97.8GB"
+      "pct": 50.0,
+      "detail": "step 0050/100 \u00b7 KL 0.4103 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C1 L10..13",
@@ -119,6 +119,11 @@
       "stage": "c1_L6..9",
       "step": 40,
       "kl": 0.4358
+    },
+    {
+      "stage": "c1_L6..9",
+      "step": 50,
+      "kl": 0.4103
     }
   ],
   "scoreboard": [
@@ -140,8 +145,6 @@
     }
   ],
   "log_tail": [
-    "  [schedule] stages=[[6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]] | cycles=3 | masters=/content/inkling_qat_work/fp32_masters",
-    "=== STAGE c1_L6..9: Unfreezing [6, 7, 8, 9] (4.08B STE params, 100 steps) ===",
     "  [L06] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.5%)",
     "  [L07] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.1%)",
     "  [L08] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.1%)",
@@ -151,6 +154,8 @@
     "  [c1_L6..9] step 0010/100 | kl=0.7550 | gn=2.415 | lr=1.49e-04 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0020/100 | kl=0.4409 | gn=0.848 | lr=1.41e-04 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0030/100 | kl=0.4375 | gn=2.501 | lr=1.27e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L6..9] step 0040/100 | kl=0.4358 | gn=1.208 | lr=1.09e-04 | 498 tok/s | peak=97.8 GB"
+    "  [c1_L6..9] step 0040/100 | kl=0.4358 | gn=1.208 | lr=1.09e-04 | 498 tok/s | peak=97.8 GB",
+    "  [c1_L6..9] step 0050/100 | kl=0.4103 | gn=0.336 | lr=8.80e-05 | 498 tok/s | peak=97.8 GB",
+    "  [c1_L6..9] checkpointed packed layers [6, 7, 8, 9] -> /content/qat_out/layers_t5_g64"
   ]
 }
