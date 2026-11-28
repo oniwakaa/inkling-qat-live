@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T22:55:09.361667+00:00",
+  "updated_at": "2026-11-28T23:05:10.098792+00:00",
   "state": "RUNNING",
   "overall_pct": 23.33,
   "current_stage": "3. Train C1 L10..13",
-  "elapsed_str": "8h 36m",
+  "elapsed_str": "8h 46m",
   "eta_left_str": "27h 06m",
-  "eta_finish_local": "Nov 30, 03:01 CET",
+  "eta_finish_local": "Nov 30, 03:11 CET",
   "gpu": {
-    "util_pct": 98,
+    "util_pct": 99,
     "vram_used_gib": 93.8,
     "vram_total_gib": 95.6,
-    "temp_c": 67,
-    "power_w": 385
+    "temp_c": 65,
+    "power_w": 383
   },
   "throughput_str": "497 tok/s",
   "throughput_sub": "STE-QAT c1_L10..13 (4 layers)",
   "cu": {
-    "balance": 842.82,
+    "balance": 840.94,
     "rate_hr": 11.2,
     "est_run_total": 396
   },
