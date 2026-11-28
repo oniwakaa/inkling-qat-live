@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T20:25:11.282624+00:00",
+  "updated_at": "2026-11-28T20:35:10.679597+00:00",
   "state": "RUNNING",
-  "overall_pct": 16.09,
+  "overall_pct": 17.12,
   "current_stage": "3. Train C1 L6..9",
-  "elapsed_str": "6h 06m",
-  "eta_left_str": "29h 36m",
-  "eta_finish_local": "Nov 30, 03:01 CET",
+  "elapsed_str": "6h 16m",
+  "eta_left_str": "29h 14m",
+  "eta_finish_local": "Nov 30, 02:49 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 94.0,
+    "util_pct": 0,
+    "vram_used_gib": 55.7,
     "vram_total_gib": 95.6,
-    "temp_c": 65,
-    "power_w": 383
+    "temp_c": 44,
+    "power_w": 86
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c1_L6..9 (4 layers)",
   "cu": {
-    "balance": 870.84,
+    "balance": 868.96,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -42,8 +42,8 @@
     {
       "name": "3. Train C1 L6..9",
       "status": "running",
-      "pct": 90.0,
-      "detail": "step 0090/100 \u00b7 KL 0.3858 \u00b7 498 tok/s \u00b7 97.8GB"
+      "pct": 100.0,
+      "detail": "step 0100/100 \u00b7 KL 0.4288 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C1 L10..13",
@@ -144,6 +144,11 @@
       "stage": "c1_L6..9",
       "step": 90,
       "kl": 0.3858
+    },
+    {
+      "stage": "c1_L6..9",
+      "step": 100,
+      "kl": 0.4288
     }
   ],
   "scoreboard": [
@@ -165,7 +170,6 @@
     }
   ],
   "log_tail": [
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
     "  [c1_L6..9] step 0001/100 | kl=0.9836 | gn=1.539 | lr=5.00e-05 | 497 tok/s | peak=89.5 GB",
     "  [c1_L6..9] step 0010/100 | kl=0.7550 | gn=2.415 | lr=1.49e-04 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0020/100 | kl=0.4409 | gn=0.848 | lr=1.41e-04 | 498 tok/s | peak=97.8 GB",
@@ -176,6 +180,7 @@
     "  [c1_L6..9] step 0060/100 | kl=0.5392 | gn=2.280 | lr=6.63e-05 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0070/100 | kl=0.3231 | gn=0.191 | lr=4.63e-05 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0080/100 | kl=0.3558 | gn=0.367 | lr=3.00e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L6..9] step 0090/100 | kl=0.3858 | gn=0.571 | lr=1.92e-05 | 498 tok/s | peak=97.8 GB"
+    "  [c1_L6..9] step 0090/100 | kl=0.3858 | gn=0.571 | lr=1.92e-05 | 498 tok/s | peak=97.8 GB",
+    "  [c1_L6..9] step 0100/100 | kl=0.4288 | gn=1.028 | lr=1.50e-05 | 498 tok/s | peak=97.8 GB"
   ]
 }
