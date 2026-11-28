@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-28T13:17:39.360385+00:00",
-  "state": "STOPPED",
+  "updated_at": "2026-11-28T14:19:06.040883+00:00",
+  "state": "RUNNING",
   "overall_pct": 0.08,
   "current_stage": "1. HF Sync & Setup",
   "elapsed_str": "0m",
   "eta_left_str": "30h 47m",
-  "eta_finish_local": "Nov 29, 21:04 CET",
+  "eta_finish_local": "Nov 29, 22:06 CET",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
     "vram_total_gib": 95.6,
-    "temp_c": 0,
-    "power_w": 0
+    "temp_c": 31,
+    "power_w": 32
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
     "balance": 939.31,
-    "rate_hr": 0.0,
+    "rate_hr": 11.2,
     "est_run_total": 345
   },
   "matrix": [
@@ -95,5 +95,14 @@
       "tool": "\u2014"
     }
   ],
-  "log_tail": []
+  "log_tail": [
+    "  [gpu] NVIDIA RTX PRO 6000 Blackwell Server Edition (102.0 GB VRAM)",
+    "=== HF Sync Down from oniwaka/inkling-2-mini-t5-g64-qat-staging ===",
+    "Fetching 27 files:   0%|          | 0/27 [00:00<?, ?it/s]",
+    "Fetching 27 files:   4%|\u258e         | 1/27 [00:00<00:03,  7.07it/s]",
+    "Fetching 27 files:   7%|\u258b         | 2/27 [00:02<00:36,  1.45s/it]",
+    "Fetching 27 files:  11%|\u2588         | 3/27 [00:03<00:35,  1.46s/it]",
+    "Fetching 27 files:  15%|\u2588\u258d        | 4/27 [00:06<00:39,  1.71s/it]",
+    "Fetching 27 files:  22%|\u2588\u2588\u258f       | 6/27 [00:10<00:40,  1.91s/it]"
+  ]
 }
