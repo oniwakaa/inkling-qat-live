@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T19:25:15.137335+00:00",
+  "updated_at": "2026-11-28T19:35:10.472698+00:00",
   "state": "RUNNING",
-  "overall_pct": 12.98,
+  "overall_pct": 14.02,
   "current_stage": "3. Train C1 L6..9",
-  "elapsed_str": "5h 06m",
-  "eta_left_str": "30h 42m",
-  "eta_finish_local": "Nov 30, 03:07 CET",
+  "elapsed_str": "5h 16m",
+  "eta_left_str": "30h 20m",
+  "eta_finish_local": "Nov 30, 02:55 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 93.7,
     "vram_total_gib": 95.6,
-    "temp_c": 65,
-    "power_w": 397
+    "temp_c": 62,
+    "power_w": 376
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c1_L6..9 (4 layers)",
   "cu": {
-    "balance": 882.02,
+    "balance": 880.15,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -42,8 +42,8 @@
     {
       "name": "3. Train C1 L6..9",
       "status": "running",
-      "pct": 60.0,
-      "detail": "step 0060/100 \u00b7 KL 0.5392 \u00b7 498 tok/s \u00b7 97.8GB"
+      "pct": 70.0,
+      "detail": "step 0070/100 \u00b7 KL 0.3231 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C1 L10..13",
@@ -129,6 +129,11 @@
       "stage": "c1_L6..9",
       "step": 60,
       "kl": 0.5392
+    },
+    {
+      "stage": "c1_L6..9",
+      "step": 70,
+      "kl": 0.3231
     }
   ],
   "scoreboard": [
@@ -150,7 +155,6 @@
     }
   ],
   "log_tail": [
-    "  [L07] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.1%)",
     "  [L08] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.1%)",
     "  [L09] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.2%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
@@ -161,6 +165,7 @@
     "  [c1_L6..9] step 0040/100 | kl=0.4358 | gn=1.208 | lr=1.09e-04 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] step 0050/100 | kl=0.4103 | gn=0.336 | lr=8.80e-05 | 498 tok/s | peak=97.8 GB",
     "  [c1_L6..9] checkpointed packed layers [6, 7, 8, 9] -> /content/qat_out/layers_t5_g64",
-    "  [c1_L6..9] step 0060/100 | kl=0.5392 | gn=2.280 | lr=6.63e-05 | 498 tok/s | peak=97.8 GB"
+    "  [c1_L6..9] step 0060/100 | kl=0.5392 | gn=2.280 | lr=6.63e-05 | 498 tok/s | peak=97.8 GB",
+    "  [c1_L6..9] step 0070/100 | kl=0.3231 | gn=0.191 | lr=4.63e-05 | 498 tok/s | peak=97.8 GB"
   ]
 }
