@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-28T13:02:00.739920+00:00",
+  "updated_at": "2026-11-28T13:09:04.987490+00:00",
   "state": "RUNNING",
-  "overall_pct": 8.56,
+  "overall_pct": 8.81,
   "current_stage": "2b. Cache Chunk 0",
-  "elapsed_str": "3h 38m",
-  "eta_left_str": "42h 50m",
+  "elapsed_str": "3h 45m",
+  "eta_left_str": "42h 43m",
   "eta_finish_local": "Nov 30, 08:52 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 81.5,
     "vram_total_gib": 95.6,
-    "temp_c": 60,
-    "power_w": 396
+    "temp_c": 62,
+    "power_w": 397
   },
-  "throughput_str": "2,368 tok/s",
+  "throughput_str": "2,371 tok/s",
   "throughput_sub": "Teacher cache Chunk 0 (bs=2)",
   "cu": {
-    "balance": 941.16,
+    "balance": 940.26,
     "rate_hr": 11.2,
     "est_run_total": 525
   },
@@ -36,8 +36,8 @@
     {
       "name": "2b. Cache Chunk 0",
       "status": "running",
-      "pct": 95.05080301540478,
-      "detail": "23.76/25M tok \u00b7 2,368 tok/s \u00b7 167.2m"
+      "pct": 99.14782038675844,
+      "detail": "24.78/25M tok \u00b7 2,371 tok/s \u00b7 174.2m"
     },
     {
       "name": "2b. Cache Chunk 1",
@@ -108,17 +108,17 @@
     }
   ],
   "log_tail": [
-    "    [cache 0] 5250/6102 seqs (21.50M tok) | 2,361 tok/s | 151.8m",
-    "    [cache 0] 5300/6102 seqs (21.71M tok) | 2,362 tok/s | 153.2m",
-    "    [cache 0] 5350/6102 seqs (21.91M tok) | 2,362 tok/s | 154.6m",
-    "    [cache 0] 5400/6102 seqs (22.12M tok) | 2,363 tok/s | 156.0m",
-    "    [cache 0] 5450/6102 seqs (22.32M tok) | 2,364 tok/s | 157.4m",
     "    [cache 0] 5500/6102 seqs (22.53M tok) | 2,364 tok/s | 158.8m",
     "    [cache 0] 5550/6102 seqs (22.73M tok) | 2,365 tok/s | 160.2m",
     "    [cache 0] 5600/6102 seqs (22.94M tok) | 2,366 tok/s | 161.6m",
     "    [cache 0] 5650/6102 seqs (23.14M tok) | 2,366 tok/s | 163.0m",
     "    [cache 0] 5700/6102 seqs (23.35M tok) | 2,367 tok/s | 164.4m",
     "    [cache 0] 5750/6102 seqs (23.55M tok) | 2,367 tok/s | 165.8m",
-    "    [cache 0] 5800/6102 seqs (23.76M tok) | 2,368 tok/s | 167.2m"
+    "    [cache 0] 5800/6102 seqs (23.76M tok) | 2,368 tok/s | 167.2m",
+    "    [cache 0] 5850/6102 seqs (23.96M tok) | 2,369 tok/s | 168.6m",
+    "    [cache 0] 5900/6102 seqs (24.17M tok) | 2,369 tok/s | 170.0m",
+    "    [cache 0] 5950/6102 seqs (24.37M tok) | 2,370 tok/s | 171.4m",
+    "    [cache 0] 6000/6102 seqs (24.58M tok) | 2,370 tok/s | 172.8m",
+    "    [cache 0] 6050/6102 seqs (24.78M tok) | 2,371 tok/s | 174.2m"
   ]
 }
