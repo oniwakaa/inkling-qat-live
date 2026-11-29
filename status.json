@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-29T12:45:15.469879+00:00",
+  "updated_at": "2026-11-29T20:03:20.482953+00:00",
   "state": "RUNNING",
-  "overall_pct": 58.56,
-  "current_stage": "Starting\u2026",
-  "elapsed_str": "22h 26m",
-  "eta_left_str": "14h 37m",
-  "eta_finish_local": "Nov 30, 04:22 CET",
+  "overall_pct": 58.62,
+  "current_stage": "3. Train C2 L14..17",
+  "elapsed_str": "29h 44m",
+  "eta_left_str": "14h 51m",
+  "eta_finish_local": "Nov 30, 11:54 CET",
   "gpu": {
     "util_pct": 99,
-    "vram_used_gib": 87.5,
+    "vram_used_gib": 93.9,
     "vram_total_gib": 95.6,
-    "temp_c": 63,
-    "power_w": 382
+    "temp_c": 62,
+    "power_w": 378
   },
-  "throughput_str": "\u2014",
-  "throughput_sub": "warming up",
+  "throughput_str": "489 tok/s",
+  "throughput_sub": "STE-QAT c2_L14..17 (4 layers)",
   "cu": {
-    "balance": 687.89,
+    "balance": 684.4,
     "rate_hr": 11.2,
-    "est_run_total": 395
+    "est_run_total": 402
   },
   "matrix": [
     {
@@ -71,9 +71,9 @@
     },
     {
       "name": "3. Train C2 L14..17",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "0/100 steps"
+      "status": "running",
+      "pct": 1.0,
+      "detail": "step 0001/100 \u00b7 KL 0.1658 \u00b7 489 tok/s \u00b7 89.3GB"
     },
     {
       "name": "3. Train C3 L6..9",
@@ -369,6 +369,11 @@
       "stage": "c2_L10..13",
       "step": 100,
       "kl": 0.2606
+    },
+    {
+      "stage": "c2_L14..17",
+      "step": 1,
+      "kl": 0.1658
     }
   ],
   "scoreboard": [
@@ -398,17 +403,17 @@
     }
   ],
   "log_tail": [
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.1MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.1MB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
-    "  ..._g64/layer_13.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
     "  [hf-sync] pushed 5 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "=== STAGE c2_L14..17: Unfreezing [14, 15, 16, 17] (4.08B STE params, 100 steps) ===",
-    "  [L14] restored continuous FP32 STE masters from prior cycle",
-    "  [L15] restored continuous FP32 STE masters from prior cycle",
-    "  [L16] restored continuous FP32 STE masters from prior cycle",
-    "  [L17] restored continuous FP32 STE masters from prior cycle",
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)"
+    "  [L14] WARN master_L14.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
+    "  [L14] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.2%)",
+    "  [L15] WARN master_L15.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
+    "  [L15] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.6%)",
+    "  [L16] WARN master_L16.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
+    "  [L16] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.9%)",
+    "  [L17] WARN master_L17.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
+    "  [L17] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.6%)",
+    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
+    "  [c2_L14..17] step 0001/100 | kl=0.1658 | gn=0.063 | lr=3.33e-05 | 489 tok/s | peak=89.3 GB"
   ]
 }
