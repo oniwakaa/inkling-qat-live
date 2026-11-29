@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-29T01:15:15.558951+00:00",
+  "updated_at": "2026-11-29T01:25:10.045814+00:00",
   "state": "RUNNING",
-  "overall_pct": 29.56,
+  "overall_pct": 30.59,
   "current_stage": "3. Train C1 L14..17",
-  "elapsed_str": "10h 56m",
-  "eta_left_str": "24h 51m",
-  "eta_finish_local": "Nov 30, 03:06 CET",
+  "elapsed_str": "11h 06m",
+  "eta_left_str": "24h 29m",
+  "eta_finish_local": "Nov 30, 02:54 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 94.1,
     "vram_total_gib": 95.6,
-    "temp_c": 58,
-    "power_w": 364
+    "temp_c": 60,
+    "power_w": 391
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c1_L14..17 (4 layers)",
   "cu": {
-    "balance": 816.69,
+    "balance": 814.82,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -54,8 +54,8 @@
     {
       "name": "3. Train C1 L14..17",
       "status": "running",
-      "pct": 20.0,
-      "detail": "step 0020/100 \u00b7 KL 0.2804 \u00b7 498 tok/s \u00b7 97.8GB"
+      "pct": 30.0,
+      "detail": "step 0030/100 \u00b7 KL 0.3263 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C2 L6..9",
@@ -219,6 +219,11 @@
       "stage": "c1_L14..17",
       "step": 20,
       "kl": 0.2804
+    },
+    {
+      "stage": "c1_L14..17",
+      "step": 30,
+      "kl": 0.3263
     }
   ],
   "scoreboard": [
@@ -240,7 +245,6 @@
     }
   ],
   "log_tail": [
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ..._g64/layer_13.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
     "  [hf-sync] pushed 5 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "=== STAGE c1_L14..17: Unfreezing [14, 15, 16, 17] (4.08B STE params, 100 steps) ===",
@@ -251,6 +255,7 @@
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
     "  [c1_L14..17] step 0001/100 | kl=0.3274 | gn=0.331 | lr=5.00e-05 | 499 tok/s | peak=97.8 GB",
     "  [c1_L14..17] step 0010/100 | kl=0.2649 | gn=0.165 | lr=1.49e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0020/100 | kl=0.2804 | gn=0.296 | lr=1.41e-04 | 498 tok/s | peak=97.8 GB"
+    "  [c1_L14..17] step 0020/100 | kl=0.2804 | gn=0.296 | lr=1.41e-04 | 498 tok/s | peak=97.8 GB",
+    "  [c1_L14..17] step 0030/100 | kl=0.3263 | gn=0.155 | lr=1.27e-04 | 498 tok/s | peak=97.8 GB"
   ]
 }
