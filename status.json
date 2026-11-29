@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-29T22:03:19.735265+00:00",
+  "updated_at": "2026-11-29T22:13:19.284745+00:00",
   "state": "RUNNING",
-  "overall_pct": 63.74,
+  "overall_pct": 64.78,
   "current_stage": "3. Train C2 L14..17",
-  "elapsed_str": "31h 44m",
-  "eta_left_str": "12h 47m",
-  "eta_finish_local": "Nov 30, 11:50 CET",
+  "elapsed_str": "31h 54m",
+  "eta_left_str": "12h 26m",
+  "eta_finish_local": "Nov 30, 11:38 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 98,
     "vram_used_gib": 94.6,
     "vram_total_gib": 95.6,
-    "temp_c": 61,
-    "power_w": 376
+    "temp_c": 56,
+    "power_w": 372
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c2_L14..17 (4 layers)",
   "cu": {
-    "balance": 661.98,
+    "balance": 660.12,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -72,8 +72,8 @@
     {
       "name": "3. Train C2 L14..17",
       "status": "running",
-      "pct": 50.0,
-      "detail": "step 0050/100 \u00b7 KL 0.1870 \u00b7 498 tok/s \u00b7 97.5GB"
+      "pct": 60.0,
+      "detail": "step 0060/100 \u00b7 KL 0.2113 \u00b7 498 tok/s \u00b7 97.5GB"
     },
     {
       "name": "3. Train C3 L6..9",
@@ -95,11 +95,6 @@
     }
   ],
   "kl_history": [
-    {
-      "stage": "c1_L6..9",
-      "step": 10,
-      "kl": 0.755
-    },
     {
       "stage": "c1_L6..9",
       "step": 20,
@@ -394,6 +389,11 @@
       "stage": "c2_L14..17",
       "step": 50,
       "kl": 0.187
+    },
+    {
+      "stage": "c2_L14..17",
+      "step": 60,
+      "kl": 0.2113
     }
   ],
   "scoreboard": [
@@ -423,7 +423,6 @@
     }
   ],
   "log_tail": [
-    "  [L16] WARN master_L16.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
     "  [L16] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.9%)",
     "  [L17] WARN master_L17.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
     "  [L17] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.6%)",
@@ -434,6 +433,7 @@
     "  [c2_L14..17] step 0030/100 | kl=0.2421 | gn=0.141 | lr=8.50e-05 | 498 tok/s | peak=97.5 GB",
     "  [c2_L14..17] step 0040/100 | kl=0.1837 | gn=0.084 | lr=7.27e-05 | 498 tok/s | peak=97.5 GB",
     "  [c2_L14..17] step 0050/100 | kl=0.1870 | gn=0.129 | lr=5.86e-05 | 498 tok/s | peak=97.5 GB",
-    "  [c2_L14..17] checkpointed packed layers [14, 15, 16, 17] -> /content/qat_out/layers_t5_g64"
+    "  [c2_L14..17] checkpointed packed layers [14, 15, 16, 17] -> /content/qat_out/layers_t5_g64",
+    "  [c2_L14..17] step 0060/100 | kl=0.2113 | gn=0.095 | lr=4.42e-05 | 498 tok/s | peak=97.5 GB"
   ]
 }
