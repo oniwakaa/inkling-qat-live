@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-11-29T20:33:14.776727+00:00",
+  "updated_at": "2026-11-29T20:43:15.113953+00:00",
   "state": "RUNNING",
-  "overall_pct": 59.59,
+  "overall_pct": 60.63,
   "current_stage": "3. Train C2 L14..17",
-  "elapsed_str": "30h 14m",
-  "eta_left_str": "14h 17m",
-  "eta_finish_local": "Nov 30, 11:50 CET",
+  "elapsed_str": "30h 24m",
+  "eta_left_str": "13h 53m",
+  "eta_finish_local": "Nov 30, 11:36 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 94.6,
     "vram_total_gib": 95.6,
-    "temp_c": 60,
-    "power_w": 387
+    "temp_c": 62,
+    "power_w": 373
   },
-  "throughput_str": "497 tok/s",
+  "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c2_L14..17 (4 layers)",
   "cu": {
-    "balance": 678.8,
+    "balance": 676.92,
     "rate_hr": 11.2,
-    "est_run_total": 396
+    "est_run_total": 395
   },
   "matrix": [
     {
@@ -72,8 +72,8 @@
     {
       "name": "3. Train C2 L14..17",
       "status": "running",
-      "pct": 10.0,
-      "detail": "step 0010/100 \u00b7 KL 0.2285 \u00b7 497 tok/s \u00b7 97.5GB"
+      "pct": 20.0,
+      "detail": "step 0020/100 \u00b7 KL 0.2756 \u00b7 498 tok/s \u00b7 97.5GB"
     },
     {
       "name": "3. Train C3 L6..9",
@@ -379,6 +379,11 @@
       "stage": "c2_L14..17",
       "step": 10,
       "kl": 0.2285
+    },
+    {
+      "stage": "c2_L14..17",
+      "step": 20,
+      "kl": 0.2756
     }
   ],
   "scoreboard": [
@@ -408,7 +413,6 @@
     }
   ],
   "log_tail": [
-    "=== STAGE c2_L14..17: Unfreezing [14, 15, 16, 17] (4.08B STE params, 100 steps) ===",
     "  [L14] WARN master_L14.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
     "  [L14] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.2%)",
     "  [L15] WARN master_L15.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
@@ -419,6 +423,7 @@
     "  [L17] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.6%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
     "  [c2_L14..17] step 0001/100 | kl=0.1658 | gn=0.063 | lr=3.33e-05 | 489 tok/s | peak=89.3 GB",
-    "  [c2_L14..17] step 0010/100 | kl=0.2285 | gn=0.097 | lr=9.92e-05 | 497 tok/s | peak=97.5 GB"
+    "  [c2_L14..17] step 0010/100 | kl=0.2285 | gn=0.097 | lr=9.92e-05 | 497 tok/s | peak=97.5 GB",
+    "  [c2_L14..17] step 0020/100 | kl=0.2756 | gn=0.107 | lr=9.41e-05 | 498 tok/s | peak=97.5 GB"
   ]
 }
