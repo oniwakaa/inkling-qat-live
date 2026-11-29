@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-29T21:23:16.362269+00:00",
+  "updated_at": "2026-11-29T21:33:15.651855+00:00",
   "state": "RUNNING",
-  "overall_pct": 61.67,
+  "overall_pct": 62.71,
   "current_stage": "3. Train C2 L14..17",
-  "elapsed_str": "31h 04m",
-  "eta_left_str": "13h 31m",
-  "eta_finish_local": "Nov 30, 11:54 CET",
+  "elapsed_str": "31h 14m",
+  "eta_left_str": "13h 09m",
+  "eta_finish_local": "Nov 30, 11:42 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 98,
     "vram_used_gib": 94.6,
     "vram_total_gib": 95.6,
     "temp_c": 60,
-    "power_w": 367
+    "power_w": 377
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c2_L14..17 (4 layers)",
   "cu": {
-    "balance": 669.45,
+    "balance": 667.59,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -72,8 +72,8 @@
     {
       "name": "3. Train C2 L14..17",
       "status": "running",
-      "pct": 30.0,
-      "detail": "step 0030/100 \u00b7 KL 0.2421 \u00b7 498 tok/s \u00b7 97.5GB"
+      "pct": 40.0,
+      "detail": "step 0040/100 \u00b7 KL 0.1837 \u00b7 498 tok/s \u00b7 97.5GB"
     },
     {
       "name": "3. Train C3 L6..9",
@@ -389,6 +389,11 @@
       "stage": "c2_L14..17",
       "step": 30,
       "kl": 0.2421
+    },
+    {
+      "stage": "c2_L14..17",
+      "step": 40,
+      "kl": 0.1837
     }
   ],
   "scoreboard": [
@@ -418,7 +423,6 @@
     }
   ],
   "log_tail": [
-    "  [L14] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.2%)",
     "  [L15] WARN master_L15.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
     "  [L15] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.6%)",
     "  [L16] WARN master_L16.pt missing on resume; anchoring to current trained packed layer (ZERO C1 wipe!)",
@@ -429,6 +433,7 @@
     "  [c2_L14..17] step 0001/100 | kl=0.1658 | gn=0.063 | lr=3.33e-05 | 489 tok/s | peak=89.3 GB",
     "  [c2_L14..17] step 0010/100 | kl=0.2285 | gn=0.097 | lr=9.92e-05 | 497 tok/s | peak=97.5 GB",
     "  [c2_L14..17] step 0020/100 | kl=0.2756 | gn=0.107 | lr=9.41e-05 | 498 tok/s | peak=97.5 GB",
-    "  [c2_L14..17] step 0030/100 | kl=0.2421 | gn=0.141 | lr=8.50e-05 | 498 tok/s | peak=97.5 GB"
+    "  [c2_L14..17] step 0030/100 | kl=0.2421 | gn=0.141 | lr=8.50e-05 | 498 tok/s | peak=97.5 GB",
+    "  [c2_L14..17] step 0040/100 | kl=0.1837 | gn=0.084 | lr=7.27e-05 | 498 tok/s | peak=97.5 GB"
   ]
 }
