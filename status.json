@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-29T03:55:10.137480+00:00",
+  "updated_at": "2026-11-29T04:05:15.527807+00:00",
   "state": "RUNNING",
-  "overall_pct": 36.81,
-  "current_stage": "3. Train C1 L14..17",
-  "elapsed_str": "13h 36m",
-  "eta_left_str": "22h 18m",
-  "eta_finish_local": "Nov 30, 03:12 CET",
+  "overall_pct": 37.84,
+  "current_stage": "Starting\u2026",
+  "elapsed_str": "13h 46m",
+  "eta_left_str": "21h 56m",
+  "eta_finish_local": "Nov 30, 03:00 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 94.1,
+    "util_pct": 90,
+    "vram_used_gib": 47.8,
     "vram_total_gib": 95.6,
-    "temp_c": 63,
-    "power_w": 364
+    "temp_c": 64,
+    "power_w": 385
   },
-  "throughput_str": "498 tok/s",
-  "throughput_sub": "STE-QAT c1_L14..17 (4 layers)",
+  "throughput_str": "\u2014",
+  "throughput_sub": "warming up",
   "cu": {
-    "balance": 786.84,
+    "balance": 784.95,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -53,9 +53,9 @@
     },
     {
       "name": "3. Train C1 L14..17",
-      "status": "running",
-      "pct": 90.0,
-      "detail": "step 0090/100 \u00b7 KL 0.2372 \u00b7 498 tok/s \u00b7 97.8GB"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "KL 0.32738\u21920.26416 \u00b7 flip 0.837% \u00b7 220m"
     },
     {
       "name": "3. Train C2 L6..9",
@@ -254,6 +254,11 @@
       "stage": "c1_L14..17",
       "step": 90,
       "kl": 0.2372
+    },
+    {
+      "stage": "c1_L14..17",
+      "step": 100,
+      "kl": 0.2779
     }
   ],
   "scoreboard": [
@@ -275,17 +280,17 @@
     }
   ],
   "log_tail": [
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
-    "  [c1_L14..17] step 0001/100 | kl=0.3274 | gn=0.331 | lr=5.00e-05 | 499 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0010/100 | kl=0.2649 | gn=0.165 | lr=1.49e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0020/100 | kl=0.2804 | gn=0.296 | lr=1.41e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0030/100 | kl=0.3263 | gn=0.155 | lr=1.27e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0040/100 | kl=0.2308 | gn=0.154 | lr=1.09e-04 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0050/100 | kl=0.2221 | gn=0.110 | lr=8.80e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] checkpointed packed layers [14, 15, 16, 17] -> /content/qat_out/layers_t5_g64",
-    "  [c1_L14..17] step 0060/100 | kl=0.2972 | gn=0.113 | lr=6.63e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0070/100 | kl=0.3131 | gn=0.201 | lr=4.63e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0080/100 | kl=0.3133 | gn=0.133 | lr=3.00e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c1_L14..17] step 0090/100 | kl=0.2372 | gn=0.117 | lr=1.92e-05 | 498 tok/s | peak=97.8 GB"
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.2MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.2MB/s  \u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.2MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 19.2MB/s  ",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
+    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
+    "  [hf-sync] pushed 5 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
   ]
 }
