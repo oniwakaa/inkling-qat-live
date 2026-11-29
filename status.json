@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-29T08:35:11.490826+00:00",
+  "updated_at": "2026-11-29T08:45:10.665329+00:00",
   "state": "RUNNING",
-  "overall_pct": 46.13,
+  "overall_pct": 47.17,
   "current_stage": "3. Train C2 L6..9",
-  "elapsed_str": "18h 16m",
-  "eta_left_str": "19h 00m",
-  "eta_finish_local": "Nov 30, 04:35 CET",
+  "elapsed_str": "18h 26m",
+  "eta_left_str": "18h 38m",
+  "eta_finish_local": "Nov 30, 04:23 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 98,
     "vram_used_gib": 93.8,
     "vram_total_gib": 95.6,
-    "temp_c": 65,
-    "power_w": 402
+    "temp_c": 67,
+    "power_w": 400
   },
   "throughput_str": "498 tok/s",
   "throughput_sub": "STE-QAT c2_L6..9 (4 layers)",
   "cu": {
-    "balance": 734.58,
+    "balance": 732.69,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -60,8 +60,8 @@
     {
       "name": "3. Train C2 L6..9",
       "status": "running",
-      "pct": 80.0,
-      "detail": "step 0080/100 \u00b7 KL 0.2030 \u00b7 498 tok/s \u00b7 97.8GB"
+      "pct": 90.0,
+      "detail": "step 0090/100 \u00b7 KL 0.2480 \u00b7 498 tok/s \u00b7 97.8GB"
     },
     {
       "name": "3. Train C2 L10..13",
@@ -304,6 +304,11 @@
       "stage": "c2_L6..9",
       "step": 80,
       "kl": 0.203
+    },
+    {
+      "stage": "c2_L6..9",
+      "step": 90,
+      "kl": 0.248
     }
   ],
   "scoreboard": [
@@ -333,7 +338,6 @@
     }
   ],
   "log_tail": [
-    "  [L09] restored continuous FP32 STE masters from prior cycle",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
     "  [c2_L6..9] step 0001/100 | kl=0.2908 | gn=0.106 | lr=3.33e-05 | 497 tok/s | peak=89.5 GB",
     "  [c2_L6..9] step 0010/100 | kl=0.2939 | gn=0.072 | lr=9.92e-05 | 498 tok/s | peak=97.8 GB",
@@ -344,6 +348,7 @@
     "  [c2_L6..9] checkpointed packed layers [6, 7, 8, 9] -> /content/qat_out/layers_t5_g64",
     "  [c2_L6..9] step 0060/100 | kl=0.2083 | gn=0.085 | lr=4.42e-05 | 497 tok/s | peak=97.8 GB",
     "  [c2_L6..9] step 0070/100 | kl=0.2072 | gn=0.123 | lr=3.08e-05 | 498 tok/s | peak=97.8 GB",
-    "  [c2_L6..9] step 0080/100 | kl=0.2030 | gn=0.079 | lr=2.00e-05 | 498 tok/s | peak=97.8 GB"
+    "  [c2_L6..9] step 0080/100 | kl=0.2030 | gn=0.079 | lr=2.00e-05 | 498 tok/s | peak=97.8 GB",
+    "  [c2_L6..9] step 0090/100 | kl=0.2480 | gn=0.186 | lr=1.28e-05 | 498 tok/s | peak=97.8 GB"
   ]
 }
