@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-11-30T19:15:18.675638+00:00",
+  "updated_at": "2026-11-30T19:36:11.179540+00:00",
   "state": "RUNNING",
-  "overall_pct": 0.84,
-  "current_stage": "1a. P1 On-Policy Pool",
-  "elapsed_str": "29m",
-  "eta_left_str": "13h 15m",
-  "eta_finish_local": "Dec 01, 09:30 CET",
+  "overall_pct": 1.88,
+  "current_stage": "1b. P1 FISH + Const-Chan",
+  "elapsed_str": "49m",
+  "eta_left_str": "13h 07m",
+  "eta_finish_local": "Dec 01, 09:43 CET",
   "gpu": {
-    "util_pct": 75,
-    "vram_used_gib": 59.2,
+    "util_pct": 99,
+    "vram_used_gib": 69.3,
     "vram_total_gib": 95.6,
-    "temp_c": 44,
-    "power_w": 217
+    "temp_c": 48,
+    "power_w": 321
   },
-  "throughput_str": "212 ms/step",
-  "throughput_sub": "batched 16K generation",
+  "throughput_str": "553 tok/s",
+  "throughput_sub": "FISH mb 01/64",
   "cu": {
-    "balance": 446.8,
+    "balance": 443.08,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
   "matrix": [
     {
       "name": "1a. P1 On-Policy Pool",
-      "status": "running",
-      "pct": 45.0,
-      "detail": "collecting on-policy traces (1/3 domains)"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "288 traces"
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "64x4K |grad| mask"
+      "status": "running",
+      "pct": 1.5625,
+      "detail": "mb 01/64 \u00b7 CE 0.2389 \u00b7 553 tok/s"
     },
     {
       "name": "1c. P1 Sparse Sweep",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "Generating train split:   0%|          | 0/374 [00:00<?, ? examples/s]",
-    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 374/374 [00:00<00:00, 157008.28 examples/s]",
-    "Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]",
-    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 500/500 [00:00<00:00, 291838.58 examples/s]",
-    "Generating validation split:   0%|          | 0/90 [00:00<?, ? examples/s]",
-    "Generating validation split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 90/90 [00:00<00:00, 67288.30 examples/s]",
-    "Generating prompt split:   0%|          | 0/10 [00:00<?, ? examples/s]",
-    "Generating prompt split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 10/10 [00:00<00:00, 8098.68 examples/s]",
-    "    [batch 1/5] step 512/1536 | active=25/64 | loops=0 | 206 ms/step | vram=55.5 GB",
-    "    [batch 1/5] step 1024/1536 | active=16/64 | loops=0 | 189 ms/step | vram=55.7 GB",
-    "    [batch 1/5] step 1536/1536 | active=11/64 | loops=2 | 181 ms/step | vram=54.8 GB",
-    "    [batch 2/5] step 512/1536 | active=26/64 | loops=0 | 212 ms/step | vram=55.8 GB"
+    "    [batch 5/5] step 1024/1536 | active=2/4 | loops=0 | 135 ms/step | vram=52.7 GB",
+    "    [batch 5/5] step 1536/1536 | active=1/4 | loops=0 | 132 ms/step | vram=52.5 GB",
+    "    [batch 1/1] step 512/768 | active=46/64 | loops=0 | 238 ms/step | vram=60.5 GB",
+    "    [batch 1/1] step 768/768 | active=38/64 | loops=1 | 234 ms/step | vram=60.4 GB",
+    "  [collect] Code verified closed traces: 115/115",
+    "    [batch 1/2] all 64 finished at step 250/768 (168 ms/step, loops=0)",
+    "    [batch 2/2] all 56 finished at step 464/768 (154 ms/step, loops=0)",
+    "  [collect] Business/Tool verified closed traces: 58/58",
+    "  >>> [collect] Saved 288 verified on-policy traces (131,892 tok, 98,362 asst tok) -> /content/qat_out/sparse_edit/on_policy_pool.json",
+    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "=== STAGE 2: FISH |grad| Mask (64 x 2x2048 = 262,144 tok) ===",
+    "  [fish] mb 01/64 | ce=0.2389 | 553 tok/s | peak=69.5 GB"
   ]
 }
