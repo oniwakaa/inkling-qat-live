@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T04:43:22.633160+00:00",
+  "updated_at": "2026-11-30T04:53:23.415051+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "38h 24m",
+  "elapsed_str": "38h 34m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 16:41 CET",
+  "eta_finish_local": "Nov 30, 16:51 CET",
   "gpu": {
-    "util_pct": 50,
-    "vram_used_gib": 12.3,
+    "util_pct": 96,
+    "vram_used_gib": 23.3,
     "vram_total_gib": 95.6,
-    "temp_c": 44,
-    "power_w": 192
+    "temp_c": 59,
+    "power_w": 377
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 587.33,
+    "balance": 585.46,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,17 +431,17 @@
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ...ora_r16_L0_23.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 17.5MB / 17.5MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "  ...ora_r16_L0_23.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 17.5MB / 17.5MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 17.5MB / 17.5MB, 1.49MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 17.5MB / 17.5MB, 1.49MB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
-    "  ...ora_r16_L0_23.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 17.5MB / 17.5MB            ",
-    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "=== Post-LoRA 31-Task Gate B Eval (lora_r16_L0_23) ===",
+    "Fetching 57 files:  70%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 40/57 [00:00<00:00, 195.73it/s]",
+    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:02<00:00, 28.21it/s] ",
+    "  [hf-sync] synced initial layers (24/24) + prior run1/ state",
+    "=== PHASE 1: Prepare Upstream Checkpoint & Initial t5_g64 Layers ===",
+    "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195/model-00001-of-00001.safetensors (19.53 GB)",
+    "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
+    "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
+    "  [lora] loaded lora_r16_L0_23.safetensors (r=16, scale=2.0, layers=0..23)",
+    "=== BENCHMARKING t5_lora (effort=high, max_tok=4096, B=96, VRAM=9.03 GB) ===",
+    "Generating test split:   0%|          | 0/164 [00:00<?, ? examples/s]",
+    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 164/164 [00:00<00:00, 51945.77 examples/s]",
     "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
   ]
 }
