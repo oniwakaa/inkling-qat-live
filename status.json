@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T10:53:14.729008+00:00",
+  "updated_at": "2026-11-30T11:03:25.197596+00:00",
   "state": "RUNNING",
   "overall_pct": 95.82,
   "current_stage": "4b. Bench HumanEval (164)",
-  "elapsed_str": "44h 34m",
+  "elapsed_str": "44h 44m",
   "eta_left_str": "1h 17m",
-  "eta_finish_local": "Nov 30, 13:10 CET",
+  "eta_finish_local": "Nov 30, 13:20 CET",
   "gpu": {
     "util_pct": 64,
     "vram_used_gib": 64.8,
     "vram_total_gib": 95.6,
-    "temp_c": 44,
-    "power_w": 203
+    "temp_c": 43,
+    "power_w": 199
   },
-  "throughput_str": "165 ms/step",
+  "throughput_str": "158 ms/step",
   "throughput_sub": "batch 3/4 \u00b7 active 6/48 (16K high)",
   "cu": {
-    "balance": 518.26,
+    "balance": 516.37,
     "rate_hr": 11.2,
     "est_run_total": 344
   },
@@ -79,7 +79,7 @@
       "name": "4b. Bench HumanEval (164)",
       "status": "running",
       "pct": 71.9,
-      "detail": "batch 3/4 \u00b7 step 5632/16384 \u00b7 active 6/48 \u00b7 165ms/tok \u00b7 loops 5"
+      "detail": "batch 3/4 \u00b7 step 9728/16384 \u00b7 active 6/48 \u00b7 158ms/tok \u00b7 loops 5"
     },
     {
       "name": "4c. Bench MBPP (257)",
@@ -439,17 +439,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 2/4] step 16384/16384 | active=7/48 | loops=2 | 156 ms/step | vram=57.3 GB",
-    "    [batch 3/4] step 512/16384 | active=42/48 | loops=1 | 214 ms/step | vram=59.1 GB",
-    "    [batch 3/4] step 1024/16384 | active=25/48 | loops=2 | 215 ms/step | vram=57.7 GB",
-    "    [batch 3/4] step 1536/16384 | active=14/48 | loops=3 | 204 ms/step | vram=55.5 GB",
-    "    [batch 3/4] step 2048/16384 | active=12/48 | loops=3 | 194 ms/step | vram=55.3 GB",
-    "    [batch 3/4] step 2560/16384 | active=9/48 | loops=4 | 187 ms/step | vram=54.7 GB",
-    "    [batch 3/4] step 3072/16384 | active=8/48 | loops=4 | 181 ms/step | vram=54.5 GB",
-    "    [batch 3/4] step 3584/16384 | active=7/48 | loops=4 | 176 ms/step | vram=54.4 GB",
     "    [batch 3/4] step 4096/16384 | active=6/48 | loops=5 | 173 ms/step | vram=54.2 GB",
     "    [batch 3/4] step 4608/16384 | active=6/48 | loops=5 | 170 ms/step | vram=54.3 GB",
     "    [batch 3/4] step 5120/16384 | active=6/48 | loops=5 | 167 ms/step | vram=54.4 GB",
-    "    [batch 3/4] step 5632/16384 | active=6/48 | loops=5 | 165 ms/step | vram=54.5 GB"
+    "    [batch 3/4] step 5632/16384 | active=6/48 | loops=5 | 165 ms/step | vram=54.5 GB",
+    "    [batch 3/4] step 6144/16384 | active=6/48 | loops=5 | 164 ms/step | vram=54.6 GB",
+    "    [batch 3/4] step 6656/16384 | active=6/48 | loops=5 | 162 ms/step | vram=54.7 GB",
+    "    [batch 3/4] step 7168/16384 | active=6/48 | loops=5 | 161 ms/step | vram=54.8 GB",
+    "    [batch 3/4] step 7680/16384 | active=6/48 | loops=5 | 160 ms/step | vram=54.9 GB",
+    "    [batch 3/4] step 8192/16384 | active=6/48 | loops=5 | 160 ms/step | vram=55.0 GB",
+    "    [batch 3/4] step 8704/16384 | active=6/48 | loops=5 | 159 ms/step | vram=55.1 GB",
+    "    [batch 3/4] step 9216/16384 | active=6/48 | loops=5 | 158 ms/step | vram=55.2 GB",
+    "    [batch 3/4] step 9728/16384 | active=6/48 | loops=5 | 158 ms/step | vram=55.3 GB"
   ]
 }
