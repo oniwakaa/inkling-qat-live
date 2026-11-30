@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T07:13:22.384809+00:00",
+  "updated_at": "2026-11-30T07:23:21.298416+00:00",
   "state": "RUNNING",
-  "overall_pct": 92.91,
+  "overall_pct": 93.24,
   "current_stage": "4a. Bench AIME 24+25 (60)",
-  "elapsed_str": "40h 54m",
-  "eta_left_str": "2h 11m",
-  "eta_finish_local": "Nov 30, 10:23 CET",
+  "elapsed_str": "41h 04m",
+  "eta_left_str": "2h 05m",
+  "eta_finish_local": "Nov 30, 10:28 CET",
   "gpu": {
-    "util_pct": 88,
+    "util_pct": 79,
     "vram_used_gib": 62.0,
     "vram_total_gib": 95.6,
-    "temp_c": 47,
-    "power_w": 256
+    "temp_c": 45,
+    "power_w": 233
   },
-  "throughput_str": "207 ms/step",
-  "throughput_sub": "batch 1/2 \u00b7 active 43/48 (16K high)",
+  "throughput_str": "202 ms/step",
+  "throughput_sub": "batch 1/2 \u00b7 active 22/48 (16K high)",
   "cu": {
-    "balance": 559.33,
+    "balance": 557.46,
     "rate_hr": 11.2,
     "est_run_total": 344
   },
@@ -72,8 +72,8 @@
     {
       "name": "4a. Bench AIME 24+25 (60)",
       "status": "running",
-      "pct": 5.2,
-      "detail": "batch 1/2 \u00b7 step 1024/16384 \u00b7 active 43/48 \u00b7 207ms/tok \u00b7 loops 4"
+      "pct": 27.1,
+      "detail": "batch 1/2 \u00b7 step 3584/16384 \u00b7 active 22/48 \u00b7 202ms/tok \u00b7 loops 14"
     },
     {
       "name": "4b. Bench HumanEval (164)",
@@ -431,17 +431,17 @@
     }
   ],
   "log_tail": [
-    "Fetching 58 files:   0%|          | 0/58 [00:00<?, ?it/s]",
-    "Fetching 58 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 58/58 [00:00<00:00, 4216.55it/s]",
-    "  [hf-sync] synced initial layers (24/24) + prior run1/ state",
-    "=== PHASE 1: Prepare Upstream Checkpoint & Initial t5_g64 Layers ===",
-    "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195/model-00001-of-00001.safetensors (19.53 GB)",
     "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
     "  [fast-eval] pre-unpacked 24 ternary layers into BF16 cache in 0.7s (VRAM=52.18 GB)",
     "=== BENCHMARKING t5 (effort=high, max_tok=16384, B=48, VRAM=52.18 GB) ===",
     "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.",
     "    [batch 1/2] step 512/16384 | active=48/48 | loops=0 | 195 ms/step | vram=59.3 GB",
-    "    [batch 1/2] step 1024/16384 | active=43/48 | loops=4 | 207 ms/step | vram=61.4 GB"
+    "    [batch 1/2] step 1024/16384 | active=43/48 | loops=4 | 207 ms/step | vram=61.4 GB",
+    "    [batch 1/2] step 1536/16384 | active=34/48 | loops=8 | 210 ms/step | vram=60.1 GB",
+    "    [batch 1/2] step 2048/16384 | active=29/48 | loops=11 | 209 ms/step | vram=59.4 GB",
+    "    [batch 1/2] step 2560/16384 | active=26/48 | loops=12 | 207 ms/step | vram=59.1 GB",
+    "    [batch 1/2] step 3072/16384 | active=24/48 | loops=13 | 205 ms/step | vram=59.0 GB",
+    "    [batch 1/2] step 3584/16384 | active=22/48 | loops=14 | 202 ms/step | vram=58.8 GB"
   ]
 }
