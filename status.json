@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T00:13:21.415201+00:00",
+  "updated_at": "2026-11-30T00:23:21.600074+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "33h 54m",
+  "elapsed_str": "34h 04m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 12:11 CET",
+  "eta_finish_local": "Nov 30, 12:21 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 9.1,
+    "util_pct": 99,
+    "vram_used_gib": 28.1,
     "vram_total_gib": 95.6,
-    "temp_c": 35,
-    "power_w": 90
+    "temp_c": 62,
+    "power_w": 379
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 637.72,
+    "balance": 635.86,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,10 +431,6 @@
     }
   ],
   "log_tail": [
-    "  [student] installed pure-PyTorch seq_idx ShortConvolution fallback",
-    "  [lora] attached r=16 scale=2.0 on 24 layers (0..23) | trainable=8.75M params (17.5 MB FP16)",
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
-    "=== LoRA SFT [lora_r16_L0_23]: 300 steps x 8x4096 (~9.83M tok) ===",
     "  [lora-data] connected think_code: nvidia/OpenCodeReasoning (split_0/split_0)",
     "  [lora-data] connected direct_code: ise-uiuc/Magicoder-OSS-Instruct-75K (default/train)",
     "  [lora-data] connected direct_code: nvidia/Nemotron-Post-Training-Dataset-v1 (default/code)",
@@ -442,6 +438,10 @@
     "  [lora-data] connected think_math: open-r1/OpenR1-Math-220k (default/train)",
     "  [lora-data] connected think_general: open-thoughts/OpenThoughts3-1.2M (default/train)",
     "  [lora-data] connected native_tool: nvidia/Nemotron-Post-Training-Dataset-v1 (default/tool_calling)",
-    "  [lora-data] connected json_biz_chat: NousResearch/Hermes-3-Dataset (default/train)"
+    "  [lora-data] connected json_biz_chat: NousResearch/Hermes-3-Dataset (default/train)",
+    "  [lora-data] skip json_biz_chat nvidia/Nemotron-Post-Training-Dataset-v1: ",
+    "  [lora-data] connected long_doc_hf: zai-org/LongAlign-10k (default/train)",
+    "  [lora-data] active domains (9): [('synth_biz', 0.03), ('synth_long', 0.15), ('think_code', 0.2), ('direct_code', 0.12), ('think_math', 0.1), ('think_general', 0.1), ('native_tool', 0.1), ('json_biz_chat', 0.05), ('long_doc_hf', 0.15)]",
+    "  [lora_r16_L0_23] step 0001/300 | ce=0.9113 | gn=0.497 | lr=1.67e-05 | 139 tok/s | peak=28.3 GB"
   ]
 }
