@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-11-30T20:33:09.369944+00:00",
-  "state": "STOPPED",
-  "overall_pct": 0.0,
+  "updated_at": "2026-11-30T21:11:32.254463+00:00",
+  "state": "CHECK",
+  "overall_pct": 1.87,
   "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "1h 46m",
-  "eta_left_str": "13h 22m",
-  "eta_finish_local": "Dec 01, 10:55 CET",
+  "elapsed_str": "2h 25m",
+  "eta_left_str": "13h 07m",
+  "eta_finish_local": "Dec 01, 11:18 CET",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
     "vram_total_gib": 95.6,
-    "temp_c": 0,
-    "power_w": 0
+    "temp_c": 25,
+    "power_w": 30
   },
   "throughput_str": "\u2014",
   "throughput_sub": "Waiting / Decision Gate",
   "cu": {
-    "balance": 433.72,
-    "rate_hr": 0.0,
+    "balance": 432.32,
+    "rate_hr": 11.2,
     "est_run_total": 150
   },
   "matrix": [
     {
       "name": "1a. P1 On-Policy Pool",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "HF sync & model load"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "cached pool"
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
@@ -101,5 +101,18 @@
       "tool": "2/2"
     }
   ],
-  "log_tail": []
+  "log_tail": [
+    "    output = forward_func(self, *args, **kwargs)",
+    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/deprecation.py\", line 178, in wrapped_func",
+    "    return func(*args, **kwargs)",
+    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/inkling2_loop/modeling_inkling2_loop.py\", line 383, in forward",
+    "    hidden_states = causal_conv1d_fn(",
+    "        hidden_states, self.conv1d.weight.squeeze(1), self.conv1d.bias, seq_idx=kwargs.get(\"seq_idx\")",
+    "    )",
+    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/integrations/hub_kernels.py\", line 1037, in wrapped",
+    "    raise ValueError(",
+    "    ...<2 lines>...",
+    "    )",
+    "ValueError: `causal_conv1d_fn` can't keep packed sequences apart without `causal_conv1d`. Install `causal_conv1d` to train on packed sequences."
+  ]
 }
