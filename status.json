@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T03:13:22.552034+00:00",
+  "updated_at": "2026-11-30T03:23:16.154874+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "36h 54m",
+  "elapsed_str": "37h 04m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 15:11 CET",
+  "eta_finish_local": "Nov 30, 15:21 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 100,
     "vram_used_gib": 47.2,
     "vram_total_gib": 95.6,
-    "temp_c": 61,
-    "power_w": 382
+    "temp_c": 60,
+    "power_w": 373
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 604.12,
+    "balance": 602.27,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,7 +431,6 @@
     }
   ],
   "log_tail": [
-    "  [lora_r16_L0_23] step 0040/200 | ce=1.0675 | gn=0.253 | lr=1.41e-04 | 505 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0050/200 | ce=0.6195 | gn=0.226 | lr=1.34e-04 | 511 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0060/200 | ce=0.4891 | gn=0.136 | lr=1.27e-04 | 515 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0070/200 | ce=0.9143 | gn=0.395 | lr=1.18e-04 | 518 tok/s | peak=44.8 GB",
@@ -442,6 +441,7 @@
     "  [lora_r16_L0_23] step 0120/200 | ce=0.7996 | gn=0.219 | lr=6.52e-05 | 526 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0130/200 | ce=0.6899 | gn=0.440 | lr=5.49e-05 | 527 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0140/200 | ce=0.6894 | gn=0.333 | lr=4.53e-05 | 527 tok/s | peak=44.8 GB",
-    "  [lora_r16_L0_23] step 0150/200 | ce=0.6895 | gn=0.136 | lr=3.67e-05 | 528 tok/s | peak=44.8 GB"
+    "  [lora_r16_L0_23] step 0150/200 | ce=0.6895 | gn=0.136 | lr=3.67e-05 | 528 tok/s | peak=44.8 GB",
+    "  [lora_r16_L0_23] step 0160/200 | ce=0.8028 | gn=0.237 | lr=2.93e-05 | 528 tok/s | peak=44.8 GB"
   ]
 }
