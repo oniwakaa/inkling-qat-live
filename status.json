@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T18:56:43.814185+00:00",
+  "updated_at": "2026-11-30T19:15:18.675638+00:00",
   "state": "RUNNING",
-  "overall_pct": 0.28,
+  "overall_pct": 0.84,
   "current_stage": "1a. P1 On-Policy Pool",
-  "elapsed_str": "10m",
-  "eta_left_str": "13h 20m",
-  "eta_finish_local": "Dec 01, 09:16 CET",
+  "elapsed_str": "29m",
+  "eta_left_str": "13h 15m",
+  "eta_finish_local": "Dec 01, 09:30 CET",
   "gpu": {
-    "util_pct": 82,
-    "vram_used_gib": 71.1,
+    "util_pct": 75,
+    "vram_used_gib": 59.2,
     "vram_total_gib": 95.6,
-    "temp_c": 45,
-    "power_w": 230
+    "temp_c": 44,
+    "power_w": 217
   },
-  "throughput_str": "176 ms/step",
+  "throughput_str": "212 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 450.54,
+    "balance": 446.8,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -24,8 +24,8 @@
     {
       "name": "1a. P1 On-Policy Pool",
       "status": "running",
-      "pct": 15.0,
-      "detail": "collecting on-policy traces (0/3 domains)"
+      "pct": 45.0,
+      "detail": "collecting on-policy traces (1/3 domains)"
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 5000/5000 [00:00<00:00, 714215.85 examples/s]",
-    "  [collect] loaded 160 MATH train prompts from DigitalLearningGmbH/MATH-lighteval",
-    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.",
-    "    [batch 1/5] step 512/1536 | active=11/64 | loops=0 | 184 ms/step | vram=53.6 GB",
-    "    [batch 1/5] step 1024/1536 | active=6/64 | loops=0 | 167 ms/step | vram=53.6 GB",
-    "    [batch 1/5] step 1536/1536 | active=4/64 | loops=0 | 157 ms/step | vram=53.2 GB",
-    "    [batch 2/5] step 512/1536 | active=19/64 | loops=0 | 190 ms/step | vram=54.7 GB",
-    "    [batch 2/5] step 1024/1536 | active=8/64 | loops=1 | 173 ms/step | vram=54.0 GB",
-    "    [batch 2/5] step 1536/1536 | active=7/64 | loops=1 | 165 ms/step | vram=53.9 GB",
-    "    [batch 3/5] step 512/1536 | active=26/64 | loops=0 | 199 ms/step | vram=55.6 GB",
-    "    [batch 3/5] step 1024/1536 | active=14/64 | loops=0 | 185 ms/step | vram=55.3 GB",
-    "    [batch 3/5] step 1536/1536 | active=10/64 | loops=0 | 176 ms/step | vram=54.6 GB"
+    "Generating train split:   0%|          | 0/374 [00:00<?, ? examples/s]",
+    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 374/374 [00:00<00:00, 157008.28 examples/s]",
+    "Generating test split:   0%|          | 0/500 [00:00<?, ? examples/s]",
+    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 500/500 [00:00<00:00, 291838.58 examples/s]",
+    "Generating validation split:   0%|          | 0/90 [00:00<?, ? examples/s]",
+    "Generating validation split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 90/90 [00:00<00:00, 67288.30 examples/s]",
+    "Generating prompt split:   0%|          | 0/10 [00:00<?, ? examples/s]",
+    "Generating prompt split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 10/10 [00:00<00:00, 8098.68 examples/s]",
+    "    [batch 1/5] step 512/1536 | active=25/64 | loops=0 | 206 ms/step | vram=55.5 GB",
+    "    [batch 1/5] step 1024/1536 | active=16/64 | loops=0 | 189 ms/step | vram=55.7 GB",
+    "    [batch 1/5] step 1536/1536 | active=11/64 | loops=2 | 181 ms/step | vram=54.8 GB",
+    "    [batch 2/5] step 512/1536 | active=26/64 | loops=0 | 212 ms/step | vram=55.8 GB"
   ]
 }
