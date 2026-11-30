@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T21:56:40.938182+00:00",
+  "updated_at": "2026-11-30T22:02:41.131878+00:00",
   "state": "RUNNING",
-  "overall_pct": 2.77,
-  "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "3h 10m",
-  "eta_left_str": "13h 00m",
-  "eta_finish_local": "Dec 01, 11:56 CET",
+  "overall_pct": 3.83,
+  "current_stage": "1c. P1 Sparse Sweep",
+  "elapsed_str": "3h 16m",
+  "eta_left_str": "12h 51m",
+  "eta_finish_local": "Dec 01, 11:54 CET",
   "gpu": {
-    "util_pct": 53,
-    "vram_used_gib": 62.1,
+    "util_pct": 97,
+    "vram_used_gib": 70.5,
     "vram_total_gib": 95.6,
-    "temp_c": 36,
-    "power_w": 166
+    "temp_c": 49,
+    "power_w": 315
   },
-  "throughput_str": "848 tok/s",
-  "throughput_sub": "FISH mb 64/64",
+  "throughput_str": "873 tok/s",
+  "throughput_sub": "fish_k4096 step 001/60",
   "cu": {
-    "balance": 423.9,
+    "balance": 422.96,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -35,9 +35,9 @@
     },
     {
       "name": "1c. P1 Sparse Sweep",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "5-way sweep + pure-bias + opt rank-1"
+      "status": "running",
+      "pct": 16.7,
+      "detail": "fish_k4096 step 001/60 \u00b7 CE 0.2771 \u00b7 873 tok/s (1/6 screened)"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 1536/4096 | active=28/30 | loops=1 | 193 ms/step | vram=59.4 GB",
-    "    [batch 1/1] step 2048/4096 | active=27/30 | loops=1 | 195 ms/step | vram=59.6 GB",
-    "    [batch 1/1] step 2560/4096 | active=24/30 | loops=2 | 195 ms/step | vram=59.2 GB",
-    "    [batch 1/1] step 3072/4096 | active=21/30 | loops=4 | 195 ms/step | vram=58.7 GB",
-    "    [batch 1/1] step 3584/4096 | active=20/30 | loops=5 | 194 ms/step | vram=58.8 GB",
-    "    [batch 1/1] step 4096/4096 | active=19/30 | loops=5 | 193 ms/step | vram=58.8 GB",
-    "Generating test split:   0%|          | 0/164 [00:00<?, ? examples/s]",
-    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 164/164 [00:00<00:00, 62261.57 examples/s]",
     "    [batch 1/1] step 512/4096 | active=24/40 | loops=0 | 206 ms/step | vram=56.8 GB",
     "    [batch 1/1] step 1024/4096 | active=8/40 | loops=1 | 188 ms/step | vram=54.4 GB",
     "    [batch 1/1] step 1536/4096 | active=7/40 | loops=1 | 176 ms/step | vram=54.3 GB",
-    "    [batch 1/1] step 2048/4096 | active=6/40 | loops=1 | 169 ms/step | vram=54.2 GB"
+    "    [batch 1/1] step 2048/4096 | active=6/40 | loops=1 | 169 ms/step | vram=54.2 GB",
+    "    [batch 1/1] step 2560/4096 | active=5/40 | loops=1 | 164 ms/step | vram=54.0 GB",
+    "    [batch 1/1] step 3072/4096 | active=5/40 | loops=1 | 161 ms/step | vram=54.1 GB",
+    "    [batch 1/1] step 3584/4096 | active=4/40 | loops=1 | 158 ms/step | vram=53.9 GB",
+    "    [batch 1/1] step 4096/4096 | active=3/40 | loops=2 | 156 ms/step | vram=53.6 GB",
+    "  >>> [screen fish_k1400] GateB=15/20/5/7 (ok=False) | AIME-30=4/30 (closed=6, loops=5) | HE-40=34/40 (closed=35, loops=2)",
+    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "=== Sparse Train [fish_k4096]: k=4,096 across 92 tensors | 60 steps x 4x2048 (lr=3.0e-04) ===",
+    "  [fish_k4096] step 001/60 | ce=0.2771 | gn=0.253 | max|\u0394|=0.0000 | lr=3.00e-05 | 873 tok/s | peak=70.6 GB"
   ]
 }
