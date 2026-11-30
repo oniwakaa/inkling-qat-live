@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T21:29:39.072770+00:00",
+  "updated_at": "2026-11-30T21:38:41.997761+00:00",
   "state": "RUNNING",
   "overall_pct": 2.77,
   "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "2h 43m",
+  "elapsed_str": "2h 52m",
   "eta_left_str": "13h 00m",
-  "eta_finish_local": "Dec 01, 11:29 CET",
+  "eta_finish_local": "Dec 01, 11:38 CET",
   "gpu": {
-    "util_pct": 32,
-    "vram_used_gib": 69.8,
+    "util_pct": 77,
+    "vram_used_gib": 75.5,
     "vram_total_gib": 95.6,
-    "temp_c": 37,
-    "power_w": 130
+    "temp_c": 42,
+    "power_w": 252
   },
   "throughput_str": "848 tok/s",
   "throughput_sub": "FISH mb 64/64",
   "cu": {
-    "balance": 429.53,
+    "balance": 427.66,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ...t/fish_top64k.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  855kB /  855kB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  855kB /  855kB, 82.4kB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  855kB /  855kB, 82.4kB/s  ",
     "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ...t/fish_top64k.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  855kB /  855kB            ",
     "  [hf-sync] pushed 2 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "  [const_col_top4] selected top-4 constant columns in L0..2 o_proj: [('model.layers.0.self_attn.o_proj.linear.weight', 1814, 3.271, 0.72555), ('model.layers.1.self_attn.o_proj.linear.weight', 2778, 2.656, -0.34341), ('model.layers.0.self_attn.o_proj.linear.weight', 340, 2.522, -0.29331), ('model.layers.1.self_attn.o_proj.linear.weight', 2802, 2.144, -0.36685)]",
     "  [msg_gate_const] selected top-6 constant cols in L16..17 mlp_message_gate (384 weights): [('16', 4534, 14.608), ('17', 4534, 14.208), ('17', 2682, 13.579), ('17', 4331, 13.451), ('16', 4331, 13.291), ('16', 2682, 12.89)]",
     "  [sweep] loaded cached delta fish_k1400 (nnz=1400)",
-    "  [screen] Evaluating fish_k1400 (Gate B + AIME-30@4096 + HE-40@4096)..."
+    "  [screen] Evaluating fish_k1400 (Gate B + AIME-30@4096 + HE-40@4096)...",
+    ">>> [screen_fish_k1400] DIRECT=15/20 (biz=12/13, code=2/4, loops=0) | THINK=5/7 (math=2/3, code=3/4, closed=6/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1087.6s",
+    "Generating train split:   0%|          | 0/30 [00:00<?, ? examples/s]",
+    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 991.03 examples/s]",
+    "Generating test split:   0%|          | 0/30 [00:00<?, ? examples/s]",
+    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 8360.18 examples/s]"
   ]
 }
