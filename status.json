@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T00:03:20.980502+00:00",
-  "state": "RUNNING",
+  "updated_at": "2026-11-30T00:13:21.415201+00:00",
+  "state": "DONE",
   "overall_pct": 68.92,
-  "current_stage": "Starting\u2026",
-  "elapsed_str": "33h 44m",
+  "current_stage": "COMPLETE",
+  "elapsed_str": "33h 54m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 12:01 CET",
+  "eta_finish_local": "Nov 30, 12:11 CET",
   "gpu": {
-    "util_pct": 51,
-    "vram_used_gib": 47.6,
+    "util_pct": 0,
+    "vram_used_gib": 9.1,
     "vram_total_gib": 95.6,
-    "temp_c": 45,
-    "power_w": 160
+    "temp_c": 35,
+    "power_w": 90
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 639.58,
+    "balance": 637.72,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -420,20 +420,28 @@
       "think": "4/7",
       "closed": "7/7",
       "tool": "2/2"
+    },
+    {
+      "label": "QAT Cycle 2",
+      "direct": "15/20",
+      "code": "2/4",
+      "think": "6/7",
+      "closed": "7/7",
+      "tool": "2/2"
     }
   ],
   "log_tail": [
-    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 16.7MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 16.7MB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
-    "  ..._g64/layer_17.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
-    "  [hf-sync] pushed 5 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
+    "  [student] installed pure-PyTorch seq_idx ShortConvolution fallback",
+    "  [lora] attached r=16 scale=2.0 on 24 layers (0..23) | trainable=8.75M params (17.5 MB FP16)",
+    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
+    "=== LoRA SFT [lora_r16_L0_23]: 300 steps x 8x4096 (~9.83M tok) ===",
+    "  [lora-data] connected think_code: nvidia/OpenCodeReasoning (split_0/split_0)",
+    "  [lora-data] connected direct_code: ise-uiuc/Magicoder-OSS-Instruct-75K (default/train)",
+    "  [lora-data] connected direct_code: nvidia/Nemotron-Post-Training-Dataset-v1 (default/code)",
+    "  [lora-data] connected think_math: nvidia/OpenMathReasoning (default/cot)",
+    "  [lora-data] connected think_math: open-r1/OpenR1-Math-220k (default/train)",
+    "  [lora-data] connected think_general: open-thoughts/OpenThoughts3-1.2M (default/train)",
+    "  [lora-data] connected native_tool: nvidia/Nemotron-Post-Training-Dataset-v1 (default/tool_calling)",
+    "  [lora-data] connected json_biz_chat: NousResearch/Hermes-3-Dataset (default/train)"
   ]
 }
