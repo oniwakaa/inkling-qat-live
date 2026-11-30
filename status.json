@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T04:53:23.415051+00:00",
+  "updated_at": "2026-11-30T05:03:16.200465+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "38h 34m",
+  "elapsed_str": "38h 44m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 16:51 CET",
+  "eta_finish_local": "Nov 30, 17:01 CET",
   "gpu": {
-    "util_pct": 96,
-    "vram_used_gib": 23.3,
+    "util_pct": 97,
+    "vram_used_gib": 28.5,
     "vram_total_gib": 95.6,
     "temp_c": 59,
-    "power_w": 377
+    "power_w": 380
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 585.46,
+    "balance": 583.6,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,17 +431,17 @@
     }
   ],
   "log_tail": [
-    "Fetching 57 files:  70%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 40/57 [00:00<00:00, 195.73it/s]",
-    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:02<00:00, 28.21it/s] ",
+    "!!! FAILED STAGE 3: REAL BENCHMARKS (t5_lora, effort=high, B=96) rc=-15 !!!",
+    "================ STAGE 3: REAL BENCHMARKS (WINNING C2 BASE t5, effort=high, B=96) ================",
+    "=== HF Sync Down from oniwaka/inkling-2-mini-t5-g64-qat-staging ===",
+    "Fetching 57 files:   0%|          | 0/57 [00:00<?, ?it/s]",
+    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:00<00:00, 4100.57it/s]",
     "  [hf-sync] synced initial layers (24/24) + prior run1/ state",
     "=== PHASE 1: Prepare Upstream Checkpoint & Initial t5_g64 Layers ===",
     "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195/model-00001-of-00001.safetensors (19.53 GB)",
     "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
-    "  [lora] loaded lora_r16_L0_23.safetensors (r=16, scale=2.0, layers=0..23)",
-    "=== BENCHMARKING t5_lora (effort=high, max_tok=4096, B=96, VRAM=9.03 GB) ===",
-    "Generating test split:   0%|          | 0/164 [00:00<?, ? examples/s]",
-    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 164/164 [00:00<00:00, 51945.77 examples/s]",
+    "=== BENCHMARKING t5 (effort=high, max_tok=4096, B=96, VRAM=8.99 GB) ===",
     "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
   ]
 }
