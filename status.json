@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T05:53:16.281877+00:00",
+  "updated_at": "2026-11-30T06:03:24.751812+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "39h 34m",
+  "elapsed_str": "39h 44m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 17:51 CET",
+  "eta_finish_local": "Nov 30, 18:01 CET",
   "gpu": {
-    "util_pct": 97,
-    "vram_used_gib": 43.1,
+    "util_pct": 85,
+    "vram_used_gib": 68.9,
     "vram_total_gib": 95.6,
-    "temp_c": 59,
-    "power_w": 390
+    "temp_c": 50,
+    "power_w": 287
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 574.25,
+    "balance": 572.4,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,17 +431,17 @@
     }
   ],
   "log_tail": [
-    "!!! FAILED STAGE 3: REAL BENCHMARKS (t5_lora, effort=high, B=96) rc=-15 !!!",
-    "================ STAGE 3: REAL BENCHMARKS (WINNING C2 BASE t5, effort=high, B=96) ================",
-    "=== HF Sync Down from oniwaka/inkling-2-mini-t5-g64-qat-staging ===",
-    "Fetching 57 files:   0%|          | 0/57 [00:00<?, ?it/s]",
-    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:00<00:00, 4100.57it/s]",
+    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:00<00:00, 4018.07it/s]",
     "  [hf-sync] synced initial layers (24/24) + prior run1/ state",
     "=== PHASE 1: Prepare Upstream Checkpoint & Initial t5_g64 Layers ===",
     "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195/model-00001-of-00001.safetensors (19.53 GB)",
     "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
-    "=== BENCHMARKING t5 (effort=high, max_tok=4096, B=96, VRAM=8.99 GB) ===",
-    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
+    "  [fast-eval] pre-unpacked 24 ternary layers into BF16 cache in 0.7s (VRAM=52.18 GB)",
+    "=== BENCHMARKING t5 (effort=high, max_tok=4096, B=64, VRAM=52.18 GB) ===",
+    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.",
+    "    [batch 1/3] step 512/4096 | done=25/64 | 233 ms/step | vram=61.1 GB",
+    "    [batch 1/3] step 1024/4096 | done=47/64 | 241 ms/step | vram=65.9 GB",
+    "    [batch 1/3] step 1536/4096 | done=52/64 | 245 ms/step | vram=66.9 GB"
   ]
 }
