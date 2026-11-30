@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T19:36:11.179540+00:00",
+  "updated_at": "2026-11-30T19:44:52.722522+00:00",
   "state": "RUNNING",
-  "overall_pct": 1.88,
-  "current_stage": "1b. P1 FISH + Const-Chan",
-  "elapsed_str": "49m",
-  "eta_left_str": "13h 07m",
-  "eta_finish_local": "Dec 01, 09:43 CET",
+  "overall_pct": 3.4,
+  "current_stage": "1c. P1 Sparse Sweep",
+  "elapsed_str": "58m",
+  "eta_left_str": "12h 55m",
+  "eta_finish_local": "Dec 01, 09:39 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 98,
     "vram_used_gib": 69.3,
     "vram_total_gib": 95.6,
-    "temp_c": 48,
-    "power_w": 321
+    "temp_c": 56,
+    "power_w": 362
   },
-  "throughput_str": "553 tok/s",
-  "throughput_sub": "FISH mb 01/64",
+  "throughput_str": "847 tok/s",
+  "throughput_sub": "fish_k1400 step 001/200",
   "cu": {
-    "balance": 443.08,
+    "balance": 441.21,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -29,15 +29,15 @@
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
-      "status": "running",
-      "pct": 1.5625,
-      "detail": "mb 01/64 \u00b7 CE 0.2389 \u00b7 553 tok/s"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "64x4K FISH + |mean|/std logged"
     },
     {
       "name": "1c. P1 Sparse Sweep",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "5-way sweep + pure-bias + opt rank-1"
+      "status": "running",
+      "pct": 10.0,
+      "detail": "fish_k1400 step 001/200 \u00b7 CE 0.2504 \u00b7 847 tok/s (0/6 screened)"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 5/5] step 1024/1536 | active=2/4 | loops=0 | 135 ms/step | vram=52.7 GB",
-    "    [batch 5/5] step 1536/1536 | active=1/4 | loops=0 | 132 ms/step | vram=52.5 GB",
-    "    [batch 1/1] step 512/768 | active=46/64 | loops=0 | 238 ms/step | vram=60.5 GB",
-    "    [batch 1/1] step 768/768 | active=38/64 | loops=1 | 234 ms/step | vram=60.4 GB",
-    "  [collect] Code verified closed traces: 115/115",
-    "    [batch 1/2] all 64 finished at step 250/768 (168 ms/step, loops=0)",
-    "    [batch 2/2] all 56 finished at step 464/768 (154 ms/step, loops=0)",
-    "  [collect] Business/Tool verified closed traces: 58/58",
-    "  >>> [collect] Saved 288 verified on-policy traces (131,892 tok, 98,362 asst tok) -> /content/qat_out/sparse_edit/on_policy_pool.json",
+    "    model.layers.11.mlp_message_gate.down_proj.weight       -> [(4534, 14.588, -19.14426), (4331, 13.016, 31.28417), (2682, 11.888, 17.33582), (2027, 7.215, 24.40933), (378, 6.927, 16.08317)]",
+    "    model.layers.15.mlp_message_gate.down_proj.weight       -> [(4534, 14.429, -19.2901), (4331, 13.357, 31.33388), (2682, 12.794, 17.34692), (2027, 9.086, 25.78935), (378, 5.288, 12.60608)]",
+    "    model.layers.15.self_attn.o_proj.linear.weight          -> [(824, 3.48, -0.92717), (798, 3.104, -0.4425), (1047, 2.803, 0.62412), (61, 2.652, -0.49236), (828, 2.478, 0.51814)]",
+    "    model.layers.17.mlp_message_gate.down_proj.weight       -> [(4534, 14.193, -19.32077), (2682, 13.567, 17.34196), (4331, 13.452, 31.35619), (4414, 5.651, -3.46549), (3693, 4.967, -1.22648)]",
+    "    model.layers.19.self_attn.o_proj.linear.weight          -> [(1805, 3.165, -0.74234), (1822, 2.994, -1.03171), (1880, 2.809, 0.52918), (1890, 2.234, 0.68081), (1883, 2.186, -0.60999)]",
+    "    model.layers.2.self_attn.o_proj.linear.weight           -> [(460, 1.725, -0.55385), (11, 1.632, -0.63479), (1309, 1.587, 0.74126), (2008, 1.566, -0.07744), (1243, 1.511, -0.45877)]",
+    "    model.layers.3.self_attn.o_proj.linear.weight           -> [(1288, 2.015, -0.44072), (2222, 1.807, 0.72086), (212, 1.771, 0.27731), (1224, 1.61, -0.26944), (1124, 1.572, 0.48796)]",
+    "    model.layers.6.mlp_message_gate.down_proj.weight        -> [(4331, 14.085, 31.38553), (2682, 13.966, 17.33893), (4534, 13.353, -19.20018), (378, 10.937, 20.93462), (2110, 9.766, -17.64438)]",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "=== STAGE 2: FISH |grad| Mask (64 x 2x2048 = 262,144 tok) ===",
-    "  [fish] mb 01/64 | ce=0.2389 | 553 tok/s | peak=69.5 GB"
+    "  [const_col_top4] selected top-4 constant columns in L0..2 o_proj: [('model.layers.0.self_attn.o_proj.linear.weight', 1814, 3.271, 0.72555), ('model.layers.1.self_attn.o_proj.linear.weight', 2778, 2.656, -0.34341), ('model.layers.0.self_attn.o_proj.linear.weight', 340, 2.522, -0.29331), ('model.layers.1.self_attn.o_proj.linear.weight', 2802, 2.144, -0.36685)]",
+    "=== Sparse Train [fish_k1400]: k=1,400 across 58 tensors | 200 steps x 8x2048 (lr=3.0e-04) ===",
+    "  [fish_k1400] step 001/200 | ce=0.2504 | gn=0.193 | max|\u0394|=0.0000 | lr=1.50e-05 | 847 tok/s | peak=70.2 GB"
   ]
 }
