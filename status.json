@@ -1,401 +1,100 @@
 {
-  "updated_at": "2026-11-30T17:29:44.699298+00:00",
-  "state": "DONE",
-  "overall_pct": 100.0,
-  "current_stage": "Colab Complete \u00b7 VM Stopped (0.00 CU/hr)",
-  "elapsed_str": "49h 04m",
-  "eta_left_str": "0m",
-  "eta_finish_local": "Finished \u00b7 VM Stopped",
+  "updated_at": "2026-11-30T18:45:19.143001+00:00",
+  "state": "CHECK",
+  "overall_pct": 0.08,
+  "current_stage": "1. HF Sync & 20M Cache",
+  "elapsed_str": "52h 26m",
+  "eta_left_str": "30h 47m",
+  "eta_finish_local": "Dec 02, 02:32 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 0.0,
+    "util_pct": 58,
+    "vram_used_gib": 53.2,
     "vram_total_gib": 95.6,
-    "temp_c": 0,
-    "power_w": 0
+    "temp_c": 40,
+    "power_w": 175
   },
-  "throughput_str": "VM Stopped",
-  "throughput_sub": "3/4 Colab benches pushed to HF \u00b7 NIAH ready for M4",
+  "throughput_str": "\u2014",
+  "throughput_sub": "warming up",
   "cu": {
-    "balance": 454.77,
-    "rate_hr": 0.0,
-    "est_run_total": 344
+    "balance": 452.4,
+    "rate_hr": 11.2,
+    "est_run_total": 345
   },
   "matrix": [
     {
       "name": "1. HF Sync & 20M Cache",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "350 traces reused from HF (0m) \u00b7 20.0M tok exact-tail KL cache"
+      "status": "running",
+      "pct": 0.0,
+      "detail": "350 clean traces (HF cache) \u00b7 0 / 20.0M tok"
     },
     {
       "name": "2. QAT C1 L6..9",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.98358\u21920.37001 \u00b7 flip 1.397% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "2. QAT C1 L10..13",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.39688\u21920.32177 \u00b7 flip 0.986% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "2. QAT C1 L14..17",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.32738\u21920.26416 \u00b7 flip 0.837% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "2. QAT C2 L6..9",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.29081\u21920.24312 \u00b7 flip 1.252% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "2. QAT C2 L10..13",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.23099\u21920.22481 \u00b7 flip 1.079% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "2. QAT C2 L14..17",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.16582\u21920.21016 \u00b7 flip 0.193% \u00b7 220m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "0/100 steps"
     },
     {
       "name": "3. LoRA SFT (ablation)",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "CE 0.9678\u21920.5659 \u00b7 THINK 1/7 (discarded; C2 base kept)"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "pending"
     },
     {
       "name": "4a. Bench AIME 24+25 (60)",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "10/60 (16.67%) \u00b7 closed 15 \u00b7 loops 27 \u00b7 91m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "60 problems (effort=high, 16K)"
     },
     {
       "name": "4b. Bench HumanEval (164)",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "121/164 (73.78%) \u00b7 closed 133 \u00b7 loops 12 \u00b7 161m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "164 problems (effort=high, 16K)"
     },
     {
       "name": "4c. Bench MBPP (257)",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "176/257 (68.48%) \u00b7 closed 197 (89.3% on closed) \u00b7 loops 29 \u00b7 243m"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "257 problems (effort=high, 16K)"
     },
     {
       "name": "4d. Bench NIAH 16K\u2013128K",
       "status": "pending",
       "pct": 0.0,
-      "detail": "Skipped on Colab (Mac sleep \u2192 VM auto-stopped) \u00b7 run locally on M4 MLX"
+      "detail": "16K / 32K / 64K / 128K multi-needle"
     }
   ],
-  "kl_history": [
-    {
-      "stage": "c1_L6..9",
-      "step": 60,
-      "kl": 0.5392
-    },
-    {
-      "stage": "c1_L6..9",
-      "step": 70,
-      "kl": 0.3231
-    },
-    {
-      "stage": "c1_L6..9",
-      "step": 80,
-      "kl": 0.3558
-    },
-    {
-      "stage": "c1_L6..9",
-      "step": 90,
-      "kl": 0.3858
-    },
-    {
-      "stage": "c1_L6..9",
-      "step": 100,
-      "kl": 0.4288
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 1,
-      "kl": 0.3969
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 10,
-      "kl": 0.4169
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 20,
-      "kl": 0.4174
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 30,
-      "kl": 0.3181
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 40,
-      "kl": 0.3281
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 50,
-      "kl": 0.3691
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 60,
-      "kl": 0.3103
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 70,
-      "kl": 0.3091
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 80,
-      "kl": 0.2779
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 90,
-      "kl": 0.3263
-    },
-    {
-      "stage": "c1_L10..13",
-      "step": 100,
-      "kl": 0.4347
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 1,
-      "kl": 0.3274
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 10,
-      "kl": 0.2649
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 20,
-      "kl": 0.2804
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 30,
-      "kl": 0.3263
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 40,
-      "kl": 0.2308
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 50,
-      "kl": 0.2221
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 60,
-      "kl": 0.2972
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 70,
-      "kl": 0.3131
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 80,
-      "kl": 0.3133
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 90,
-      "kl": 0.2372
-    },
-    {
-      "stage": "c1_L14..17",
-      "step": 100,
-      "kl": 0.2779
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 1,
-      "kl": 0.2908
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 10,
-      "kl": 0.2939
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 20,
-      "kl": 0.2171
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 30,
-      "kl": 0.257
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 40,
-      "kl": 0.2029
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 50,
-      "kl": 0.2451
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 60,
-      "kl": 0.2083
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 70,
-      "kl": 0.2072
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 80,
-      "kl": 0.203
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 90,
-      "kl": 0.248
-    },
-    {
-      "stage": "c2_L6..9",
-      "step": 100,
-      "kl": 0.2569
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 1,
-      "kl": 0.231
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 10,
-      "kl": 0.211
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 20,
-      "kl": 0.3125
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 30,
-      "kl": 0.2777
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 40,
-      "kl": 0.2901
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 50,
-      "kl": 0.2127
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 60,
-      "kl": 0.2847
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 70,
-      "kl": 0.2781
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 80,
-      "kl": 0.2229
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 90,
-      "kl": 0.314
-    },
-    {
-      "stage": "c2_L10..13",
-      "step": 100,
-      "kl": 0.2606
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 1,
-      "kl": 0.1658
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 10,
-      "kl": 0.2285
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 20,
-      "kl": 0.2756
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 30,
-      "kl": 0.2421
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 40,
-      "kl": 0.1837
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 50,
-      "kl": 0.187
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 60,
-      "kl": 0.2113
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 70,
-      "kl": 0.1618
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 80,
-      "kl": 0.2506
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 90,
-      "kl": 0.2359
-    },
-    {
-      "stage": "c2_L14..17",
-      "step": 100,
-      "kl": 0.2608
-    }
-  ],
+  "kl_history": [],
   "scoreboard": [
     {
       "label": "Teacher BF16 (52.8 GB)",
@@ -412,39 +111,7 @@
       "think": "1/7",
       "closed": "1/7",
       "tool": "\u2014"
-    },
-    {
-      "label": "QAT Cycle 1 (6.28 GiB)",
-      "direct": "16/20",
-      "code": "3/4",
-      "think": "4/7",
-      "closed": "7/7",
-      "tool": "2/2"
-    },
-    {
-      "label": "QAT Cycle 2 (6.28 GiB)",
-      "direct": "15/20",
-      "code": "2/4",
-      "think": "6/7",
-      "closed": "7/7",
-      "tool": "2/2"
-    },
-    {
-      "label": "Real Bench (C2 t5 \u00b7 high 16K)",
-      "direct": "AIME 16.7%",
-      "code": "HE 73.8%",
-      "think": "MBPP 68.5%",
-      "closed": "HE 91%/MBPP 89%",
-      "tool": "NIAH \u2192 M4"
     }
   ],
-  "log_tail": [
-    "=== COLAB RUN COMPLETE & VM STOPPED (0.00 CU/hr, 454.77 CUs left) ===",
-    "  [C2 Base]   6.275 GiB t5_g64 pushed -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "  [Gate B]    DIRECT 15/20 | THINK 6/7 (ties BF16!) | TOOL 2/2 | LONG4K 2/2 | loops=0",
-    "  [AIME24+25] 10/60 (16.67%) | closed=15 (66.7% on closed) | loops=27 | trunc=18",
-    "  [HumanEval] 121/164 (73.78%) | closed=133 (90.98% on closed) | loops=12 | trunc=19",
-    "  [MBPP]      176/257 (68.48%) | closed=197 (89.34% on closed) | loops=29 | trunc=31",
-    "  [NIAH]      Run locally on Apple Silicon M4 MLX after pulling C2 weights"
-  ]
+  "log_tail": []
 }
