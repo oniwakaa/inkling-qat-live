@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T01:33:20.696054+00:00",
+  "updated_at": "2026-11-30T01:43:21.076757+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "35h 14m",
+  "elapsed_str": "35h 24m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 13:31 CET",
+  "eta_finish_local": "Nov 30, 13:41 CET",
   "gpu": {
-    "util_pct": 99,
+    "util_pct": 100,
     "vram_used_gib": 47.2,
     "vram_total_gib": 95.6,
     "temp_c": 63,
-    "power_w": 385
+    "power_w": 379
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 622.79,
+    "balance": 620.91,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,7 +431,6 @@
     }
   ],
   "log_tail": [
-    "  [lora-data] connected think_general: open-thoughts/OpenThoughts3-1.2M (default/train)",
     "  [lora-data] connected native_tool: nvidia/Nemotron-Post-Training-Dataset-v1 (default/tool_calling)",
     "  [lora-data] connected json_biz_chat: NousResearch/Hermes-3-Dataset (default/train)",
     "  [lora-data] skip json_biz_chat nvidia/Nemotron-Post-Training-Dataset-v1: ",
@@ -442,6 +441,7 @@
     "  [lora_r16_L0_23] step 0020/200 | ce=0.7135 | gn=0.280 | lr=1.49e-04 | 477 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0030/200 | ce=0.7923 | gn=0.277 | lr=1.45e-04 | 495 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0040/200 | ce=1.0675 | gn=0.253 | lr=1.41e-04 | 505 tok/s | peak=44.8 GB",
-    "  [lora_r16_L0_23] step 0050/200 | ce=0.6195 | gn=0.226 | lr=1.34e-04 | 511 tok/s | peak=44.8 GB"
+    "  [lora_r16_L0_23] step 0050/200 | ce=0.6195 | gn=0.226 | lr=1.34e-04 | 511 tok/s | peak=44.8 GB",
+    "  [lora_r16_L0_23] step 0060/200 | ce=0.4891 | gn=0.136 | lr=1.27e-04 | 515 tok/s | peak=44.8 GB"
   ]
 }
