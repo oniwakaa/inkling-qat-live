@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T02:23:23.829109+00:00",
+  "updated_at": "2026-11-30T02:33:16.391658+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "36h 04m",
+  "elapsed_str": "36h 14m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 14:21 CET",
+  "eta_finish_local": "Nov 30, 14:31 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 47.2,
     "vram_total_gib": 95.6,
-    "temp_c": 63,
-    "power_w": 398
+    "temp_c": 60,
+    "power_w": 380
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 613.43,
+    "balance": 611.56,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,7 +431,6 @@
     }
   ],
   "log_tail": [
-    "  [lora-data] active domains (9): [('synth_biz', 0.03), ('synth_long', 0.15), ('think_code', 0.2), ('direct_code', 0.12), ('think_math', 0.1), ('think_general', 0.1), ('native_tool', 0.1), ('json_biz_chat', 0.05), ('long_doc_hf', 0.15)]",
     "  [lora_r16_L0_23] step 0001/200 | ce=0.9678 | gn=0.462 | lr=2.50e-05 | 154 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0010/200 | ce=0.9439 | gn=0.279 | lr=1.50e-04 | 430 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0020/200 | ce=0.7135 | gn=0.280 | lr=1.49e-04 | 477 tok/s | peak=44.8 GB",
@@ -442,6 +441,7 @@
     "  [lora_r16_L0_23] step 0070/200 | ce=0.9143 | gn=0.395 | lr=1.18e-04 | 518 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0080/200 | ce=0.7415 | gn=0.226 | lr=1.08e-04 | 520 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0090/200 | ce=0.7999 | gn=0.282 | lr=9.77e-05 | 522 tok/s | peak=44.8 GB",
-    "  [lora_r16_L0_23] step 0100/200 | ce=0.8551 | gn=0.295 | lr=8.69e-05 | 524 tok/s | peak=44.8 GB"
+    "  [lora_r16_L0_23] step 0100/200 | ce=0.8551 | gn=0.295 | lr=8.69e-05 | 524 tok/s | peak=44.8 GB",
+    "  [lora_r16_L0_23] step 0110/200 | ce=0.5896 | gn=0.363 | lr=7.60e-05 | 525 tok/s | peak=44.8 GB"
   ]
 }
