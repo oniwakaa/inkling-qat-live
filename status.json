@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T19:44:52.722522+00:00",
+  "updated_at": "2026-11-30T20:02:29.303066+00:00",
   "state": "RUNNING",
   "overall_pct": 3.4,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "58m",
+  "elapsed_str": "1h 16m",
   "eta_left_str": "12h 55m",
-  "eta_finish_local": "Dec 01, 09:39 CET",
+  "eta_finish_local": "Dec 01, 09:57 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 69.3,
+    "util_pct": 32,
+    "vram_used_gib": 53.4,
     "vram_total_gib": 95.6,
-    "temp_c": 56,
-    "power_w": 362
+    "temp_c": 35,
+    "power_w": 119
   },
   "throughput_str": "847 tok/s",
-  "throughput_sub": "fish_k1400 step 001/200",
+  "throughput_sub": "fish_k1400 step 060/60",
   "cu": {
-    "balance": 441.21,
+    "balance": 438.37,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -37,7 +37,7 @@
       "name": "1c. P1 Sparse Sweep",
       "status": "running",
       "pct": 10.0,
-      "detail": "fish_k1400 step 001/200 \u00b7 CE 0.2504 \u00b7 847 tok/s (0/6 screened)"
+      "detail": "fish_k1400 step 060/60 \u00b7 CE 0.2325 \u00b7 847 tok/s (0/6 screened)"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    model.layers.11.mlp_message_gate.down_proj.weight       -> [(4534, 14.588, -19.14426), (4331, 13.016, 31.28417), (2682, 11.888, 17.33582), (2027, 7.215, 24.40933), (378, 6.927, 16.08317)]",
-    "    model.layers.15.mlp_message_gate.down_proj.weight       -> [(4534, 14.429, -19.2901), (4331, 13.357, 31.33388), (2682, 12.794, 17.34692), (2027, 9.086, 25.78935), (378, 5.288, 12.60608)]",
-    "    model.layers.15.self_attn.o_proj.linear.weight          -> [(824, 3.48, -0.92717), (798, 3.104, -0.4425), (1047, 2.803, 0.62412), (61, 2.652, -0.49236), (828, 2.478, 0.51814)]",
-    "    model.layers.17.mlp_message_gate.down_proj.weight       -> [(4534, 14.193, -19.32077), (2682, 13.567, 17.34196), (4331, 13.452, 31.35619), (4414, 5.651, -3.46549), (3693, 4.967, -1.22648)]",
-    "    model.layers.19.self_attn.o_proj.linear.weight          -> [(1805, 3.165, -0.74234), (1822, 2.994, -1.03171), (1880, 2.809, 0.52918), (1890, 2.234, 0.68081), (1883, 2.186, -0.60999)]",
-    "    model.layers.2.self_attn.o_proj.linear.weight           -> [(460, 1.725, -0.55385), (11, 1.632, -0.63479), (1309, 1.587, 0.74126), (2008, 1.566, -0.07744), (1243, 1.511, -0.45877)]",
-    "    model.layers.3.self_attn.o_proj.linear.weight           -> [(1288, 2.015, -0.44072), (2222, 1.807, 0.72086), (212, 1.771, 0.27731), (1224, 1.61, -0.26944), (1124, 1.572, 0.48796)]",
-    "    model.layers.6.mlp_message_gate.down_proj.weight        -> [(4331, 14.085, 31.38553), (2682, 13.966, 17.33893), (4534, 13.353, -19.20018), (378, 10.937, 20.93462), (2110, 9.766, -17.64438)]",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            \u001b[A\u001b[A",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            \u001b[A\u001b[A",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB, 2.76kB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB, 2.76kB/s  ",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
+    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            ",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "  [const_col_top4] selected top-4 constant columns in L0..2 o_proj: [('model.layers.0.self_attn.o_proj.linear.weight', 1814, 3.271, 0.72555), ('model.layers.1.self_attn.o_proj.linear.weight', 2778, 2.656, -0.34341), ('model.layers.0.self_attn.o_proj.linear.weight', 340, 2.522, -0.29331), ('model.layers.1.self_attn.o_proj.linear.weight', 2802, 2.144, -0.36685)]",
-    "=== Sparse Train [fish_k1400]: k=1,400 across 58 tensors | 200 steps x 8x2048 (lr=3.0e-04) ===",
-    "  [fish_k1400] step 001/200 | ce=0.2504 | gn=0.193 | max|\u0394|=0.0000 | lr=1.50e-05 | 847 tok/s | peak=70.2 GB"
+    "  [screen] Evaluating fish_k1400 (Gate B + AIME-30 + HumanEval-40)...",
+    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
   ]
 }
