@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T01:53:21.101255+00:00",
+  "updated_at": "2026-11-30T02:03:19.292521+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "35h 34m",
+  "elapsed_str": "35h 44m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 13:51 CET",
+  "eta_finish_local": "Nov 30, 14:01 CET",
   "gpu": {
     "util_pct": 99,
     "vram_used_gib": 47.2,
     "vram_total_gib": 95.6,
     "temp_c": 63,
-    "power_w": 383
+    "power_w": 398
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 619.06,
+    "balance": 617.2,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,7 +431,6 @@
     }
   ],
   "log_tail": [
-    "  [lora-data] connected json_biz_chat: NousResearch/Hermes-3-Dataset (default/train)",
     "  [lora-data] skip json_biz_chat nvidia/Nemotron-Post-Training-Dataset-v1: ",
     "  [lora-data] connected long_doc_hf: zai-org/LongAlign-10k (default/train)",
     "  [lora-data] active domains (9): [('synth_biz', 0.03), ('synth_long', 0.15), ('think_code', 0.2), ('direct_code', 0.12), ('think_math', 0.1), ('think_general', 0.1), ('native_tool', 0.1), ('json_biz_chat', 0.05), ('long_doc_hf', 0.15)]",
@@ -442,6 +441,7 @@
     "  [lora_r16_L0_23] step 0040/200 | ce=1.0675 | gn=0.253 | lr=1.41e-04 | 505 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0050/200 | ce=0.6195 | gn=0.226 | lr=1.34e-04 | 511 tok/s | peak=44.8 GB",
     "  [lora_r16_L0_23] step 0060/200 | ce=0.4891 | gn=0.136 | lr=1.27e-04 | 515 tok/s | peak=44.8 GB",
-    "  [lora_r16_L0_23] step 0070/200 | ce=0.9143 | gn=0.395 | lr=1.18e-04 | 518 tok/s | peak=44.8 GB"
+    "  [lora_r16_L0_23] step 0070/200 | ce=0.9143 | gn=0.395 | lr=1.18e-04 | 518 tok/s | peak=44.8 GB",
+    "  [lora_r16_L0_23] step 0080/200 | ce=0.7415 | gn=0.226 | lr=1.08e-04 | 520 tok/s | peak=44.8 GB"
   ]
 }
