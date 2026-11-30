@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T06:43:24.868519+00:00",
+  "updated_at": "2026-11-30T06:53:17.004277+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "40h 24m",
+  "elapsed_str": "40h 34m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 18:41 CET",
+  "eta_finish_local": "Nov 30, 18:51 CET",
   "gpu": {
-    "util_pct": 81,
-    "vram_used_gib": 82.6,
+    "util_pct": 89,
+    "vram_used_gib": 69.0,
     "vram_total_gib": 95.6,
-    "temp_c": 48,
-    "power_w": 260
+    "temp_c": 50,
+    "power_w": 282
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 564.93,
+    "balance": 563.06,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,17 +431,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 2/3] step 1536/4096 | done=44/64 | 258 ms/step | vram=67.1 GB",
-    "    [batch 2/3] step 2048/4096 | done=47/64 | 261 ms/step | vram=68.2 GB",
-    "    [batch 2/3] step 2560/4096 | done=48/64 | 264 ms/step | vram=69.2 GB",
-    "    [batch 2/3] step 3072/4096 | done=48/64 | 266 ms/step | vram=70.3 GB",
-    "    [batch 2/3] step 3584/4096 | done=48/64 | 268 ms/step | vram=71.4 GB",
-    "    [batch 2/3] step 4096/4096 | done=48/64 | 271 ms/step | vram=72.4 GB",
-    "    [batch 3/3] step 512/4096 | done=1/36 | 211 ms/step | vram=59.4 GB",
-    "    [batch 3/3] step 1024/4096 | done=20/36 | 218 ms/step | vram=60.3 GB",
-    "    [batch 3/3] step 1536/4096 | done=26/36 | 215 ms/step | vram=60.9 GB",
-    "    [batch 3/3] step 2048/4096 | done=27/36 | 213 ms/step | vram=61.5 GB",
-    "    [batch 3/3] step 2560/4096 | done=28/36 | 212 ms/step | vram=62.1 GB",
-    "    [batch 3/3] step 3072/4096 | done=29/36 | 211 ms/step | vram=62.7 GB"
+    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "Generating train split:   0%|          | 0/120 [00:00<?, ? examples/s]",
+    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 120/120 [00:00<00:00, 49661.22 examples/s]",
+    "Generating test split:   0%|          | 0/257 [00:00<?, ? examples/s]",
+    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 257/257 [00:00<00:00, 170424.68 examples/s]",
+    "Generating validation split:   0%|          | 0/43 [00:00<?, ? examples/s]",
+    "Generating validation split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 43/43 [00:00<00:00, 37676.01 examples/s]",
+    "Generating prompt split:   0%|          | 0/7 [00:00<?, ? examples/s]",
+    "Generating prompt split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 7/7 [00:00<00:00, 6441.45 examples/s]",
+    "    [batch 1/5] step 512/4096 | done=31/64 | 221 ms/step | vram=60.4 GB",
+    "    [batch 1/5] step 1024/4096 | done=41/64 | 231 ms/step | vram=65.7 GB",
+    "    [batch 1/5] step 1536/4096 | done=42/64 | 241 ms/step | vram=66.8 GB"
   ]
 }
