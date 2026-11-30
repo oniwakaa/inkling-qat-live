@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T05:13:15.780497+00:00",
+  "updated_at": "2026-11-30T05:23:21.211973+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "38h 54m",
+  "elapsed_str": "39h 04m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 17:11 CET",
+  "eta_finish_local": "Nov 30, 17:21 CET",
   "gpu": {
     "util_pct": 96,
     "vram_used_gib": 37.6,
     "vram_total_gib": 95.6,
-    "temp_c": 60,
-    "power_w": 388
+    "temp_c": 61,
+    "power_w": 390
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 581.73,
+    "balance": 579.86,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
