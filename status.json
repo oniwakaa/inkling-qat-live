@@ -1,43 +1,43 @@
 {
-  "updated_at": "2026-11-30T20:02:29.303066+00:00",
-  "state": "RUNNING",
-  "overall_pct": 3.4,
-  "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "1h 16m",
-  "eta_left_str": "12h 55m",
-  "eta_finish_local": "Dec 01, 09:57 CET",
+  "updated_at": "2026-11-30T20:33:09.369944+00:00",
+  "state": "STOPPED",
+  "overall_pct": 0.0,
+  "current_stage": "Waiting / Decision Gate",
+  "elapsed_str": "1h 46m",
+  "eta_left_str": "13h 22m",
+  "eta_finish_local": "Dec 01, 10:55 CET",
   "gpu": {
-    "util_pct": 32,
-    "vram_used_gib": 53.4,
+    "util_pct": 0,
+    "vram_used_gib": 0.0,
     "vram_total_gib": 95.6,
-    "temp_c": 35,
-    "power_w": 119
+    "temp_c": 0,
+    "power_w": 0
   },
-  "throughput_str": "847 tok/s",
-  "throughput_sub": "fish_k1400 step 060/60",
+  "throughput_str": "\u2014",
+  "throughput_sub": "Waiting / Decision Gate",
   "cu": {
-    "balance": 438.37,
-    "rate_hr": 11.2,
+    "balance": 433.72,
+    "rate_hr": 0.0,
     "est_run_total": 150
   },
   "matrix": [
     {
       "name": "1a. P1 On-Policy Pool",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "288 traces"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "HF sync & model load"
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "64x4K FISH + |mean|/std logged"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "64x4K |grad| mask"
     },
     {
       "name": "1c. P1 Sparse Sweep",
-      "status": "running",
-      "pct": 10.0,
-      "detail": "fish_k1400 step 060/60 \u00b7 CE 0.2325 \u00b7 847 tok/s (0/6 screened)"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "5-way sweep + pure-bias + opt rank-1"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
@@ -101,18 +101,5 @@
       "tool": "2/2"
     }
   ],
-  "log_tail": [
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB, 2.76kB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB, 2.76kB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
-    "  ...as/fish_k1400.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 33.0kB / 33.0kB            ",
-    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "  [screen] Evaluating fish_k1400 (Gate B + AIME-30 + HumanEval-40)...",
-    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel."
-  ]
+  "log_tail": []
 }
