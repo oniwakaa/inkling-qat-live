@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T06:03:24.751812+00:00",
+  "updated_at": "2026-11-30T06:13:21.175713+00:00",
   "state": "DONE",
   "overall_pct": 68.92,
   "current_stage": "COMPLETE",
-  "elapsed_str": "39h 44m",
+  "elapsed_str": "39h 54m",
   "eta_left_str": "10h 58m",
-  "eta_finish_local": "Nov 30, 18:01 CET",
+  "eta_finish_local": "Nov 30, 18:11 CET",
   "gpu": {
-    "util_pct": 85,
-    "vram_used_gib": 68.9,
+    "util_pct": 87,
+    "vram_used_gib": 75.6,
     "vram_total_gib": 95.6,
-    "temp_c": 50,
-    "power_w": 287
+    "temp_c": 52,
+    "power_w": 301
   },
   "throughput_str": "\u2014",
   "throughput_sub": "warming up",
   "cu": {
-    "balance": 572.4,
+    "balance": 570.52,
     "rate_hr": 11.2,
     "est_run_total": 395
   },
@@ -431,10 +431,6 @@
     }
   ],
   "log_tail": [
-    "Fetching 57 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 57/57 [00:00<00:00, 4018.07it/s]",
-    "  [hf-sync] synced initial layers (24/24) + prior run1/ state",
-    "=== PHASE 1: Prepare Upstream Checkpoint & Initial t5_g64 Layers ===",
-    "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/c9d028302cd0f035fdf8e7e91f089a4ce94d2195/model-00001-of-00001.safetensors (19.53 GB)",
     "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
     "  [fast-eval] pre-unpacked 24 ternary layers into BF16 cache in 0.7s (VRAM=52.18 GB)",
@@ -442,6 +438,10 @@
     "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.",
     "    [batch 1/3] step 512/4096 | done=25/64 | 233 ms/step | vram=61.1 GB",
     "    [batch 1/3] step 1024/4096 | done=47/64 | 241 ms/step | vram=65.9 GB",
-    "    [batch 1/3] step 1536/4096 | done=52/64 | 245 ms/step | vram=66.9 GB"
+    "    [batch 1/3] step 1536/4096 | done=52/64 | 245 ms/step | vram=66.9 GB",
+    "    [batch 1/3] step 2048/4096 | done=53/64 | 247 ms/step | vram=68.0 GB",
+    "    [batch 1/3] step 2560/4096 | done=54/64 | 249 ms/step | vram=69.1 GB",
+    "    [batch 1/3] step 3072/4096 | done=54/64 | 252 ms/step | vram=70.2 GB",
+    "    [batch 1/3] step 3584/4096 | done=54/64 | 254 ms/step | vram=71.2 GB"
   ]
 }
