@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-30T15:23:15.878022+00:00",
-  "state": "RUNNING",
-  "overall_pct": 98.71,
-  "current_stage": "4c. Bench MBPP (257)",
+  "updated_at": "2026-11-30T17:29:44.699298+00:00",
+  "state": "DONE",
+  "overall_pct": 100.0,
+  "current_stage": "Colab Complete \u00b7 VM Stopped (0.00 CU/hr)",
   "elapsed_str": "49h 04m",
-  "eta_left_str": "24m",
-  "eta_finish_local": "Nov 30, 16:47 CET",
+  "eta_left_str": "0m",
+  "eta_finish_local": "Finished \u00b7 VM Stopped",
   "gpu": {
-    "util_pct": 59,
-    "vram_used_gib": 64.8,
+    "util_pct": 0,
+    "vram_used_gib": 0.0,
     "vram_total_gib": 95.6,
-    "temp_c": 43,
-    "power_w": 195
+    "temp_c": 0,
+    "power_w": 0
   },
-  "throughput_str": "143 ms/step",
-  "throughput_sub": "batch 5/6 \u00b7 active 4/48 (16K high)",
+  "throughput_str": "VM Stopped",
+  "throughput_sub": "3/4 Colab benches pushed to HF \u00b7 NIAH ready for M4",
   "cu": {
-    "balance": 467.79,
-    "rate_hr": 11.2,
+    "balance": 454.77,
+    "rate_hr": 0.0,
     "est_run_total": 344
   },
   "matrix": [
@@ -83,15 +83,15 @@
     },
     {
       "name": "4c. Bench MBPP (257)",
-      "status": "running",
-      "pct": 82.8,
-      "detail": "batch 5/6 \u00b7 step 15872/16384 \u00b7 active 4/48 \u00b7 143ms/tok \u00b7 loops 3"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "176/257 (68.48%) \u00b7 closed 197 (89.3% on closed) \u00b7 loops 29 \u00b7 243m"
     },
     {
       "name": "4d. Bench NIAH 16K\u2013128K",
       "status": "pending",
       "pct": 0.0,
-      "detail": "16K / 32K / 64K / 128K multi-needle"
+      "detail": "Skipped on Colab (Mac sleep \u2192 VM auto-stopped) \u00b7 run locally on M4 MLX"
     }
   ],
   "kl_history": [
@@ -431,25 +431,20 @@
     },
     {
       "label": "Real Bench (C2 t5 \u00b7 high 16K)",
-      "direct": "AIME 16.67%",
-      "code": "HE 73.78%",
-      "think": "MBPP \u2026",
-      "closed": "NIAH \u2026",
-      "tool": "16K\u2013128K"
+      "direct": "AIME 16.7%",
+      "code": "HE 73.8%",
+      "think": "MBPP 68.5%",
+      "closed": "HE 91%/MBPP 89%",
+      "tool": "NIAH \u2192 M4"
     }
   ],
   "log_tail": [
-    "    [batch 5/6] step 10240/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.3 GB",
-    "    [batch 5/6] step 10752/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.4 GB",
-    "    [batch 5/6] step 11264/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.5 GB",
-    "    [batch 5/6] step 11776/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.5 GB",
-    "    [batch 5/6] step 12288/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.6 GB",
-    "    [batch 5/6] step 12800/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.7 GB",
-    "    [batch 5/6] step 13312/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.7 GB",
-    "    [batch 5/6] step 13824/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.8 GB",
-    "    [batch 5/6] step 14336/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.9 GB",
-    "    [batch 5/6] step 14848/16384 | active=4/48 | loops=3 | 143 ms/step | vram=54.9 GB",
-    "    [batch 5/6] step 15360/16384 | active=4/48 | loops=3 | 143 ms/step | vram=55.0 GB",
-    "    [batch 5/6] step 15872/16384 | active=4/48 | loops=3 | 143 ms/step | vram=55.1 GB"
+    "=== COLAB RUN COMPLETE & VM STOPPED (0.00 CU/hr, 454.77 CUs left) ===",
+    "  [C2 Base]   6.275 GiB t5_g64 pushed -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "  [Gate B]    DIRECT 15/20 | THINK 6/7 (ties BF16!) | TOOL 2/2 | LONG4K 2/2 | loops=0",
+    "  [AIME24+25] 10/60 (16.67%) | closed=15 (66.7% on closed) | loops=27 | trunc=18",
+    "  [HumanEval] 121/164 (73.78%) | closed=133 (90.98% on closed) | loops=12 | trunc=19",
+    "  [MBPP]      176/257 (68.48%) | closed=197 (89.34% on closed) | loops=29 | trunc=31",
+    "  [NIAH]      Run locally on Apple Silicon M4 MLX after pulling C2 weights"
   ]
 }
