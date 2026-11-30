@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T23:47:35.759629+00:00",
+  "updated_at": "2026-11-30T23:56:36.471373+00:00",
   "state": "RUNNING",
   "overall_pct": 5.95,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "5h 01m",
+  "elapsed_str": "5h 10m",
   "eta_left_str": "12h 34m",
-  "eta_finish_local": "Dec 01, 13:22 CET",
+  "eta_finish_local": "Dec 01, 13:31 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 70.9,
+    "util_pct": 31,
+    "vram_used_gib": 52.9,
     "vram_total_gib": 95.6,
-    "temp_c": 53,
-    "power_w": 367
+    "temp_c": 31,
+    "power_w": 119
   },
-  "throughput_str": "881 tok/s",
-  "throughput_sub": "rand_k4096 step 025/60",
+  "throughput_str": "882 tok/s",
+  "throughput_sub": "rand_k4096 step 060/60",
   "cu": {
-    "balance": 403.39,
+    "balance": 401.51,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -37,7 +37,7 @@
       "name": "1c. P1 Sparse Sweep",
       "status": "running",
       "pct": 50.0,
-      "detail": "rand_k4096 step 025/60 \u00b7 CE 0.3324 \u00b7 881 tok/s (3/6 screened)"
+      "detail": "rand_k4096 step 060/60 \u00b7 CE 0.2455 \u00b7 882 tok/s (3/6 screened)"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 1024/4096 | active=10/40 | loops=1 | 196 ms/step | vram=55.3 GB",
-    "    [batch 1/1] step 1536/4096 | active=4/40 | loops=2 | 181 ms/step | vram=54.0 GB",
-    "    [batch 1/1] step 2048/4096 | active=4/40 | loops=2 | 171 ms/step | vram=54.1 GB",
-    "    [batch 1/1] step 2560/4096 | active=3/40 | loops=2 | 164 ms/step | vram=53.9 GB",
-    "    [batch 1/1] step 3072/4096 | active=3/40 | loops=2 | 160 ms/step | vram=53.9 GB",
-    "    [batch 1/1] step 3584/4096 | active=3/40 | loops=2 | 157 ms/step | vram=54.0 GB",
-    "    [batch 1/1] step 4096/4096 | active=3/40 | loops=2 | 154 ms/step | vram=54.0 GB",
-    "  >>> [screen fish_k16384] GateB=15/20/4/7 (ok=False) | AIME-30=3/30 (closed=5, loops=4) | HE-40=34/40 (closed=35, loops=2)",
+    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            \u001b[A\u001b[A",
+    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            \u001b[A\u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            \u001b[A\u001b[A",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB, 12.3kB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB, 12.3kB/s  ",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
+    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            ",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "=== Sparse Train [rand_k4096]: k=4,096 across 273 tensors | 60 steps x 4x2048 (lr=3.0e-04) ===",
-    "  [rand_k4096] step 001/60 | ce=0.3191 | gn=0.003 | max|\u0394|=0.0000 | lr=3.00e-05 | 875 tok/s | peak=72.3 GB",
-    "  [rand_k4096] step 025/60 | ce=0.3324 | gn=0.004 | max|\u0394|=0.0058 | lr=2.51e-04 | 881 tok/s | peak=72.3 GB"
+    "  [screen] Evaluating rand_k4096 (Gate B + AIME-30@4096 + HE-40@4096)..."
   ]
 }
