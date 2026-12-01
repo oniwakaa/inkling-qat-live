@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T00:11:31.144327+00:00",
+  "updated_at": "2026-12-01T00:20:33.989463+00:00",
   "state": "RUNNING",
   "overall_pct": 5.95,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "5h 25m",
+  "elapsed_str": "5h 34m",
   "eta_left_str": "12h 34m",
-  "eta_finish_local": "Dec 01, 13:46 CET",
+  "eta_finish_local": "Dec 01, 13:55 CET",
   "gpu": {
-    "util_pct": 70,
+    "util_pct": 74,
     "vram_used_gib": 64.0,
     "vram_total_gib": 95.6,
-    "temp_c": 39,
-    "power_w": 208
+    "temp_c": 41,
+    "power_w": 243
   },
   "throughput_str": "882 tok/s",
   "throughput_sub": "rand_k4096 step 060/60",
   "cu": {
-    "balance": 398.73,
+    "balance": 396.86,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            \u001b[A\u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
     "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB, 12.3kB/s  ",
     "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB, 12.3kB/s  ",
     "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ...as/rand_k4096.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  126kB /  126kB            ",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "  [screen] Evaluating rand_k4096 (Gate B + AIME-30@4096 + HE-40@4096)...",
-    ">>> [screen_rand_k4096] DIRECT=15/20 (biz=12/13, code=2/4, loops=0) | THINK=4/7 (math=3/3, code=1/4, closed=6/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1139.6s"
+    ">>> [screen_rand_k4096] DIRECT=15/20 (biz=12/13, code=2/4, loops=0) | THINK=4/7 (math=3/3, code=1/4, closed=6/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1139.6s",
+    "    [batch 1/1] step 512/4096 | active=29/30 | loops=1 | 186 ms/step | vram=59.6 GB",
+    "    [batch 1/1] step 1024/4096 | active=26/30 | loops=3 | 191 ms/step | vram=59.5 GB",
+    "    [batch 1/1] step 1536/4096 | active=23/30 | loops=3 | 191 ms/step | vram=59.2 GB",
+    "    [batch 1/1] step 2048/4096 | active=18/30 | loops=7 | 188 ms/step | vram=58.3 GB",
+    "    [batch 1/1] step 2560/4096 | active=16/30 | loops=8 | 186 ms/step | vram=58.1 GB"
   ]
 }
