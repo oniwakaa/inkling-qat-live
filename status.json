@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T03:35:07.527309+00:00",
+  "updated_at": "2026-12-01T03:44:14.175666+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "8h 48m",
+  "elapsed_str": "8h 57m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 16:46 CET",
+  "eta_finish_local": "Dec 01, 16:55 CET",
   "gpu": {
-    "util_pct": 66,
-    "vram_used_gib": 76.3,
+    "util_pct": 31,
+    "vram_used_gib": 59.5,
     "vram_total_gib": 95.6,
-    "temp_c": 42,
-    "power_w": 248
+    "temp_c": 33,
+    "power_w": 122
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 360.42,
+    "balance": 359.52,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 8704/16384 | active=10/40 | loops=18 | 188 ms/step | vram=57.2 GB",
-    "    [batch 1/1] step 9216/16384 | active=10/40 | loops=18 | 187 ms/step | vram=57.3 GB",
-    "    [batch 1/1] step 9728/16384 | active=10/40 | loops=18 | 186 ms/step | vram=57.5 GB",
-    "    [batch 1/1] step 10240/16384 | active=10/40 | loops=18 | 185 ms/step | vram=57.7 GB",
-    "    [batch 1/1] step 10752/16384 | active=10/40 | loops=18 | 185 ms/step | vram=57.9 GB",
-    "    [batch 1/1] step 11264/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.0 GB",
-    "    [batch 1/1] step 11776/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.2 GB",
     "    [batch 1/1] step 12288/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.4 GB",
     "    [batch 1/1] step 12800/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.5 GB",
     "    [batch 1/1] step 13312/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.7 GB",
     "    [batch 1/1] step 13824/16384 | active=10/40 | loops=18 | 184 ms/step | vram=58.9 GB",
-    "    [batch 1/1] step 14336/16384 | active=10/40 | loops=18 | 184 ms/step | vram=59.0 GB"
+    "    [batch 1/1] step 14336/16384 | active=10/40 | loops=18 | 184 ms/step | vram=59.0 GB",
+    "    [batch 1/1] step 14848/16384 | active=10/40 | loops=18 | 183 ms/step | vram=59.2 GB",
+    "    [batch 1/1] step 15360/16384 | active=10/40 | loops=18 | 184 ms/step | vram=59.4 GB",
+    "    [batch 1/1] step 15872/16384 | active=10/40 | loops=18 | 184 ms/step | vram=59.5 GB",
+    "    [batch 1/1] step 16384/16384 | active=10/40 | loops=18 | 184 ms/step | vram=59.7 GB",
+    "=== Phase 1b (Eq. 2): Contrasting 18 looping vs 12 closed traces ===",
+    "  [rank1] model.layers.20.self_attn.o_proj.linear: spike=177.89 (loop=2.051 vs closed=0.011), cols=64, alpha=2.0",
+    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=2.0"
   ]
 }
