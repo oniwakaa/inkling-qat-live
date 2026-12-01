@@ -1,55 +1,55 @@
 {
-  "updated_at": "2026-12-01T17:59:26.720008+00:00",
+  "updated_at": "2026-12-01T18:45:10.341008+00:00",
   "state": "RUNNING",
-  "overall_pct": 27.2,
+  "overall_pct": 0.0,
   "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "23h 13m",
-  "eta_left_str": "8h 21m",
-  "eta_finish_local": "Dec 02, 03:20 CET",
+  "elapsed_str": "23h 58m",
+  "eta_left_str": "11h 28m",
+  "eta_finish_local": "Dec 02, 07:13 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 78.9,
+    "util_pct": 97,
+    "vram_used_gib": 54.7,
     "vram_total_gib": 95.6,
-    "temp_c": 53,
-    "power_w": 386
+    "temp_c": 47,
+    "power_w": 372
   },
-  "throughput_str": "892 tok/s",
-  "throughput_sub": "const_col_top4 step 060/60",
+  "throughput_str": "\u2014",
+  "throughput_sub": "Waiting / Decision Gate",
   "cu": {
-    "balance": 199.89,
+    "balance": 196.23,
     "rate_hr": 11.2,
     "est_run_total": 128
   },
   "matrix": [
     {
       "name": "1a. P1 On-Policy Pool",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "cached pool"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "HF sync & model load"
     },
     {
       "name": "1b. P1 FISH + Const-Chan",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "64x4K FISH + |mean|/std logged"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "64x4K |grad| mask"
     },
     {
       "name": "1c. P1 Sparse Sweep",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "7 screened \u00b7 winner selected"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "5-way sweep + pure-bias + opt rank-1"
     },
     {
       "name": "1d. P1 Gate S1 + NIAH",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "Gate B + NIAH + AIME/HE pushed to HF"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "Gate B + NIAH + AIME/HE (greedy+sampled)"
     },
     {
       "name": "2a. P2 QAT L18..20",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.26998\u21920.20364 \u00b7 flip 0.118%"
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "100 steps (outer QAT)"
     },
     {
       "name": "2b. P2 QAT L21..23",
@@ -82,63 +82,7 @@
       "detail": "Strength sweep + 4-bench + M4 export"
     }
   ],
-  "kl_history": [
-    {
-      "stage": "s2_L18..20",
-      "step": 1,
-      "kl": 0.27
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 10,
-      "kl": 0.1846
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 20,
-      "kl": 0.173
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 30,
-      "kl": 0.2726
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 40,
-      "kl": 0.2665
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 50,
-      "kl": 0.2346
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 60,
-      "kl": 0.226
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 70,
-      "kl": 0.197
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 80,
-      "kl": 0.2206
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 90,
-      "kl": 0.1794
-    },
-    {
-      "stage": "s2_L18..20",
-      "step": 100,
-      "kl": 0.2033
-    }
-  ],
+  "kl_history": [],
   "scoreboard": [
     {
       "label": "Teacher BF16 (52.8 GB)",
@@ -155,28 +99,20 @@
       "think": "AIME 16.7%",
       "closed": "AIME 25%",
       "tool": "2/2"
-    },
-    {
-      "label": "P1 Sparse Edit (Gate S1)",
-      "direct": "AIME(g) 18.33%",
-      "code": "HE(g) 75.0%",
-      "think": "AIME(s) 20.0%",
-      "closed": "cl 21/60",
-      "tool": "run2_edited"
     }
   ],
   "log_tail": [
-    "  ..._g64/layer_20.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.9MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.9MB/s  ",
+    "New Data Upload               : |          |  0.00B /  0.00B,  0.00B/s  ",
     "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ..._g64/layer_20.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
+    "No files have been modified since last commit. Skipping to prevent empty commit.",
+    "No files have been modified since last commit. Skipping to prevent empty commit.",
     "  [hf-sync] pushed 4 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "=== STAGE s2_L21..23: Unfreezing [21, 22, 23] (3.06B STE params, 100 steps) ===",
     "  [L21] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.1%)",
     "  [L22] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=85.0%)",
     "  [L23] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=85.7%)",
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)"
+    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
+    "  [s2_L21..23] fast nograd prefix L0..20 | micro_bs=1 x grad_accum=16"
   ]
 }
