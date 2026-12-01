@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T05:44:15.060717+00:00",
-  "state": "CHECK",
+  "updated_at": "2026-12-01T05:53:14.884229+00:00",
+  "state": "RUNNING",
   "overall_pct": 9.72,
   "current_stage": "1d. P1 Gate S1 + NIAH",
-  "elapsed_str": "10h 57m",
+  "elapsed_str": "11h 06m",
   "eta_left_str": "12h 04m",
-  "eta_finish_local": "Dec 01, 18:48 CET",
+  "eta_finish_local": "Dec 01, 18:57 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 0.6,
+    "util_pct": 80,
+    "vram_used_gib": 57.7,
     "vram_total_gib": 95.6,
-    "temp_c": 31,
-    "power_w": 86
+    "temp_c": 45,
+    "power_w": 229
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 337.1,
+    "balance": 335.23,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    return forward_call(*args, **kwargs)",
-    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/inkling2_loop/modeling_inkling2_loop.py\", line 824, in forward",
-    "    final_hidden_states = self.experts(hidden_states_reshaped, selected_experts, routing_weights)",
-    "  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1783, in _wrapped_call_impl",
-    "    return self._call_impl(*args, **kwargs)",
-    "           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^",
-    "  File \"/usr/local/lib/python3.13/dist-packages/torch/nn/modules/module.py\", line 1794, in _call_impl",
-    "    return forward_call(*args, **kwargs)",
-    "  File \"/content/edge-rl-specialist/scripts/colab_sparse_loop_edit.py\", line 349, in forward",
-    "    weighted = (y.float() * rw)[inv_perm]",
-    "                ~~~~~~~~~~^~~~",
-    "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 4.06 GiB. GPU 0 has a total capacity of 94.97 GiB of which 2.05 GiB is free. Process 808 has 642.00 MiB memory in use. Including non-PyTorch memory, this process has 92.29 GiB memory in use. Of the allocated memory 78.61 GiB is allocated by PyTorch, and 13.02 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)"
+    "  Upstream safetensors: /root/.cache/huggingface/hub/models--thinkingmachines--Inkling-2-Mini/snapshots/fcd43a4241eb71e9f56f5f4d4bb125438cc613d9/model-00001-of-00001.safetensors (19.53 GB)",
+    "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
+    "=== Loading Cycle 2 Base (4-bit-parity non-experts + pre-unpacked BF16 t5_g64 experts) ===",
+    "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
+    "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.5s (VRAM=52.18 GB)",
+    "  [gate_s1] resuming directly from cached /content/qat_out/sparse_edit/winner_delta.safetensors (combo_fish_k1400_s05_rank1_a2)",
+    "=== STAGE 5: FULL GATE S1 EVALUATION (combo_fish_k1400_s05_rank1_a2) ===",
+    "  [Gate S1] Running unedited Cycle 2 sampled AIME control (T=0.6, top_p=0.95, pp=0.5, bs=30)...",
+    "    [batch 1/2] step 512/16384 | active=29/30 | loops=0 | 175 ms/step | vram=56.1 GB",
+    "    [batch 1/2] step 1024/16384 | active=27/30 | loops=0 | 178 ms/step | vram=58.0 GB",
+    "    [batch 1/2] step 1536/16384 | active=26/30 | loops=0 | 181 ms/step | vram=58.2 GB",
+    "    [batch 1/2] step 2048/16384 | active=24/30 | loops=1 | 182 ms/step | vram=58.1 GB"
   ]
 }
