@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T04:35:07.944051+00:00",
+  "updated_at": "2026-12-01T04:44:08.300321+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "9h 48m",
+  "elapsed_str": "9h 57m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 17:46 CET",
+  "eta_finish_local": "Dec 01, 17:55 CET",
   "gpu": {
-    "util_pct": 32,
-    "vram_used_gib": 53.3,
+    "util_pct": 78,
+    "vram_used_gib": 64.1,
     "vram_total_gib": 95.6,
-    "temp_c": 31,
-    "power_w": 122
+    "temp_c": 45,
+    "power_w": 235
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 349.26,
+    "balance": 348.33,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,10 +102,6 @@
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ..._s05_rank1_a2.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB,  345kB/s  ",
     "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB,  345kB/s  ",
     "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ..._s05_rank1_a2.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            ",
@@ -113,6 +109,10 @@
     "  >>> [Phase 1b combo_fish_k1400_s05_rank1_a2] GateB=15/20/6/7 (ok=False) | AIME-30=6/30 (closed=8, loops=2) | HE-40=32/40",
     "=== Phase 1b (Eq. 2): Contrasting 18 looping vs 12 closed traces ===",
     "  [rank1] model.layers.20.self_attn.o_proj.linear: spike=177.89 (loop=2.051 vs closed=0.011), cols=64, alpha=4.0",
-    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=4.0"
+    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=4.0",
+    ">>> [screen_combo_fish_k1400_s05_rank1_a4] DIRECT=14/20 (biz=12/13, code=2/4, loops=0) | THINK=4/7 (math=3/3, code=1/4, closed=7/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1004.2s",
+    "    [batch 1/1] step 512/4096 | active=29/30 | loops=0 | 187 ms/step | vram=58.5 GB",
+    "    [batch 1/1] step 1024/4096 | active=27/30 | loops=0 | 192 ms/step | vram=58.7 GB",
+    "    [batch 1/1] step 1536/4096 | active=25/30 | loops=1 | 191 ms/step | vram=58.7 GB"
   ]
 }
