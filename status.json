@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-11-30T23:56:36.471373+00:00",
+  "updated_at": "2026-12-01T00:02:33.447221+00:00",
   "state": "RUNNING",
   "overall_pct": 5.95,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "5h 10m",
+  "elapsed_str": "5h 16m",
   "eta_left_str": "12h 34m",
-  "eta_finish_local": "Dec 01, 13:31 CET",
+  "eta_finish_local": "Dec 01, 13:37 CET",
   "gpu": {
     "util_pct": 31,
     "vram_used_gib": 52.9,
     "vram_total_gib": 95.6,
     "temp_c": 31,
-    "power_w": 119
+    "power_w": 126
   },
   "throughput_str": "882 tok/s",
   "throughput_sub": "rand_k4096 step 060/60",
   "cu": {
-    "balance": 401.51,
+    "balance": 400.58,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
