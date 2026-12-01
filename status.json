@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T04:17:08.596543+00:00",
+  "updated_at": "2026-12-01T04:26:08.678598+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "9h 30m",
+  "elapsed_str": "9h 39m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 17:28 CET",
+  "eta_finish_local": "Dec 01, 17:37 CET",
   "gpu": {
-    "util_pct": 53,
-    "vram_used_gib": 62.2,
+    "util_pct": 32,
+    "vram_used_gib": 53.3,
     "vram_total_gib": 95.6,
-    "temp_c": 42,
-    "power_w": 170
+    "temp_c": 37,
+    "power_w": 130
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 352.98,
+    "balance": 351.09,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 512/4096 | active=30/30 | loops=0 | 187 ms/step | vram=58.7 GB",
-    "    [batch 1/1] step 1024/4096 | active=29/30 | loops=0 | 191 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 1536/4096 | active=26/30 | loops=0 | 194 ms/step | vram=58.9 GB",
-    "    [batch 1/1] step 2048/4096 | active=25/30 | loops=1 | 194 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 2560/4096 | active=24/30 | loops=1 | 194 ms/step | vram=59.2 GB",
-    "    [batch 1/1] step 3072/4096 | active=23/30 | loops=1 | 195 ms/step | vram=59.3 GB",
-    "    [batch 1/1] step 3584/4096 | active=21/30 | loops=2 | 195 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 4096/4096 | active=20/30 | loops=2 | 194 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 512/4096 | active=22/40 | loops=1 | 202 ms/step | vram=56.4 GB",
-    "    [batch 1/1] step 1024/4096 | active=7/40 | loops=1 | 185 ms/step | vram=54.2 GB",
-    "    [batch 1/1] step 1536/4096 | active=4/40 | loops=1 | 171 ms/step | vram=53.6 GB",
-    "    [batch 1/1] step 2048/4096 | active=4/40 | loops=1 | 163 ms/step | vram=53.7 GB"
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "  ..._s05_rank1_a2.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            \u001b[A\u001b[A",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB,  345kB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB,  345kB/s  ",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
+    "  ..._s05_rank1_a2.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            ",
+    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "  >>> [Phase 1b combo_fish_k1400_s05_rank1_a2] GateB=15/20/6/7 (ok=False) | AIME-30=6/30 (closed=8, loops=2) | HE-40=32/40",
+    "=== Phase 1b (Eq. 2): Contrasting 18 looping vs 12 closed traces ===",
+    "  [rank1] model.layers.20.self_attn.o_proj.linear: spike=177.89 (loop=2.051 vs closed=0.011), cols=64, alpha=4.0",
+    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=4.0"
   ]
 }
