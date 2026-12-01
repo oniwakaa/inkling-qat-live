@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T19:54:09.856754+00:00",
+  "updated_at": "2026-12-01T20:03:09.959482+00:00",
   "state": "RUNNING",
   "overall_pct": 50.67,
   "current_stage": "2c. P2 QAT L0..2",
-  "elapsed_str": "25h 07m",
+  "elapsed_str": "25h 16m",
   "eta_left_str": "4h 02m",
-  "eta_finish_local": "Dec 02, 00:56 CET",
+  "eta_finish_local": "Dec 02, 01:05 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 68.4,
     "vram_total_gib": 95.6,
-    "temp_c": 53,
-    "power_w": 380
+    "temp_c": 52,
+    "power_w": 367
   },
   "throughput_str": "688 tok/s",
   "throughput_sub": "s2_L0..2 step 0010/100 \u00b7 KL 0.1988",
   "cu": {
-    "balance": 184.12,
+    "balance": 182.24,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
