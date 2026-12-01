@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T22:09:09.276645+00:00",
+  "updated_at": "2026-12-01T22:18:07.066509+00:00",
   "state": "RUNNING",
-  "overall_pct": 66.3,
-  "current_stage": "2c. P2 QAT L0..2",
-  "elapsed_str": "27h 22m",
-  "eta_left_str": "2h 46m",
+  "overall_pct": 68.25,
+  "current_stage": "Waiting / Decision Gate",
+  "elapsed_str": "27h 31m",
+  "eta_left_str": "2h 36m",
   "eta_finish_local": "Dec 02, 01:54 CET",
   "gpu": {
     "util_pct": 98,
-    "vram_used_gib": 68.4,
+    "vram_used_gib": 62.4,
     "vram_total_gib": 95.6,
-    "temp_c": 52,
-    "power_w": 357
+    "temp_c": 49,
+    "power_w": 370
   },
-  "throughput_str": "688 tok/s",
-  "throughput_sub": "s2_L0..2 step 0090/100 \u00b7 KL 0.2684",
+  "throughput_str": "\u2014",
+  "throughput_sub": "Waiting / Decision Gate",
   "cu": {
-    "balance": 158.85,
+    "balance": 156.98,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -59,9 +59,9 @@
     },
     {
       "name": "2c. P2 QAT L0..2",
-      "status": "running",
-      "pct": 90.0,
-      "detail": "step 0090/100 \u00b7 KL 0.2684 \u00b7 688 tok/s"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "KL 0.12941\u21920.21305 \u00b7 flip 0.073%"
     },
     {
       "name": "2d. P2 QAT L3..5",
@@ -187,6 +187,11 @@
       "stage": "s2_L0..2",
       "step": 90,
       "kl": 0.2684
+    },
+    {
+      "stage": "s2_L0..2",
+      "step": 100,
+      "kl": 0.2381
     }
   ],
   "scoreboard": [
@@ -208,17 +213,17 @@
     }
   ],
   "log_tail": [
-    "  [L02] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=81.7%)",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
+    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.8MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.8MB/s  ",
+    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
+    "  ..._g64/layer_02.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
+    "  [hf-sync] pushed 4 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "=== STAGE s2_L3..5: Unfreezing [3, 4, 5] (3.06B STE params, 100 steps) ===",
+    "  [L03] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=81.6%)",
+    "  [L04] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=81.4%)",
+    "  [L05] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=82.2%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
-    "  [s2_L0..2] step 0001/100 | kl=0.1294 | gn=0.029 | lr=2.67e-05 | 686 tok/s | peak=56.4 GB",
-    "  [s2_L0..2] step 0010/100 | kl=0.1988 | gn=0.062 | lr=7.93e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0020/100 | kl=0.2133 | gn=0.044 | lr=7.54e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0030/100 | kl=0.1866 | gn=0.030 | lr=6.83e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0040/100 | kl=0.1599 | gn=0.020 | lr=5.88e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0050/100 | kl=0.1858 | gn=0.055 | lr=4.78e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0060/100 | kl=0.1526 | gn=0.029 | lr=3.66e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0070/100 | kl=0.1841 | gn=0.026 | lr=2.62e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0080/100 | kl=0.2007 | gn=0.025 | lr=1.78e-05 | 688 tok/s | peak=62.6 GB",
-    "  [s2_L0..2] step 0090/100 | kl=0.2684 | gn=0.080 | lr=1.22e-05 | 688 tok/s | peak=62.6 GB"
+    "  [s2_L3..5] fast nograd prefix L0..2 | micro_bs=1 x grad_accum=16"
   ]
 }
