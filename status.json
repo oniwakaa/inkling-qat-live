@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T11:40:12.241924+00:00",
+  "updated_at": "2026-12-01T11:49:41.406470+00:00",
   "state": "RUNNING",
   "overall_pct": 13.31,
   "current_stage": "1d. P1 Gate S1 + NIAH",
-  "elapsed_str": "16h 53m",
+  "elapsed_str": "17h 03m",
   "eta_left_str": "11h 35m",
-  "eta_finish_local": "Dec 02, 00:15 CET",
+  "eta_finish_local": "Dec 02, 00:25 CET",
   "gpu": {
-    "util_pct": 58,
-    "vram_used_gib": 57.2,
+    "util_pct": 69,
+    "vram_used_gib": 62.2,
     "vram_total_gib": 95.6,
-    "temp_c": 43,
-    "power_w": 191
+    "temp_c": 44,
+    "power_w": 204
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 269.93,
+    "balance": 268.99,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -110,17 +110,17 @@
     }
   ],
   "log_tail": [
-    "  All 24 initial t5_g64 layers ready in /content/inkling_qat_work/layers_t5_g64",
-    "=== Loading Cycle 2 Base (4-bit-parity non-experts + pre-unpacked BF16 t5_g64 experts) ===",
-    "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
-    "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.5s (VRAM=52.18 GB)",
-    "  [gate_s1] resuming directly from cached /content/qat_out/sparse_edit/winner_delta.safetensors (combo_fish_k1400_s05_rank1_a2)",
-    "=== STAGE 5: FULL GATE S1 EVALUATION (combo_fish_k1400_s05_rank1_a2) ===",
     "  [Gate S1] Running HumanEval (164) GREEDY (T=0, 4K, bs=64)...",
     "    [batch 1/3] step 512/4096 | active=33/64 | loops=1 | 216 ms/step | vram=57.1 GB",
     "    [batch 1/3] step 1024/4096 | active=13/64 | loops=2 | 196 ms/step | vram=55.3 GB",
     "    [batch 1/3] step 1536/4096 | active=8/64 | loops=2 | 183 ms/step | vram=54.4 GB",
     "    [batch 1/3] step 2048/4096 | active=6/64 | loops=2 | 174 ms/step | vram=54.1 GB",
-    "    [batch 1/3] step 2560/4096 | active=6/64 | loops=2 | 169 ms/step | vram=54.2 GB"
+    "    [batch 1/3] step 2560/4096 | active=6/64 | loops=2 | 169 ms/step | vram=54.2 GB",
+    "    [batch 1/3] step 3072/4096 | active=5/64 | loops=3 | 164 ms/step | vram=54.0 GB",
+    "    [batch 1/3] step 3584/4096 | active=5/64 | loops=3 | 161 ms/step | vram=54.1 GB",
+    "    [batch 1/3] step 4096/4096 | active=5/64 | loops=3 | 158 ms/step | vram=54.2 GB",
+    "    [batch 2/3] step 512/4096 | active=53/64 | loops=0 | 225 ms/step | vram=60.6 GB",
+    "    [batch 2/3] step 1024/4096 | active=21/64 | loops=2 | 218 ms/step | vram=57.1 GB",
+    "    [batch 2/3] step 1536/4096 | active=13/64 | loops=2 | 202 ms/step | vram=55.6 GB"
   ]
 }
