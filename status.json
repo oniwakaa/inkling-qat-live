@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T17:05:22.718008+00:00",
+  "updated_at": "2026-12-01T17:14:27.151425+00:00",
   "state": "RUNNING",
-  "overall_pct": 24.32,
+  "overall_pct": 25.28,
   "current_stage": "2a. P2 QAT L18..20",
-  "elapsed_str": "22h 19m",
-  "eta_left_str": "8h 41m",
-  "eta_finish_local": "Dec 02, 02:46 CET",
+  "elapsed_str": "22h 28m",
+  "eta_left_str": "8h 34m",
+  "eta_finish_local": "Dec 02, 02:48 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 84.9,
     "vram_total_gib": 95.6,
     "temp_c": 56,
-    "power_w": 376
+    "power_w": 378
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 209.24,
+    "balance": 208.28,
     "rate_hr": 11.2,
     "est_run_total": 128
   },
@@ -48,8 +48,8 @@
     {
       "name": "2a. P2 QAT L18..20",
       "status": "running",
-      "pct": 70.0,
-      "detail": "step 0070/100 \u00b7 KL 0.1970 \u00b7 492 tok/s"
+      "pct": 80.0,
+      "detail": "step 0080/100 \u00b7 KL 0.2206 \u00b7 492 tok/s"
     },
     {
       "name": "2b. P2 QAT L21..23",
@@ -122,6 +122,11 @@
       "stage": "s2_L18..20",
       "step": 70,
       "kl": 0.197
+    },
+    {
+      "stage": "s2_L18..20",
+      "step": 80,
+      "kl": 0.2206
     }
   ],
   "scoreboard": [
@@ -151,7 +156,6 @@
     }
   ],
   "log_tail": [
-    "  [L18] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.2%)",
     "  [L19] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.8%)",
     "  [L20] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.1%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
@@ -162,6 +166,7 @@
     "  [s2_L18..20] step 0040/100 | kl=0.2665 | gn=0.042 | lr=5.88e-05 | 492 tok/s | peak=86.4 GB",
     "  [s2_L18..20] step 0050/100 | kl=0.2346 | gn=0.038 | lr=4.78e-05 | 492 tok/s | peak=86.4 GB",
     "  [s2_L18..20] step 0060/100 | kl=0.2260 | gn=0.048 | lr=3.66e-05 | 492 tok/s | peak=86.4 GB",
-    "  [s2_L18..20] step 0070/100 | kl=0.1970 | gn=0.045 | lr=2.62e-05 | 492 tok/s | peak=86.4 GB"
+    "  [s2_L18..20] step 0070/100 | kl=0.1970 | gn=0.045 | lr=2.62e-05 | 492 tok/s | peak=86.4 GB",
+    "  [s2_L18..20] step 0080/100 | kl=0.2206 | gn=0.045 | lr=1.78e-05 | 492 tok/s | peak=86.4 GB"
   ]
 }
