@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T14:59:39.955019+00:00",
+  "updated_at": "2026-12-01T15:05:25.975438+00:00",
   "state": "RUNNING",
-  "overall_pct": 18.57,
+  "overall_pct": 19.53,
   "current_stage": "2a. P2 QAT L18..20",
-  "elapsed_str": "20h 13m",
-  "eta_left_str": "9h 20m",
-  "eta_finish_local": "Dec 02, 01:20 CET",
+  "elapsed_str": "20h 19m",
+  "eta_left_str": "9h 14m",
+  "eta_finish_local": "Dec 02, 01:19 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 84.9,
     "vram_total_gib": 95.6,
     "temp_c": 57,
-    "power_w": 387
+    "power_w": 382
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 232.59,
+    "balance": 231.64,
     "rate_hr": 11.2,
     "est_run_total": 128
   },
@@ -48,8 +48,8 @@
     {
       "name": "2a. P2 QAT L18..20",
       "status": "running",
-      "pct": 10.0,
-      "detail": "step 0010/100 \u00b7 KL 0.1846 \u00b7 492 tok/s"
+      "pct": 20.0,
+      "detail": "step 0020/100 \u00b7 KL 0.1730 \u00b7 492 tok/s"
     },
     {
       "name": "2b. P2 QAT L21..23",
@@ -92,6 +92,11 @@
       "stage": "s2_L18..20",
       "step": 10,
       "kl": 0.1846
+    },
+    {
+      "stage": "s2_L18..20",
+      "step": 20,
+      "kl": 0.173
     }
   ],
   "scoreboard": [
@@ -121,7 +126,6 @@
     }
   ],
   "log_tail": [
-    "=== Loading Student (~5.8 GB VRAM: 4-Bit-Parity Non-Experts + Packed t5_g64 Experts) ===",
     "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
     "  [sparse-edit] applied winner_delta.safetensors (scale=1.0, nnz=296,308 across 58 tensors, sharp BF16/FP32)",
     "  [grouped_mm parity] ok=True | max_diffs=[0.0, 0.00391, 0.0, 0.01551, 0.01368, 0.01556] | grad_cos=0.999999",
@@ -132,6 +136,7 @@
     "  [L20] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.1%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
     "  [s2_L18..20] step 0001/100 | kl=0.2700 | gn=0.054 | lr=2.67e-05 | 491 tok/s | peak=80.2 GB",
-    "  [s2_L18..20] step 0010/100 | kl=0.1846 | gn=0.044 | lr=7.93e-05 | 492 tok/s | peak=86.4 GB"
+    "  [s2_L18..20] step 0010/100 | kl=0.1846 | gn=0.044 | lr=7.93e-05 | 492 tok/s | peak=86.4 GB",
+    "  [s2_L18..20] step 0020/100 | kl=0.1730 | gn=0.051 | lr=7.54e-05 | 492 tok/s | peak=86.4 GB"
   ]
 }
