@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T12:04:53.712356+00:00",
+  "updated_at": "2026-12-01T12:13:53.689986+00:00",
   "state": "RUNNING",
-  "overall_pct": 13.31,
+  "overall_pct": 14.21,
   "current_stage": "1d. P1 Gate S1 + NIAH",
-  "elapsed_str": "17h 18m",
-  "eta_left_str": "11h 35m",
-  "eta_finish_local": "Dec 02, 00:40 CET",
+  "elapsed_str": "17h 27m",
+  "eta_left_str": "11h 28m",
+  "eta_finish_local": "Dec 02, 00:42 CET",
   "gpu": {
-    "util_pct": 51,
-    "vram_used_gib": 61.7,
+    "util_pct": 50,
+    "vram_used_gib": 57.1,
     "vram_total_gib": 95.6,
-    "temp_c": 42,
-    "power_w": 168
+    "temp_c": 41,
+    "power_w": 160
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 266.17,
+    "balance": 264.28,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -42,8 +42,8 @@
     {
       "name": "1d. P1 Gate S1 + NIAH",
       "status": "running",
-      "pct": 70.0,
-      "detail": "evals done 4/6"
+      "pct": 85.0,
+      "detail": "evals done 5/6"
     },
     {
       "name": "2a. P2 QAT L18..21",
@@ -103,24 +103,24 @@
     {
       "label": "P1 Sparse Edit (Gate S1)",
       "direct": "AIME(g) 18.33%",
-      "code": "\u2026",
+      "code": "HE(g) 75.0%",
       "think": "AIME(s) 20.0%",
       "closed": "cl 21/60",
       "tool": "run2_edited"
     }
   ],
   "log_tail": [
-    "    [batch 2/3] step 2048/4096 | active=11/64 | loops=3 | 192 ms/step | vram=55.3 GB",
-    "    [batch 2/3] step 2560/4096 | active=9/64 | loops=4 | 186 ms/step | vram=55.0 GB",
-    "    [batch 2/3] step 3072/4096 | active=9/64 | loops=4 | 181 ms/step | vram=55.1 GB",
-    "    [batch 2/3] step 3584/4096 | active=8/64 | loops=4 | 177 ms/step | vram=55.0 GB",
-    "    [batch 2/3] step 4096/4096 | active=8/64 | loops=4 | 174 ms/step | vram=55.1 GB",
-    "    [batch 3/3] step 512/4096 | active=30/36 | loops=2 | 202 ms/step | vram=58.6 GB",
-    "    [batch 3/3] step 1024/4096 | active=16/36 | loops=2 | 196 ms/step | vram=56.1 GB",
-    "    [batch 3/3] step 1536/4096 | active=9/36 | loops=3 | 184 ms/step | vram=54.7 GB",
-    "    [batch 3/3] step 2048/4096 | active=8/36 | loops=3 | 176 ms/step | vram=54.6 GB",
     "    [batch 3/3] step 2560/4096 | active=5/36 | loops=3 | 170 ms/step | vram=53.9 GB",
     "    [batch 3/3] step 3072/4096 | active=4/36 | loops=3 | 165 ms/step | vram=53.7 GB",
-    "    [batch 3/3] step 3584/4096 | active=3/36 | loops=3 | 161 ms/step | vram=53.5 GB"
+    "    [batch 3/3] step 3584/4096 | active=3/36 | loops=3 | 161 ms/step | vram=53.5 GB",
+    "    [batch 3/3] step 4096/4096 | active=3/36 | loops=3 | 157 ms/step | vram=53.5 GB",
+    "  [HE greedy]    {'passed': 123, 'total': 164, 'pct': 75.0, 'closed_pass_pct': 89.13, 'closed': 138, 'loops': 10, 'truncated': 16, 'avg_tokens': 1144.1, 'sec': 2011.6}",
+    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
+    "  [Gate S1] Running HumanEval (164) SAMPLED (T=0.6, top_p=0.95, pp=0.5, 4K, bs=64)...",
+    "    [batch 1/3] step 512/4096 | active=36/64 | loops=0 | 217 ms/step | vram=57.6 GB",
+    "    [batch 1/3] step 1024/4096 | active=12/64 | loops=0 | 197 ms/step | vram=55.1 GB",
+    "    [batch 1/3] step 1536/4096 | active=6/64 | loops=2 | 182 ms/step | vram=54.0 GB",
+    "    [batch 1/3] step 2048/4096 | active=4/64 | loops=2 | 172 ms/step | vram=53.6 GB",
+    "    [batch 1/3] step 2560/4096 | active=4/64 | loops=2 | 165 ms/step | vram=53.6 GB"
   ]
 }
