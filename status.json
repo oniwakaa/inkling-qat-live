@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T05:17:20.549412+00:00",
+  "updated_at": "2026-12-01T05:26:14.283642+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "10h 31m",
+  "elapsed_str": "10h 39m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 18:28 CET",
+  "eta_finish_local": "Dec 01, 18:37 CET",
   "gpu": {
-    "util_pct": 31,
-    "vram_used_gib": 53.2,
+    "util_pct": 75,
+    "vram_used_gib": 64.1,
     "vram_total_gib": 95.6,
-    "temp_c": 35,
-    "power_w": 126
+    "temp_c": 43,
+    "power_w": 262
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 341.79,
+    "balance": 339.92,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,17 +102,17 @@
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ..._s05_rank1_a4.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB,  339kB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.30MB / 1.30MB,  124kB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
     "  ..._s05_rank1_a4.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 3.57MB / 3.57MB            ",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "  >>> [Phase 1b combo_fish_k1400_s05_rank1_a4] GateB=14/20/4/7 (ok=False) | AIME-30=5/30 (closed=9, loops=1) | HE-40=34/40",
     "=== Phase 1b (Eq. 2): Contrasting 18 looping vs 12 closed traces ===",
     "  [rank1] model.layers.20.self_attn.o_proj.linear: spike=177.89 (loop=2.051 vs closed=0.011), cols=64, alpha=6.0",
-    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=6.0"
+    "  [rank1] model.layers.17.self_attn.o_proj.linear: spike=11.99 (loop=2.016 vs closed=-0.183), cols=64, alpha=6.0",
+    ">>> [screen_combo_fish_k1400_s05_rank1_a6] DIRECT=15/20 (biz=12/13, code=2/4, loops=0) | THINK=5/7 (math=3/3, code=2/4, closed=7/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 957.7s",
+    "    [batch 1/1] step 512/4096 | active=30/30 | loops=0 | 185 ms/step | vram=58.7 GB",
+    "    [batch 1/1] step 1024/4096 | active=28/30 | loops=2 | 189 ms/step | vram=58.9 GB",
+    "    [batch 1/1] step 1536/4096 | active=26/30 | loops=3 | 191 ms/step | vram=58.9 GB",
+    "    [batch 1/1] step 2048/4096 | active=23/30 | loops=4 | 192 ms/step | vram=58.6 GB",
+    "    [batch 1/1] step 2560/4096 | active=22/30 | loops=4 | 190 ms/step | vram=58.7 GB"
   ]
 }
