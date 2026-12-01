@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T14:05:24.640196+00:00",
+  "updated_at": "2026-12-01T14:14:24.517611+00:00",
   "state": "RUNNING",
   "overall_pct": 15.18,
   "current_stage": "2a. P2 QAT L18..21",
-  "elapsed_str": "19h 19m",
+  "elapsed_str": "19h 28m",
   "eta_left_str": "11h 20m",
-  "eta_finish_local": "Dec 02, 02:25 CET",
+  "eta_finish_local": "Dec 02, 02:34 CET",
   "gpu": {
-    "util_pct": 99,
-    "vram_used_gib": 94.3,
+    "util_pct": 98,
+    "vram_used_gib": 94.6,
     "vram_total_gib": 95.6,
-    "temp_c": 56,
-    "power_w": 380
+    "temp_c": 57,
+    "power_w": 382
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 242.84,
+    "balance": 241.91,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -116,17 +116,17 @@
     }
   ],
   "log_tail": [
-    "=== Loading Student (~5.8 GB VRAM: 4-Bit-Parity Non-Experts + Packed t5_g64 Experts) ===",
-    "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
-    "  [sparse-edit] applied winner_delta.safetensors (scale=1.0, nnz=296,308 across 58 tensors, sharp BF16/FP32)",
-    "  [grouped_mm parity] ok=True | max_diffs=[0.0, 0.00391, 0.0, 0.01551, 0.01368, 0.01556] | grad_cos=0.999999",
-    "  [schedule] stages=[[6, 7, 8, 9], [10, 11, 12, 13], [14, 15, 16, 17]] | cycles=0 | hf_prefix=run2_edited | masters=/content/inkling_qat_work/fp32_masters",
-    "=== STAGE s2_L18..21: Unfreezing [18, 19, 20, 21] (4.08B STE params, 100 steps) ===",
-    "  [L18] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.2%)",
-    "  [L19] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=83.8%)",
-    "  [L20] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.1%)",
-    "  [L21] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=84.1%)",
-    "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
-    "  [s2_L18..21] step 0001/100 | kl=0.1583 | gn=0.055 | lr=2.67e-05 | 491 tok/s | peak=90.1 GB"
+    "[W1201 14:12:19.443101754 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:01.629810078 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:08.220619353 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:25.944494599 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:25.093859606 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:26.653632282 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:26.672168571 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:13:33.262878577 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:14:15.442223444 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:14:15.592705620 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:14:23.168595463 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536).",
+    "[W1201 14:14:23.186956393 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 17301504, total: 101974081536)."
   ]
 }
