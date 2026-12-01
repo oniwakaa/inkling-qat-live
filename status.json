@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T03:02:13.509357+00:00",
+  "updated_at": "2026-12-01T03:08:16.139675+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "8h 15m",
+  "elapsed_str": "8h 21m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 16:13 CET",
+  "eta_finish_local": "Dec 01, 16:19 CET",
   "gpu": {
     "util_pct": 77,
     "vram_used_gib": 76.3,
     "vram_total_gib": 95.6,
-    "temp_c": 43,
-    "power_w": 261
+    "temp_c": 44,
+    "power_w": 258
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 367.0,
+    "balance": 366.05,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,10 +102,6 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 3584/4096 | active=18/30 | loops=7 | 188 ms/step | vram=57.9 GB",
-    "    [batch 1/1] step 4096/4096 | active=18/30 | loops=7 | 187 ms/step | vram=58.2 GB",
-    "  >>> [screen pure_bias] GateB=14/20/5/7 | AIME-30=2/30 (closed=5, loops=7)",
-    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
     "  >>> [Phase 1a Best] fish_k1400 | AIME-30=4/30 (closed=6, loops=5 [16.7%]) | HE-40=34/40",
     "=== STAGE 4 (Phase 1b): Loops 16.7% > 10% -> Running Eq. 2 Rank-1 Loop Suppression ===",
     "    [batch 1/1] step 512/16384 | active=40/40 | loops=0 | 223 ms/step | vram=61.0 GB",
@@ -113,6 +109,10 @@
     "    [batch 1/1] step 1536/16384 | active=28/40 | loops=4 | 218 ms/step | vram=59.3 GB",
     "    [batch 1/1] step 2048/16384 | active=25/40 | loops=7 | 214 ms/step | vram=59.0 GB",
     "    [batch 1/1] step 2560/16384 | active=23/40 | loops=8 | 210 ms/step | vram=58.8 GB",
-    "    [batch 1/1] step 3072/16384 | active=20/40 | loops=10 | 208 ms/step | vram=58.3 GB"
+    "    [batch 1/1] step 3072/16384 | active=20/40 | loops=10 | 208 ms/step | vram=58.3 GB",
+    "    [batch 1/1] step 3584/16384 | active=19/40 | loops=11 | 205 ms/step | vram=58.3 GB",
+    "    [batch 1/1] step 4096/16384 | active=18/40 | loops=12 | 202 ms/step | vram=58.3 GB",
+    "    [batch 1/1] step 4608/16384 | active=17/40 | loops=12 | 200 ms/step | vram=58.3 GB",
+    "    [batch 1/1] step 5120/16384 | active=16/40 | loops=13 | 199 ms/step | vram=58.2 GB"
   ]
 }
