@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T02:35:17.448141+00:00",
+  "updated_at": "2026-12-01T02:44:11.663518+00:00",
   "state": "RUNNING",
   "overall_pct": 8.81,
   "current_stage": "1c. P1 Sparse Sweep",
-  "elapsed_str": "7h 49m",
+  "elapsed_str": "7h 57m",
   "eta_left_str": "12h 12m",
-  "eta_finish_local": "Dec 01, 15:46 CET",
+  "eta_finish_local": "Dec 01, 15:55 CET",
   "gpu": {
-    "util_pct": 31,
-    "vram_used_gib": 53.1,
+    "util_pct": 79,
+    "vram_used_gib": 63.3,
     "vram_total_gib": 95.6,
-    "temp_c": 31,
-    "power_w": 120
+    "temp_c": 43,
+    "power_w": 261
   },
   "throughput_str": "892 tok/s",
   "throughput_sub": "const_col_top4 step 060/60",
   "cu": {
-    "balance": 371.68,
+    "balance": 370.73,
     "rate_hr": 11.2,
     "est_run_total": 150
   },
@@ -102,10 +102,6 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 4096/4096 | active=20/30 | loops=4 | 195 ms/step | vram=58.8 GB",
-    "    [batch 1/1] step 512/4096 | active=24/40 | loops=0 | 210 ms/step | vram=56.5 GB",
-    "    [batch 1/1] step 1024/4096 | active=8/40 | loops=0 | 193 ms/step | vram=54.1 GB",
-    "    [batch 1/1] step 1536/4096 | active=6/40 | loops=0 | 180 ms/step | vram=53.8 GB",
     "    [batch 1/1] step 2048/4096 | active=4/40 | loops=1 | 171 ms/step | vram=53.4 GB",
     "    [batch 1/1] step 2560/4096 | active=3/40 | loops=2 | 165 ms/step | vram=53.2 GB",
     "    [batch 1/1] step 3072/4096 | active=3/40 | loops=2 | 160 ms/step | vram=53.2 GB",
@@ -113,6 +109,10 @@
     "    [batch 1/1] step 4096/4096 | active=3/40 | loops=2 | 155 ms/step | vram=53.3 GB",
     "  >>> [screen msg_gate_const] GateB=16/20/5/7 (ok=False) | AIME-30=3/30 (closed=6, loops=4) | HE-40=32/40 (closed=35, loops=2)",
     "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "  [screen] Testing pure-bias b_L equivalence (2 vectors, 9.0 KB FP16)..."
+    "  [screen] Testing pure-bias b_L equivalence (2 vectors, 9.0 KB FP16)...",
+    ">>> [screen_pure_bias] DIRECT=14/20 (biz=12/13, code=2/4, loops=1) | THINK=5/7 (math=2/3, code=3/4, closed=7/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1001.8s",
+    "    [batch 1/1] step 512/4096 | active=30/30 | loops=0 | 186 ms/step | vram=58.4 GB",
+    "    [batch 1/1] step 1024/4096 | active=27/30 | loops=0 | 192 ms/step | vram=58.4 GB",
+    "    [batch 1/1] step 1536/4096 | active=25/30 | loops=2 | 192 ms/step | vram=58.3 GB"
   ]
 }
