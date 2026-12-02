@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T00:49:36.400475+00:00",
+  "updated_at": "2026-12-02T00:58:33.474274+00:00",
   "state": "RUNNING",
   "overall_pct": 86.57,
   "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "30h 03m",
+  "elapsed_str": "30h 12m",
   "eta_left_str": "1h 06m",
-  "eta_finish_local": "Dec 02, 02:55 CET",
+  "eta_finish_local": "Dec 02, 03:04 CET",
   "gpu": {
-    "util_pct": 34,
-    "vram_used_gib": 44.5,
+    "util_pct": 33,
+    "vram_used_gib": 44.6,
     "vram_total_gib": 95.6,
-    "temp_c": 36,
-    "power_w": 135
+    "temp_c": 34,
+    "power_w": 131
   },
   "throughput_str": "\u2014",
   "throughput_sub": "Waiting / Decision Gate",
   "cu": {
-    "balance": 128.97,
+    "balance": 127.1,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
