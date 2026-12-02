@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-02T06:01:02.136126+00:00",
-  "state": "RUNNING",
-  "overall_pct": 91.7,
-  "current_stage": "3. Post-QAT Loop Elim",
+  "updated_at": "2026-12-02T06:32:35.182329+00:00",
+  "state": "STOPPED",
+  "overall_pct": 98.0,
+  "current_stage": "Colab DONE (0 CU/hr) \u00b7 Local M4 MLX Export",
   "elapsed_str": "35h 14m",
-  "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 07:41 CET",
+  "eta_left_str": "local DL",
+  "eta_finish_local": "VM Stopped (0 CU/hr)",
   "gpu": {
     "util_pct": 0,
-    "vram_used_gib": 62.5,
+    "vram_used_gib": 0.0,
     "vram_total_gib": 95.6,
-    "temp_c": 33,
-    "power_w": 87
+    "temp_c": 0,
+    "power_w": 0
   },
-  "throughput_str": "202 ms/step",
-  "throughput_sub": "batched 16K generation",
+  "throughput_str": "0.00 CU/hr",
+  "throughput_sub": "Colab VM stopped \u00b7 local HF download",
   "cu": {
     "balance": 70.23,
-    "rate_hr": 11.2,
+    "rate_hr": 0.0,
     "est_run_total": 92
   },
   "matrix": [
@@ -77,9 +77,9 @@
     },
     {
       "name": "3. Post-QAT Loop Elim",
-      "status": "running",
-      "pct": 20.0,
-      "detail": "Prime-LoRA + Anti-Loop tuning"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "Winner: P2+P1b+Prime-Attn (AIME 30%, Think 6/7 0 lp)"
     }
   ],
   "kl_history": [
@@ -265,20 +265,30 @@
       "think": "AIME 16.7%",
       "closed": "AIME 25%",
       "tool": "2/2"
+    },
+    {
+      "label": "P1 Gate S1 (Sparse Edit)",
+      "direct": "15/20",
+      "code": "HE 75.6%",
+      "think": "6/7 (0 lp)",
+      "closed": "NIAH 8/8",
+      "tool": "2/2"
+    },
+    {
+      "label": "Final QAT v2 + Prime-Attn",
+      "direct": "15/20",
+      "code": "Think 3/4",
+      "think": "6/7 (0 lp)",
+      "closed": "AIME 30% (60% cl)",
+      "tool": "2/2"
     }
   ],
   "log_tail": [
-    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
-    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 93.4MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 93.2MB/s  \u001b[A",
-    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
-    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 92.6MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 92.4MB/s  \u001b[A",
-    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
-    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
-    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 91.0MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.30GB / 1.30GB, 90.8MB/s  \u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A"
+    "Stage A Winner: p2_plus_p1b_plus_prime_attn (AIME-30@16K: 9/30=30.0%, cl=15 [60%], lp=6)",
+    "Stage A Gate B: Direct 15/20 (Biz 12/13, 0 lp) | Think 6/7 (7/7 closed, 0 lp) | Tool 2/2 | Long 2/2",
+    "Stage B Unlikelihood REJECTED by zero-regression gate (AIME 0/30) -> reverted to Stage A winner",
+    "Verified on HF: run2_edited/sparse_edit/final_nonexpert_delta.safetensors (1,303.57 MB)",
+    "Colab VM STOPPED: 0 active sessions, 0.00 CU/hr, 70.23 CUs remaining",
+    "Local M4 MLX download & export in progress (0 CUs)..."
   ]
 }
