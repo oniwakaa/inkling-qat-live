@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T03:13:42.973828+00:00",
-  "state": "RUNNING",
+  "updated_at": "2026-12-02T03:22:35.130469+00:00",
+  "state": "CHECK",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "32h 27m",
+  "elapsed_str": "32h 36m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 04:54 CET",
+  "eta_finish_local": "Dec 02, 05:03 CET",
   "gpu": {
-    "util_pct": 30,
-    "vram_used_gib": 62.7,
+    "util_pct": 0,
+    "vram_used_gib": 6.5,
     "vram_total_gib": 95.6,
-    "temp_c": 32,
-    "power_w": 118
+    "temp_c": 30,
+    "power_w": 86
   },
   "throughput_str": "188 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 101.91,
+    "balance": 100.04,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 11776/16384 | active=11/30 | loops=5 | 190 ms/step | vram=58.9 GB",
-    "    [batch 1/1] step 12288/16384 | active=11/30 | loops=5 | 190 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 12800/16384 | active=10/30 | loops=5 | 189 ms/step | vram=58.7 GB",
-    "    [batch 1/1] step 13312/16384 | active=10/30 | loops=5 | 189 ms/step | vram=58.9 GB",
-    "    [batch 1/1] step 13824/16384 | active=10/30 | loops=5 | 189 ms/step | vram=59.0 GB",
-    "    [batch 1/1] step 14336/16384 | active=10/30 | loops=5 | 188 ms/step | vram=59.2 GB",
-    "    [batch 1/1] step 14848/16384 | active=10/30 | loops=5 | 188 ms/step | vram=59.4 GB",
-    "    [batch 1/1] step 15360/16384 | active=10/30 | loops=5 | 188 ms/step | vram=59.5 GB",
-    "    [batch 1/1] step 15872/16384 | active=10/30 | loops=5 | 188 ms/step | vram=59.7 GB",
-    "    [batch 1/1] step 16384/16384 | active=9/30 | loops=6 | 188 ms/step | vram=59.1 GB",
-    "  >>> [p2_plus_p1b_plus_prime_attn] AIME-30@16K: 9/30 (cl=15, lp=6, tr=9, avg=9066.1)",
-    "  [Stage A Winner] p2_plus_p1b_plus_prime_attn (loops=6/30, passed=9/30)"
+    ">>> [stage_a_p2_plus_p1b_plus_prime_attn] DIRECT=15/20 (biz=12/13, code=1/4, loops=0) | THINK=6/7 (math=3/3, code=3/4, closed=7/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 847.4s",
+    "  >>> [Stage A Gate B] Direct=15/20 Biz=12/13 Code=1/4 Think=6/7 (cl=7, lp=0) Tool=2/2 Long=2/2",
+    "  [hf-push] post_qat_antiloop_report.json -> oniwaka/inkling-2-mini-t5-g64-qat-staging:run2_edited/sparse_edit/post_qat_antiloop_report.json",
+    "=== STAGE B: Targeted Anti-Loop Unlikelihood (35 steps, L6..23 attn+msg_gate) ===",
+    "Traceback (most recent call last):",
+    "  File \"/content/edge-rl-specialist/scripts/colab_post_qat_antiloop.py\", line 605, in <module>",
+    "    main()",
+    "    ~~~~^^",
+    "  File \"/content/edge-rl-specialist/scripts/colab_post_qat_antiloop.py\", line 458, in main",
+    "    ex = build_positive_example(rec[\"prompt_ids\"], rec[\"gen_ids\"], max_len=4096)",
+    "                                ~~~^^^^^^^^^^^^^^",
+    "KeyError: 'prompt_ids'"
   ]
 }
