@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T01:22:35.200113+00:00",
-  "state": "CHECK",
+  "updated_at": "2026-12-02T01:31:46.681413+00:00",
+  "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "30h 36m",
+  "elapsed_str": "30h 45m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 03:03 CET",
+  "eta_finish_local": "Dec 02, 03:12 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 6.5,
+    "util_pct": 76,
+    "vram_used_gib": 64.5,
     "vram_total_gib": 95.6,
-    "temp_c": 29,
-    "power_w": 85
+    "temp_c": 44,
+    "power_w": 265
   },
-  "throughput_str": "\u2014",
-  "throughput_sub": "3. Post-QAT Loop Elim",
+  "throughput_str": "197 ms/step",
+  "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 122.44,
+    "balance": 120.58,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,15 +268,17 @@
     }
   ],
   "log_tail": [
-    "Traceback (most recent call last):",
-    "  File \"/content/edge-rl-specialist/scripts/colab_post_qat_antiloop.py\", line 49, in <module>",
-    "    from colab_sparse_loop_edit import (  # noqa: E402",
-    "    ...<5 lines>...",
-    "    )",
-    "  File \"/content/edge-rl-specialist/scripts/colab_sparse_loop_edit.py\", line 56, in <module>",
-    "    from colab_lora_sft_inkling import (  # noqa: E402",
-    "    ...<3 lines>...",
-    "    )",
-    "ModuleNotFoundError: No module named 'colab_lora_sft_inkling'"
+    "  [triton swiglu parity] ok=True | fp32_max_diff: fwd=1.53e-05 dg=2.48e-05 du=1.91e-06",
+    "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.3s (VRAM=52.25 GB)",
+    "=== STAGE A: Prime-LoRA (attn-only) Composition Check on AIME-30 @ 16K ===",
+    "Generating train split:   0%|          | 0/30 [00:00<?, ? examples/s]",
+    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 639.52 examples/s]",
+    "Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields",
+    "Generating test split:   0%|          | 0/30 [00:00<?, ? examples/s]",
+    "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 8625.52 examples/s]",
+    "    [batch 1/1] step 512/16384 | active=30/30 | loops=0 | 190 ms/step | vram=58.7 GB",
+    "    [batch 1/1] step 1024/16384 | active=28/30 | loops=0 | 195 ms/step | vram=58.8 GB",
+    "    [batch 1/1] step 1536/16384 | active=27/30 | loops=0 | 196 ms/step | vram=59.1 GB",
+    "    [batch 1/1] step 2048/16384 | active=26/30 | loops=0 | 197 ms/step | vram=59.3 GB"
   ]
 }
