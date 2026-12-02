@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:54:59.331064+00:00",
+  "updated_at": "2026-12-02T06:01:02.136126+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "35h 08m",
+  "elapsed_str": "35h 14m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 07:35 CET",
+  "eta_finish_local": "Dec 02, 07:41 CET",
   "gpu": {
-    "util_pct": 31,
+    "util_pct": 0,
     "vram_used_gib": 62.5,
     "vram_total_gib": 95.6,
-    "temp_c": 32,
-    "power_w": 116
+    "temp_c": 33,
+    "power_w": 87
   },
   "throughput_str": "202 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 72.06,
+    "balance": 70.23,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 10752/16384 | active=18/30 | loops=0 | 200 ms/step | vram=63.1 GB",
-    "    [batch 1/1] step 11264/16384 | active=17/30 | loops=1 | 201 ms/step | vram=62.8 GB",
-    "    [batch 1/1] step 11776/16384 | active=16/30 | loops=1 | 201 ms/step | vram=62.5 GB",
-    "    [batch 1/1] step 12288/16384 | active=16/30 | loops=1 | 201 ms/step | vram=62.8 GB",
-    "    [batch 1/1] step 12800/16384 | active=16/30 | loops=1 | 201 ms/step | vram=63.1 GB",
-    "    [batch 1/1] step 13312/16384 | active=16/30 | loops=1 | 201 ms/step | vram=63.3 GB",
-    "    [batch 1/1] step 13824/16384 | active=16/30 | loops=1 | 201 ms/step | vram=63.6 GB",
-    "    [batch 1/1] step 14336/16384 | active=16/30 | loops=1 | 201 ms/step | vram=63.9 GB",
-    "    [batch 1/1] step 14848/16384 | active=16/30 | loops=1 | 201 ms/step | vram=64.2 GB",
-    "    [batch 1/1] step 15360/16384 | active=16/30 | loops=1 | 202 ms/step | vram=64.4 GB",
-    "    [batch 1/1] step 15872/16384 | active=16/30 | loops=1 | 202 ms/step | vram=64.7 GB",
-    "    [batch 1/1] step 16384/16384 | active=16/30 | loops=1 | 202 ms/step | vram=65.0 GB"
+    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
+    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 93.4MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 93.2MB/s  \u001b[A",
+    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
+    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 92.6MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 92.4MB/s  \u001b[A",
+    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
+    "  ...nexpert_delta.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB            \u001b[A\u001b[A",
+    "Processing Files (0 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 1.30GB / 1.30GB, 91.0MB/s  ",
+    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.30GB / 1.30GB, 90.8MB/s  \u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
+    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A"
   ]
 }
