@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T04:13:38.203368+00:00",
-  "state": "CHECK",
+  "updated_at": "2026-12-02T04:19:01.161166+00:00",
+  "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "33h 27m",
+  "elapsed_str": "33h 32m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 05:54 CET",
+  "eta_finish_local": "Dec 02, 05:59 CET",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 6.5,
+    "util_pct": 79,
+    "vram_used_gib": 53.4,
     "vram_total_gib": 95.6,
-    "temp_c": 29,
-    "power_w": 85
+    "temp_c": 49,
+    "power_w": 230
   },
-  "throughput_str": "193 ms/step",
-  "throughput_sub": "batched 16K generation",
+  "throughput_str": "\u2014",
+  "throughput_sub": "3. Post-QAT Loop Elim",
   "cu": {
-    "balance": 90.76,
+    "balance": 89.81,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    attn_output, attn_weights = attention_interface(",
-    "                                ~~~~~~~~~~~~~~~~~~~^",
-    "        self,",
-    "        ^^^^^",
-    "    ...<9 lines>...",
-    "        **kwargs,",
-    "        ^^^^^^^^^",
-    "    )",
-    "    ^",
-    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/inkling2_loop/modeling_inkling2_loop.py\", line 137, in eager_attention_forward",
-    "    attn_weights = F.softmax(combined_logits, dim=-1)[..., :-1].to(query.dtype)",
-    "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 736.56 MiB is free. Process 789 has 6.50 GiB memory in use. Including non-PyTorch memory, this process has 87.74 GiB memory in use. Of the allocated memory 86.49 GiB is allocated by PyTorch, and 609.53 MiB is reserved by PyTorch but unallocated."
+    "Fetching 26 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 26/26 [00:00<00:00, 1265.38it/s]",
+    "  [sync] 24/24 t5_g64 layers ready (12 updated outer layers from run2_edited)",
+    "  [student] simulated MLX 4-bit affine g64 on 178 non-expert modules (train/deploy parity)",
+    "  [grouped_mm parity] ok=True | max_diffs=[0.0, 0.00391, 0.0, 0.01551, 0.01368, 0.01556] | grad_cos=0.999999",
+    "  [triton unpack parity] ok=True | max_diff=0.00e+00",
+    "  [triton swiglu parity] ok=True | fp32_max_diff: fwd=1.53e-05 dg=2.48e-05 du=1.91e-06",
+    "=== RESUMED STAGE A WINNER: p2_plus_p1b_plus_prime_attn (AIME=9/30, loops=6, GateB=15/20 / Think=6/7) ===",
+    "=== STAGE B: Targeted Anti-Loop Unlikelihood (35 steps, L6..23 attn+msg_gate) ===",
+    "  [harvest] loaded 30 cached traces from /content/qat_out_antiloop/stage_b_harvest.json",
+    "  [data] neg_loop_tails=5 | pos_closed_anchors=302",
+    "  [trainable] 366 non-expert tensors (513.3M params) in L6..23",
+    "  [antiloop] step 01/35 | ce=0.2773 | ul=5.7869 | gn=40.935 | lr=5.00e-06 | 1.0m"
   ]
 }
