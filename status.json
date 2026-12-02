@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T06:32:35.182329+00:00",
-  "state": "STOPPED",
-  "overall_pct": 98.0,
-  "current_stage": "Colab DONE (0 CU/hr) \u00b7 Local M4 MLX Export",
+  "updated_at": "2026-12-02T10:26:11.851518+00:00",
+  "state": "DONE",
+  "overall_pct": 100.0,
+  "current_stage": "ALL COMPLETE \u00b7 Local M4 Export Verified (7.13 GiB)",
   "elapsed_str": "35h 14m",
-  "eta_left_str": "local DL",
-  "eta_finish_local": "VM Stopped (0 CU/hr)",
+  "eta_left_str": "0m",
+  "eta_finish_local": "Complete (0 CU/hr)",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
@@ -13,8 +13,8 @@
     "temp_c": 0,
     "power_w": 0
   },
-  "throughput_str": "0.00 CU/hr",
-  "throughput_sub": "Colab VM stopped \u00b7 local HF download",
+  "throughput_str": "7.13 GiB MLX",
+  "throughput_sub": "Local M4 QAT v2 verified \u00b7 running local benches",
   "cu": {
     "balance": 70.23,
     "rate_hr": 0.0,
@@ -289,6 +289,8 @@
     "Stage B Unlikelihood REJECTED by zero-regression gate (AIME 0/30) -> reverted to Stage A winner",
     "Verified on HF: run2_edited/sparse_edit/final_nonexpert_delta.safetensors (1,303.57 MB)",
     "Colab VM STOPPED: 0 active sessions, 0.00 CU/hr, 70.23 CUs remaining",
-    "Local M4 MLX download & export in progress (0 CUs)..."
+    "Local M4 MLX download & export in progress (0 CUs)...",
+    "Exported weights/inkling-2-mini-t5-g64-qat-v2 (7.1349 GiB) + verified 3/3 local M4 prompts (7.39 GiB peak)",
+    "Launched local M4 HumanEval + MBPP + NIAH 16K-256K (thinking=medium, 0 CUs)"
   ]
 }
