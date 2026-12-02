@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T01:31:46.681413+00:00",
+  "updated_at": "2026-12-02T01:40:41.578711+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "30h 45m",
+  "elapsed_str": "30h 54m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 03:12 CET",
+  "eta_finish_local": "Dec 02, 03:21 CET",
   "gpu": {
-    "util_pct": 76,
-    "vram_used_gib": 64.5,
+    "util_pct": 75,
+    "vram_used_gib": 65.3,
     "vram_total_gib": 95.6,
-    "temp_c": 44,
-    "power_w": 265
+    "temp_c": 43,
+    "power_w": 258
   },
-  "throughput_str": "197 ms/step",
+  "throughput_str": "198 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 120.58,
+    "balance": 118.71,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "  [triton swiglu parity] ok=True | fp32_max_diff: fwd=1.53e-05 dg=2.48e-05 du=1.91e-06",
-    "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.3s (VRAM=52.25 GB)",
-    "=== STAGE A: Prime-LoRA (attn-only) Composition Check on AIME-30 @ 16K ===",
-    "Generating train split:   0%|          | 0/30 [00:00<?, ? examples/s]",
-    "Generating train split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 639.52 examples/s]",
     "Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields",
     "Generating test split:   0%|          | 0/30 [00:00<?, ? examples/s]",
     "Generating test split: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 30/30 [00:00<00:00, 8625.52 examples/s]",
     "    [batch 1/1] step 512/16384 | active=30/30 | loops=0 | 190 ms/step | vram=58.7 GB",
     "    [batch 1/1] step 1024/16384 | active=28/30 | loops=0 | 195 ms/step | vram=58.8 GB",
     "    [batch 1/1] step 1536/16384 | active=27/30 | loops=0 | 196 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 2048/16384 | active=26/30 | loops=0 | 197 ms/step | vram=59.3 GB"
+    "    [batch 1/1] step 2048/16384 | active=26/30 | loops=0 | 197 ms/step | vram=59.3 GB",
+    "    [batch 1/1] step 2560/16384 | active=25/30 | loops=0 | 198 ms/step | vram=59.4 GB",
+    "    [batch 1/1] step 3072/16384 | active=24/30 | loops=0 | 198 ms/step | vram=59.6 GB",
+    "    [batch 1/1] step 3584/16384 | active=24/30 | loops=0 | 198 ms/step | vram=60.0 GB",
+    "    [batch 1/1] step 4096/16384 | active=22/30 | loops=1 | 199 ms/step | vram=59.7 GB",
+    "    [batch 1/1] step 4608/16384 | active=19/30 | loops=2 | 198 ms/step | vram=59.1 GB"
   ]
 }
