@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T04:46:02.111583+00:00",
+  "updated_at": "2026-12-02T04:54:56.181996+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "33h 59m",
+  "elapsed_str": "34h 08m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 06:26 CET",
+  "eta_finish_local": "Dec 02, 06:35 CET",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 53.8,
+    "util_pct": 79,
+    "vram_used_gib": 59.8,
     "vram_total_gib": 95.6,
-    "temp_c": 51,
-    "power_w": 377
+    "temp_c": 45,
+    "power_w": 266
   },
-  "throughput_str": "\u2014",
-  "throughput_sub": "3. Post-QAT Loop Elim",
+  "throughput_str": "197 ms/step",
+  "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 84.22,
+    "balance": 83.26,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "=== RESUMED STAGE A WINNER: p2_plus_p1b_plus_prime_attn (AIME=9/30, loops=6, GateB=15/20 / Think=6/7) ===",
-    "=== STAGE B: Targeted Anti-Loop Unlikelihood (35 steps, L6..23 attn+msg_gate) ===",
-    "  [harvest] loaded 30 cached traces from /content/qat_out_antiloop/stage_b_harvest.json",
-    "  [data] neg_loop_tails=5 | pos_closed_anchors=302",
-    "  [trainable] 366 non-expert tensors (513.3M params) in L6..23",
-    "  [antiloop] step 01/35 | ce=0.2773 | ul=5.7869 | gn=40.935 | lr=5.00e-06 | 1.0m",
-    "  [antiloop] step 05/35 | ce=0.4206 | ul=4.4658 | gn=31.361 | lr=1.50e-05 | 4.8m",
-    "  [antiloop] step 10/35 | ce=0.3133 | ul=1.9830 | gn=16.754 | lr=1.39e-05 | 9.6m",
     "  [antiloop] step 15/35 | ce=0.2719 | ul=0.7946 | gn=9.587 | lr=1.14e-05 | 14.3m",
     "  [antiloop] step 20/35 | ce=0.3224 | ul=0.3555 | gn=6.704 | lr=8.25e-06 | 18.9m",
     "  [antiloop] step 25/35 | ce=0.4184 | ul=0.2158 | gn=4.403 | lr=5.07e-06 | 23.7m",
-    "  [antiloop] step 30/35 | ce=0.3125 | ul=0.2061 | gn=4.696 | lr=2.64e-06 | 28.4m"
+    "  [antiloop] step 30/35 | ce=0.3125 | ul=0.2061 | gn=4.696 | lr=2.64e-06 | 28.4m",
+    "  [antiloop] step 35/35 | ce=0.4435 | ul=0.1760 | gn=4.107 | lr=1.53e-06 | 33.1m",
+    "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.3s (VRAM=53.30 GB)",
+    "=== STAGE B VERIFICATION: AIME-30 @ 16K + 31-Task Gate B ===",
+    "Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields",
+    "    [batch 1/1] step 512/16384 | active=30/30 | loops=0 | 188 ms/step | vram=59.4 GB",
+    "    [batch 1/1] step 1024/16384 | active=29/30 | loops=0 | 193 ms/step | vram=59.8 GB",
+    "    [batch 1/1] step 1536/16384 | active=28/30 | loops=0 | 196 ms/step | vram=60.1 GB",
+    "    [batch 1/1] step 2048/16384 | active=27/30 | loops=0 | 197 ms/step | vram=60.3 GB"
   ]
 }
