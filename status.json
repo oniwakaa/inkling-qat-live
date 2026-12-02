@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T10:26:11.851518+00:00",
+  "updated_at": "2026-12-02T17:18:17.586061+00:00",
   "state": "DONE",
   "overall_pct": 100.0,
-  "current_stage": "ALL COMPLETE \u00b7 Local M4 Export Verified (7.13 GiB)",
+  "current_stage": "ALL COMPLETE \u00b7 Local M4 256K Benchmarks Verified",
   "elapsed_str": "35h 14m",
   "eta_left_str": "0m",
-  "eta_finish_local": "Complete (0 CU/hr)",
+  "eta_finish_local": "100% Complete (0 CU/hr)",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
@@ -13,8 +13,8 @@
     "temp_c": 0,
     "power_w": 0
   },
-  "throughput_str": "7.13 GiB MLX",
-  "throughput_sub": "Local M4 QAT v2 verified \u00b7 running local benches",
+  "throughput_str": "NIAH 10/10 (298K)",
+  "throughput_sub": "HE 71.3% \u00b7 MBPP 69.7% \u00b7 11.34 GiB @ 298K",
   "cu": {
     "balance": 70.23,
     "rate_hr": 0.0,
@@ -281,6 +281,14 @@
       "think": "6/7 (0 lp)",
       "closed": "AIME 30% (60% cl)",
       "tool": "2/2"
+    },
+    {
+      "label": "Local M4 QAT v2 (4K med)",
+      "direct": "NIAH 10/10 (298K)",
+      "code": "HE 71.3% (78.5% cl)",
+      "think": "MBPP 69.7% (84.0% cl)",
+      "closed": "11.34 GiB @ 298K",
+      "tool": "25-26 T/s MTP"
     }
   ],
   "log_tail": [
@@ -291,6 +299,9 @@
     "Colab VM STOPPED: 0 active sessions, 0.00 CU/hr, 70.23 CUs remaining",
     "Local M4 MLX download & export in progress (0 CUs)...",
     "Exported weights/inkling-2-mini-t5-g64-qat-v2 (7.1349 GiB) + verified 3/3 local M4 prompts (7.39 GiB peak)",
-    "Launched local M4 HumanEval + MBPP + NIAH 16K-256K (thinking=medium, 0 CUs)"
+    "Launched local M4 HumanEval + MBPP + NIAH 16K-256K (thinking=medium, 0 CUs)",
+    "Local M4 HumanEval (med, 4K): 117/164 (71.34%, closed 78.52%, 11 lp, 24.9 T/s)",
+    "Local M4 MBPP-Sanitized (med, 4K): 179/257 (69.65%, closed 84.04%, 31 lp, 26.0 T/s)",
+    "Local M4 NIAH 16K-256K (up to 298,106 tok): 10/10 (100.0%), 11.34 GiB peak, 9.21 T/s decode!"
   ]
 }
