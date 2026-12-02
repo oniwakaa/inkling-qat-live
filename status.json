@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T02:40:37.207609+00:00",
+  "updated_at": "2026-12-02T02:49:39.934669+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "31h 54m",
+  "elapsed_str": "32h 03m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 04:21 CET",
+  "eta_finish_local": "Dec 02, 04:30 CET",
   "gpu": {
-    "util_pct": 77,
-    "vram_used_gib": 66.3,
+    "util_pct": 72,
+    "vram_used_gib": 68.4,
     "vram_total_gib": 95.6,
-    "temp_c": 43,
+    "temp_c": 44,
     "power_w": 261
   },
-  "throughput_str": "192 ms/step",
+  "throughput_str": "191 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 107.53,
+    "balance": 106.57,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 1536/16384 | active=27/30 | loops=1 | 200 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 2048/16384 | active=26/30 | loops=1 | 200 ms/step | vram=59.3 GB",
-    "    [batch 1/1] step 2560/16384 | active=24/30 | loops=1 | 200 ms/step | vram=59.2 GB",
-    "    [batch 1/1] step 3072/16384 | active=23/30 | loops=1 | 199 ms/step | vram=59.3 GB",
-    "    [batch 1/1] step 3584/16384 | active=22/30 | loops=1 | 199 ms/step | vram=59.4 GB",
-    "    [batch 1/1] step 4096/16384 | active=20/30 | loops=1 | 198 ms/step | vram=59.1 GB",
     "    [batch 1/1] step 4608/16384 | active=18/30 | loops=1 | 197 ms/step | vram=58.7 GB",
     "    [batch 1/1] step 5120/16384 | active=18/30 | loops=1 | 196 ms/step | vram=59.0 GB",
     "    [batch 1/1] step 5632/16384 | active=17/30 | loops=2 | 195 ms/step | vram=59.0 GB",
     "    [batch 1/1] step 6144/16384 | active=16/30 | loops=2 | 194 ms/step | vram=58.9 GB",
     "    [batch 1/1] step 6656/16384 | active=16/30 | loops=2 | 193 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 7168/16384 | active=16/30 | loops=2 | 192 ms/step | vram=59.4 GB"
+    "    [batch 1/1] step 7168/16384 | active=16/30 | loops=2 | 192 ms/step | vram=59.4 GB",
+    "    [batch 1/1] step 7680/16384 | active=16/30 | loops=2 | 192 ms/step | vram=59.7 GB",
+    "    [batch 1/1] step 8192/16384 | active=15/30 | loops=3 | 192 ms/step | vram=59.5 GB",
+    "    [batch 1/1] step 8704/16384 | active=15/30 | loops=3 | 191 ms/step | vram=59.7 GB",
+    "    [batch 1/1] step 9216/16384 | active=15/30 | loops=3 | 191 ms/step | vram=60.0 GB",
+    "    [batch 1/1] step 9728/16384 | active=15/30 | loops=3 | 191 ms/step | vram=60.2 GB",
+    "    [batch 1/1] step 10240/16384 | active=15/30 | loops=3 | 191 ms/step | vram=60.5 GB"
   ]
 }
