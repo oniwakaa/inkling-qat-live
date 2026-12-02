@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-01T23:58:36.695412+00:00",
+  "updated_at": "2026-12-02T00:04:35.978067+00:00",
   "state": "RUNNING",
-  "overall_pct": 79.24,
+  "overall_pct": 81.07,
   "current_stage": "2d. P2 QAT L3..5",
-  "elapsed_str": "29h 12m",
-  "eta_left_str": "1h 42m",
-  "eta_finish_local": "Dec 02, 02:40 CET",
+  "elapsed_str": "29h 18m",
+  "eta_left_str": "1h 33m",
+  "eta_finish_local": "Dec 02, 02:37 CET",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 68.4,
     "vram_total_gib": 95.6,
-    "temp_c": 53,
-    "power_w": 377
+    "temp_c": 52,
+    "power_w": 374
   },
   "throughput_str": "722 tok/s",
-  "throughput_sub": "s2_L3..5 step 0060/100 \u00b7 KL 0.2252",
+  "throughput_sub": "s2_L3..5 step 0070/100 \u00b7 KL 0.2289",
   "cu": {
-    "balance": 138.31,
+    "balance": 136.49,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -66,8 +66,8 @@
     {
       "name": "2d. P2 QAT L3..5",
       "status": "running",
-      "pct": 60.0,
-      "detail": "step 0060/100 \u00b7 KL 0.2252 \u00b7 722 tok/s"
+      "pct": 70.0,
+      "detail": "step 0070/100 \u00b7 KL 0.2289 \u00b7 722 tok/s"
     },
     {
       "name": "2e. P2 Gate S2",
@@ -227,6 +227,11 @@
       "stage": "s2_L3..5",
       "step": 60,
       "kl": 0.2252
+    },
+    {
+      "stage": "s2_L3..5",
+      "step": 70,
+      "kl": 0.2289
     }
   ],
   "scoreboard": [
@@ -248,7 +253,6 @@
     }
   ],
   "log_tail": [
-    "  [L03] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=81.6%)",
     "  [L04] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=81.4%)",
     "  [L05] initialized GPTQ-anchored FP32 STE masters (alpha=1.534, rtn_agree=82.2%)",
     "  [opt] bitsandbytes.optim.AdamW8bit (betas=(0.9,0.95), wd=0.01)",
@@ -259,6 +263,7 @@
     "  [s2_L3..5] step 0030/100 | kl=0.1670 | gn=0.049 | lr=6.83e-05 | 722 tok/s | peak=62.5 GB",
     "  [s2_L3..5] step 0040/100 | kl=0.1924 | gn=0.043 | lr=5.88e-05 | 722 tok/s | peak=62.5 GB",
     "  [s2_L3..5] step 0050/100 | kl=0.2210 | gn=0.045 | lr=4.78e-05 | 722 tok/s | peak=62.5 GB",
-    "  [s2_L3..5] step 0060/100 | kl=0.2252 | gn=0.037 | lr=3.66e-05 | 722 tok/s | peak=62.5 GB"
+    "  [s2_L3..5] step 0060/100 | kl=0.2252 | gn=0.037 | lr=3.66e-05 | 722 tok/s | peak=62.5 GB",
+    "  [s2_L3..5] step 0070/100 | kl=0.2289 | gn=0.052 | lr=2.62e-05 | 722 tok/s | peak=62.5 GB"
   ]
 }
