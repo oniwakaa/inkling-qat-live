@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T04:36:59.784934+00:00",
+  "updated_at": "2026-12-02T04:46:02.111583+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "33h 50m",
+  "elapsed_str": "33h 59m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 06:17 CET",
+  "eta_finish_local": "Dec 02, 06:26 CET",
   "gpu": {
-    "util_pct": 97,
-    "vram_used_gib": 53.5,
+    "util_pct": 98,
+    "vram_used_gib": 53.8,
     "vram_total_gib": 95.6,
-    "temp_c": 52,
-    "power_w": 360
+    "temp_c": 51,
+    "power_w": 377
   },
   "throughput_str": "\u2014",
   "throughput_sub": "3. Post-QAT Loop Elim",
   "cu": {
-    "balance": 86.07,
+    "balance": 84.22,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,8 +268,6 @@
     }
   ],
   "log_tail": [
-    "  [triton unpack parity] ok=True | max_diff=0.00e+00",
-    "  [triton swiglu parity] ok=True | fp32_max_diff: fwd=1.53e-05 dg=2.48e-05 du=1.91e-06",
     "=== RESUMED STAGE A WINNER: p2_plus_p1b_plus_prime_attn (AIME=9/30, loops=6, GateB=15/20 / Think=6/7) ===",
     "=== STAGE B: Targeted Anti-Loop Unlikelihood (35 steps, L6..23 attn+msg_gate) ===",
     "  [harvest] loaded 30 cached traces from /content/qat_out_antiloop/stage_b_harvest.json",
@@ -279,6 +277,8 @@
     "  [antiloop] step 05/35 | ce=0.4206 | ul=4.4658 | gn=31.361 | lr=1.50e-05 | 4.8m",
     "  [antiloop] step 10/35 | ce=0.3133 | ul=1.9830 | gn=16.754 | lr=1.39e-05 | 9.6m",
     "  [antiloop] step 15/35 | ce=0.2719 | ul=0.7946 | gn=9.587 | lr=1.14e-05 | 14.3m",
-    "  [antiloop] step 20/35 | ce=0.3224 | ul=0.3555 | gn=6.704 | lr=8.25e-06 | 18.9m"
+    "  [antiloop] step 20/35 | ce=0.3224 | ul=0.3555 | gn=6.704 | lr=8.25e-06 | 18.9m",
+    "  [antiloop] step 25/35 | ce=0.4184 | ul=0.2158 | gn=4.403 | lr=5.07e-06 | 23.7m",
+    "  [antiloop] step 30/35 | ce=0.3125 | ul=0.2061 | gn=4.696 | lr=2.64e-06 | 28.4m"
   ]
 }
