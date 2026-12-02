@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T01:13:32.234163+00:00",
+  "updated_at": "2026-12-02T01:22:35.200113+00:00",
   "state": "CHECK",
-  "overall_pct": 89.62,
-  "current_stage": "Waiting / Decision Gate",
-  "elapsed_str": "30h 27m",
-  "eta_left_str": "51m",
-  "eta_finish_local": "Dec 02, 03:04 CET",
+  "overall_pct": 91.7,
+  "current_stage": "3. Post-QAT Loop Elim",
+  "elapsed_str": "30h 36m",
+  "eta_left_str": "41m",
+  "eta_finish_local": "Dec 02, 03:03 CET",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 6.5,
     "vram_total_gib": 95.6,
-    "temp_c": 31,
-    "power_w": 86
+    "temp_c": 29,
+    "power_w": 85
   },
   "throughput_str": "\u2014",
-  "throughput_sub": "Waiting / Decision Gate",
+  "throughput_sub": "3. Post-QAT Loop Elim",
   "cu": {
-    "balance": 124.29,
+    "balance": 122.44,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -77,9 +77,9 @@
     },
     {
       "name": "3. Post-QAT Loop Elim",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "Prime-LoRA attn + Anti-Loop + M4 export"
+      "status": "running",
+      "pct": 20.0,
+      "detail": "Prime-LoRA + Anti-Loop tuning"
     }
   ],
   "kl_history": [
@@ -268,17 +268,15 @@
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "Validating                    :           |   0%            \u001b[A\u001b[A\u001b[A",
-    "  ..._g64/layer_05.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            \u001b[A\u001b[A",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            \u001b[A\u001b[A\u001b[A",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.9MB/s  ",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB, 18.9MB/s  ",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%            ",
-    "  ..._g64/layer_05.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588|  239MB /  239MB            ",
-    "  [hf-sync] pushed 4 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    ">>> [student_stage2] DIRECT=15/20 (biz=12/13, code=1/4, loops=0) | THINK=5/7 (math=3/3, code=2/4, closed=7/7, loops=0) | TOOL=2/2 | LONG4K=2/2 | 1385.1s",
-    "  [hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "=== COMPLETE! Download updated layer_*.safetensors from /content/qat_out_run2/layers_t5_g64 into local weights/inkling-2-mini-work/layers_t5_g64/ and run export_merged_inkling! ==="
+    "Traceback (most recent call last):",
+    "  File \"/content/edge-rl-specialist/scripts/colab_post_qat_antiloop.py\", line 49, in <module>",
+    "    from colab_sparse_loop_edit import (  # noqa: E402",
+    "    ...<5 lines>...",
+    "    )",
+    "  File \"/content/edge-rl-specialist/scripts/colab_sparse_loop_edit.py\", line 56, in <module>",
+    "    from colab_lora_sft_inkling import (  # noqa: E402",
+    "    ...<3 lines>...",
+    "    )",
+    "ModuleNotFoundError: No module named 'colab_lora_sft_inkling'"
   ]
 }
