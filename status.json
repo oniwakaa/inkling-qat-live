@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T04:54:56.181996+00:00",
+  "updated_at": "2026-12-02T05:01:02.276161+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "34h 08m",
+  "elapsed_str": "34h 14m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 06:35 CET",
+  "eta_finish_local": "Dec 02, 06:41 CET",
   "gpu": {
     "util_pct": 79,
-    "vram_used_gib": 59.8,
+    "vram_used_gib": 60.5,
     "vram_total_gib": 95.6,
-    "temp_c": 45,
-    "power_w": 266
+    "temp_c": 44,
+    "power_w": 260
   },
-  "throughput_str": "197 ms/step",
+  "throughput_str": "198 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 83.26,
+    "balance": 81.4,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,9 +268,6 @@
     }
   ],
   "log_tail": [
-    "  [antiloop] step 15/35 | ce=0.2719 | ul=0.7946 | gn=9.587 | lr=1.14e-05 | 14.3m",
-    "  [antiloop] step 20/35 | ce=0.3224 | ul=0.3555 | gn=6.704 | lr=8.25e-06 | 18.9m",
-    "  [antiloop] step 25/35 | ce=0.4184 | ul=0.2158 | gn=4.403 | lr=5.07e-06 | 23.7m",
     "  [antiloop] step 30/35 | ce=0.3125 | ul=0.2061 | gn=4.696 | lr=2.64e-06 | 28.4m",
     "  [antiloop] step 35/35 | ce=0.4435 | ul=0.1760 | gn=4.107 | lr=1.53e-06 | 33.1m",
     "  [experts] pre-unpacked 24 ternary layers (autograd+fast-eval) in 0.3s (VRAM=53.30 GB)",
@@ -279,6 +276,9 @@
     "    [batch 1/1] step 512/16384 | active=30/30 | loops=0 | 188 ms/step | vram=59.4 GB",
     "    [batch 1/1] step 1024/16384 | active=29/30 | loops=0 | 193 ms/step | vram=59.8 GB",
     "    [batch 1/1] step 1536/16384 | active=28/30 | loops=0 | 196 ms/step | vram=60.1 GB",
-    "    [batch 1/1] step 2048/16384 | active=27/30 | loops=0 | 197 ms/step | vram=60.3 GB"
+    "    [batch 1/1] step 2048/16384 | active=27/30 | loops=0 | 197 ms/step | vram=60.3 GB",
+    "    [batch 1/1] step 2560/16384 | active=26/30 | loops=0 | 198 ms/step | vram=60.4 GB",
+    "    [batch 1/1] step 3072/16384 | active=24/30 | loops=0 | 198 ms/step | vram=60.3 GB",
+    "    [batch 1/1] step 3584/16384 | active=23/30 | loops=0 | 198 ms/step | vram=60.4 GB"
   ]
 }
