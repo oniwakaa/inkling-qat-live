@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T02:31:40.055195+00:00",
+  "updated_at": "2026-12-02T02:40:37.207609+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "31h 45m",
+  "elapsed_str": "31h 54m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 04:12 CET",
+  "eta_finish_local": "Dec 02, 04:21 CET",
   "gpu": {
-    "util_pct": 76,
-    "vram_used_gib": 65.2,
+    "util_pct": 77,
+    "vram_used_gib": 66.3,
     "vram_total_gib": 95.6,
-    "temp_c": 42,
-    "power_w": 252
+    "temp_c": 43,
+    "power_w": 261
   },
-  "throughput_str": "197 ms/step",
+  "throughput_str": "192 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 109.38,
+    "balance": 107.53,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 16384/16384 | active=12/30 | loops=6 | 191 ms/step | vram=61.3 GB",
-    "  >>> [p2_plus_p1b] AIME-30@16K: 6/30 (cl=12, lp=6, tr=12, avg=9589.9)",
-    "Ignoring part of dataset_info from the dataset card: The `splits` field in YAML is malformed or missing the name/num_examples/num_bytes fields",
-    "    [batch 1/1] step 512/16384 | active=30/30 | loops=0 | 191 ms/step | vram=58.7 GB",
-    "    [batch 1/1] step 1024/16384 | active=30/30 | loops=0 | 197 ms/step | vram=59.3 GB",
     "    [batch 1/1] step 1536/16384 | active=27/30 | loops=1 | 200 ms/step | vram=59.1 GB",
     "    [batch 1/1] step 2048/16384 | active=26/30 | loops=1 | 200 ms/step | vram=59.3 GB",
     "    [batch 1/1] step 2560/16384 | active=24/30 | loops=1 | 200 ms/step | vram=59.2 GB",
     "    [batch 1/1] step 3072/16384 | active=23/30 | loops=1 | 199 ms/step | vram=59.3 GB",
     "    [batch 1/1] step 3584/16384 | active=22/30 | loops=1 | 199 ms/step | vram=59.4 GB",
     "    [batch 1/1] step 4096/16384 | active=20/30 | loops=1 | 198 ms/step | vram=59.1 GB",
-    "    [batch 1/1] step 4608/16384 | active=18/30 | loops=1 | 197 ms/step | vram=58.7 GB"
+    "    [batch 1/1] step 4608/16384 | active=18/30 | loops=1 | 197 ms/step | vram=58.7 GB",
+    "    [batch 1/1] step 5120/16384 | active=18/30 | loops=1 | 196 ms/step | vram=59.0 GB",
+    "    [batch 1/1] step 5632/16384 | active=17/30 | loops=2 | 195 ms/step | vram=59.0 GB",
+    "    [batch 1/1] step 6144/16384 | active=16/30 | loops=2 | 194 ms/step | vram=58.9 GB",
+    "    [batch 1/1] step 6656/16384 | active=16/30 | loops=2 | 193 ms/step | vram=59.1 GB",
+    "    [batch 1/1] step 7168/16384 | active=16/30 | loops=2 | 192 ms/step | vram=59.4 GB"
   ]
 }
