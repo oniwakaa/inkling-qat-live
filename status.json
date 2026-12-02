@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T03:58:37.529438+00:00",
+  "updated_at": "2026-12-02T04:04:38.383999+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "33h 12m",
+  "elapsed_str": "33h 18m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 05:39 CET",
+  "eta_finish_local": "Dec 02, 05:45 CET",
   "gpu": {
-    "util_pct": 77,
-    "vram_used_gib": 67.1,
+    "util_pct": 0,
+    "vram_used_gib": 94.3,
     "vram_total_gib": 95.6,
-    "temp_c": 44,
-    "power_w": 260
+    "temp_c": 41,
+    "power_w": 277
   },
-  "throughput_str": "196 ms/step",
+  "throughput_str": "193 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 93.51,
+    "balance": 92.62,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
@@ -268,17 +268,17 @@
     }
   ],
   "log_tail": [
-    "    [batch 1/1] step 4608/12288 | active=24/30 | loops=0 | 198 ms/step | vram=60.5 GB",
-    "    [batch 1/1] step 5120/12288 | active=23/30 | loops=1 | 198 ms/step | vram=60.5 GB",
-    "    [batch 1/1] step 5632/12288 | active=20/30 | loops=2 | 199 ms/step | vram=59.8 GB",
-    "    [batch 1/1] step 6144/12288 | active=19/30 | loops=2 | 198 ms/step | vram=59.7 GB",
-    "    [batch 1/1] step 6656/12288 | active=19/30 | loops=2 | 198 ms/step | vram=60.0 GB",
-    "    [batch 1/1] step 7168/12288 | active=18/30 | loops=2 | 198 ms/step | vram=59.9 GB",
-    "    [batch 1/1] step 7680/12288 | active=17/30 | loops=3 | 197 ms/step | vram=59.8 GB",
-    "    [batch 1/1] step 8192/12288 | active=17/30 | loops=3 | 197 ms/step | vram=60.1 GB",
-    "    [batch 1/1] step 8704/12288 | active=16/30 | loops=3 | 196 ms/step | vram=59.9 GB",
-    "    [batch 1/1] step 9216/12288 | active=16/30 | loops=3 | 196 ms/step | vram=60.1 GB",
-    "    [batch 1/1] step 9728/12288 | active=16/30 | loops=3 | 196 ms/step | vram=60.4 GB",
-    "    [batch 1/1] step 10240/12288 | active=14/30 | loops=4 | 196 ms/step | vram=59.6 GB"
+    "    attn_output, attn_weights = attention_interface(",
+    "                                ~~~~~~~~~~~~~~~~~~~^",
+    "        self,",
+    "        ^^^^^",
+    "    ...<9 lines>...",
+    "        **kwargs,",
+    "        ^^^^^^^^^",
+    "    )",
+    "    ^",
+    "  File \"/usr/local/lib/python3.13/dist-packages/transformers/models/inkling2_loop/modeling_inkling2_loop.py\", line 137, in eager_attention_forward",
+    "    attn_weights = F.softmax(combined_logits, dim=-1)[..., :-1].to(query.dtype)",
+    "torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 768.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 736.56 MiB is free. Process 789 has 6.50 GiB memory in use. Including non-PyTorch memory, this process has 87.74 GiB memory in use. Of the allocated memory 86.49 GiB is allocated by PyTorch, and 609.53 MiB is reserved by PyTorch but unallocated."
   ]
 }
