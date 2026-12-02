@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-02T05:46:00.768664+00:00",
+  "updated_at": "2026-12-02T05:54:59.331064+00:00",
   "state": "RUNNING",
   "overall_pct": 91.7,
   "current_stage": "3. Post-QAT Loop Elim",
-  "elapsed_str": "34h 59m",
+  "elapsed_str": "35h 08m",
   "eta_left_str": "41m",
-  "eta_finish_local": "Dec 02, 07:26 CET",
+  "eta_finish_local": "Dec 02, 07:35 CET",
   "gpu": {
-    "util_pct": 30,
-    "vram_used_gib": 62.4,
+    "util_pct": 31,
+    "vram_used_gib": 62.5,
     "vram_total_gib": 95.6,
     "temp_c": 32,
-    "power_w": 118
+    "power_w": 116
   },
   "throughput_str": "202 ms/step",
   "throughput_sub": "batched 16K generation",
   "cu": {
-    "balance": 72.99,
+    "balance": 72.06,
     "rate_hr": 11.2,
     "est_run_total": 92
   },
