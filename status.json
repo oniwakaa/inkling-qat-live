@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T14:42:23.722561+00:00",
+  "updated_at": "2026-12-05T14:47:24.185220+00:00",
   "state": "RUNNING",
   "overall_pct": 70.5,
-  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 70/200 \u00b7 loss 0.1882 \u00b7 lr 2.06e-05 \u00b7 OPD KL 0.1354 (+0.66% T1)",
-  "elapsed_str": "2h 47m",
+  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 70/200 \u00b7 loss 0.1882 \u00b7 lr 2.06e-05 \u00b7 OPD KL 0.1342 (+0.82% T1)",
+  "elapsed_str": "2h 52m",
   "eta_left_str": "~45m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$3.07 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$3.16 spent this run",
   "gpu": {
-    "util_pct": 97,
+    "util_pct": 98,
     "vram_used_gib": 40.1,
     "vram_total_gib": 80.0,
     "temp_c": 57,
-    "power_w": 302
+    "power_w": 272
   },
-  "throughput_str": "OPD KL 0.1354",
-  "throughput_sub": "A100-80GB 97% util \u00b7 40.1GB",
+  "throughput_str": "OPD KL 0.1342",
+  "throughput_sub": "A100-80GB 98% util \u00b7 40.1GB",
   "cu": {
-    "balance": 10.43,
+    "balance": 10.34,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -55,7 +55,7 @@
       "name": "3. Gate 3 OPD JSD Spine KD",
       "status": "running",
       "pct": 35.0,
-      "detail": "step 70/200 \u00b7 loss 0.1882 \u00b7 lr 2.06e-05 \u00b7 OPD KL 0.1354 (+0.66% T1)"
+      "detail": "step 70/200 \u00b7 loss 0.1882 \u00b7 lr 2.06e-05 \u00b7 OPD KL 0.1342 (+0.82% T1)"
     },
     {
       "name": "4. Gate 4 Export & M4 Verify",
@@ -74,6 +74,11 @@
       "stage": "v4_opd",
       "step": 50,
       "kl": 0.1354
+    },
+    {
+      "stage": "v4_opd",
+      "step": 75,
+      "kl": 0.1342
     }
   ],
   "scoreboard": [
@@ -119,7 +124,6 @@
     }
   ],
   "log_tail": [
-    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:00<00:00, 99.05it/s]",
     "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
     "[GATE3 BASE] OPD_KL=0.1522 Top1=88.19% | C0_KL=0.1893 Top1=84.67% (swa=1024)",
     "[gate3] trainable=682.9M params (619 tensors) | frozen ternary scales & trits!",
@@ -132,6 +136,7 @@
     "[step  50/200 1522.4s] lr=2.32e-05 loss=0.0764 gnorm=0.27",
     "==> [EVAL step  50] OPD_KL=0.1354 Top1=88.85% (+0.66%) | C0_KL=0.1738 Top1=85.57% (+0.90%) *BEST*",
     "[step  60/200 1909.1s] lr=2.20e-05 loss=0.1122 gnorm=0.72",
-    "[step  70/200 2193.0s] lr=2.06e-05 loss=0.1882 gnorm=0.97"
+    "[step  70/200 2193.0s] lr=2.06e-05 loss=0.1882 gnorm=0.97",
+    "==> [EVAL step  75] OPD_KL=0.1342 Top1=89.01% (+0.82%) | C0_KL=0.1688 Top1=85.78% (+1.11%) *BEST*"
   ]
 }
