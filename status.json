@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T14:03:47.829066+00:00",
+  "updated_at": "2026-12-05T14:07:24.628124+00:00",
   "state": "RUNNING",
-  "overall_pct": 60.0,
-  "current_stage": "Gate 3 OPD JSD_0.85 (run1 + q3_L9_11_12, swa=1024, seq=4096)",
-  "elapsed_str": "2h 08m",
-  "eta_left_str": "0m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.36 spent this run",
+  "overall_pct": 60.1,
+  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 1/200 \u00b7 loss 0.1031 \u00b7 lr 1.56e-06",
+  "elapsed_str": "2h 12m",
+  "eta_left_str": "~45m",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.43 spent this run",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 0.0,
+    "util_pct": 97,
+    "vram_used_gib": 40.1,
     "vram_total_gib": 80.0,
-    "temp_c": 42,
-    "power_w": 69
+    "temp_c": 59,
+    "power_w": 314
   },
   "throughput_str": "L0/24",
-  "throughput_sub": "A100-80GB 0% util \u00b7 0.0GB",
+  "throughput_sub": "A100-80GB 97% util \u00b7 40.1GB",
   "cu": {
-    "balance": 11.14,
+    "balance": 11.07,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -53,9 +53,9 @@
     },
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "50/50 OPD JSD_0.85 + chunk_00 (swa=1024, seq=4096)"
+      "status": "running",
+      "pct": 0.5,
+      "detail": "step 1/200 \u00b7 loss 0.1031 \u00b7 lr 1.56e-06"
     },
     {
       "name": "4. Gate 4 Export & M4 Verify",
@@ -131,6 +131,12 @@
   "log_tail": [
     "GRAD PARITY OK: 0.0",
     "Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]",
-    "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 642.97it/s]"
+    "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 642.97it/s]",
+    "Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]",
+    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:00<00:00, 99.05it/s]",
+    "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
+    "[GATE3 BASE] OPD_KL=0.1522 Top1=88.19% | C0_KL=0.1893 Top1=84.67% (swa=1024)",
+    "[gate3] trainable=682.9M params (619 tensors) | frozen ternary scales & trits!",
+    "[step   1/200  28.9s] lr=1.56e-06 loss=0.1031 gnorm=0.51"
   ]
 }
