@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:12:26.332396+00:00",
+  "updated_at": "2026-12-05T13:17:25.393152+00:00",
   "state": "RUNNING",
-  "overall_pct": 40.7,
-  "current_stage": "Gate 1B Thunder Harvest (Batch 2/2) \u00b7 st 1280/1792 \u00b7 done 105/195 \u00b7 1157ms/st \u00b7 169 tok/s \u00b7 56.5GB",
-  "elapsed_str": "1h 17m",
+  "overall_pct": 41.8,
+  "current_stage": "Gate 1B Thunder Harvest (Batch 2/2) \u00b7 st 1408/1792 \u00b7 done 111/195 \u00b7 1168ms/st \u00b7 167 tok/s \u00b7 57.4GB",
+  "elapsed_str": "1h 22m",
   "eta_left_str": "~2.0h",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.42 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.51 spent this run",
   "gpu": {
-    "util_pct": 82,
-    "vram_used_gib": 75.9,
+    "util_pct": 90,
+    "vram_used_gib": 76.9,
     "vram_total_gib": 80.0,
     "temp_c": 50,
-    "power_w": 279
+    "power_w": 248
   },
-  "throughput_str": "169 tok/s",
-  "throughput_sub": "1157 ms/st \u00b7 56.5 GB",
+  "throughput_str": "167 tok/s",
+  "throughput_sub": "1168 ms/st \u00b7 57.4 GB",
   "cu": {
-    "balance": 12.08,
+    "balance": 11.99,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -42,8 +42,8 @@
     {
       "name": "1b. Harvest Batch 2 (run1)",
       "status": "running",
-      "pct": 71.4,
-      "detail": "st 1280/1792 \u00b7 done 105/195 \u00b7 1157ms/st \u00b7 169 tok/s \u00b7 56.5GB"
+      "pct": 78.6,
+      "detail": "st 1408/1792 \u00b7 done 111/195 \u00b7 1168ms/st \u00b7 167 tok/s \u00b7 57.4GB"
     },
     {
       "name": "2. Gate 2 Teacher + 24L Sweep",
@@ -129,7 +129,6 @@
     }
   ],
   "log_tail": [
-    "=== GATE 1B (THUNDER): ZERO-SYNC HIGH-BATCH HARVEST (288 prompts, B=224, base=run1) ===",
     "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
     "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.",
     "[b1 st=  64/1792] done=  0/195 | 1284ms/st | agg=152 tok/s | vram=32.0GB",
@@ -142,6 +141,7 @@
     "[b1 st= 896/1792] done= 91/195 | 1115ms/st | agg=175 tok/s | vram=53.5GB",
     "[b1 st=1024/1792] done= 96/195 | 1131ms/st | agg=172 tok/s | vram=54.5GB",
     "[b1 st=1152/1792] done=100/195 | 1145ms/st | agg=170 tok/s | vram=55.5GB",
-    "[b1 st=1280/1792] done=105/195 | 1157ms/st | agg=169 tok/s | vram=56.5GB"
+    "[b1 st=1280/1792] done=105/195 | 1157ms/st | agg=169 tok/s | vram=56.5GB",
+    "[b1 st=1408/1792] done=111/195 | 1168ms/st | agg=167 tok/s | vram=57.4GB"
   ]
 }
