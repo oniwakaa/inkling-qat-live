@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T14:33:52.572161+00:00",
+  "updated_at": "2026-12-05T14:37:23.931412+00:00",
   "state": "RUNNING",
   "overall_pct": 67.5,
   "current_stage": "Gate 3 OPD JSD Training \u00b7 step 50/200 \u00b7 loss 0.0764 \u00b7 lr 2.32e-05 \u00b7 OPD KL 0.1354 (+0.66% T1)",
-  "elapsed_str": "2h 38m",
+  "elapsed_str": "2h 42m",
   "eta_left_str": "~45m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.91 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.98 spent this run",
   "gpu": {
-    "util_pct": 96,
+    "util_pct": 98,
     "vram_used_gib": 40.1,
     "vram_total_gib": 80.0,
-    "temp_c": 57,
-    "power_w": 261
+    "temp_c": 58,
+    "power_w": 309
   },
   "throughput_str": "OPD KL 0.1354",
-  "throughput_sub": "A100-80GB 96% util \u00b7 40.1GB",
+  "throughput_sub": "A100-80GB 98% util \u00b7 40.1GB",
   "cu": {
-    "balance": 10.59,
+    "balance": 10.52,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
