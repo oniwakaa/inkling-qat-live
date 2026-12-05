@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:57:39.026575+00:00",
+  "updated_at": "2026-12-05T14:03:47.829066+00:00",
   "state": "RUNNING",
   "overall_pct": 60.0,
-  "current_stage": "Gate 2 Complete (Top: L11, L12, L09, L13) \u00b7 Testing 3-bit Loop Core",
-  "elapsed_str": "2h 02m",
+  "current_stage": "Gate 3 OPD JSD_0.85 (run1 + q3_L9_11_12, swa=1024, seq=4096)",
+  "elapsed_str": "2h 08m",
   "eta_left_str": "0m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.25 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.36 spent this run",
   "gpu": {
-    "util_pct": 97,
-    "vram_used_gib": 16.9,
+    "util_pct": 0,
+    "vram_used_gib": 0.0,
     "vram_total_gib": 80.0,
-    "temp_c": 50,
-    "power_w": 282
+    "temp_c": 42,
+    "power_w": 69
   },
-  "throughput_str": "L24/24",
-  "throughput_sub": "A100-80GB 97% util \u00b7 16.9GB",
+  "throughput_str": "L0/24",
+  "throughput_sub": "A100-80GB 0% util \u00b7 0.0GB",
   "cu": {
-    "balance": 11.25,
+    "balance": 11.14,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -49,7 +49,7 @@
       "name": "2. Gate 2 Teacher + 24L Sweep",
       "status": "done",
       "pct": 100.0,
-      "detail": "Top sensitive: L11(-0.0159), L12(-0.0154), L09(-0.0147)"
+      "detail": "Top loop core: L11(-0.0159), L12(-0.0154), L09(-0.0147) -> q3_L9_11_12 OPD KL 0.1522 (+0.92% T1)"
     },
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
@@ -129,19 +129,8 @@
     }
   ],
   "log_tail": [
-    "[L11 -> BF16] OPD_KL=0.1706 (-0.0159) | Top1=87.73% (+0.46%)",
-    "[L12 -> BF16] OPD_KL=0.1711 (-0.0154) | Top1=87.69% (+0.42%)",
-    "[L13 -> BF16] OPD_KL=0.1739 (-0.0126) | Top1=87.72% (+0.45%)",
-    "[L14 -> BF16] OPD_KL=0.1772 (-0.0093) | Top1=87.60% (+0.33%)",
-    "[L15 -> BF16] OPD_KL=0.1755 (-0.0110) | Top1=87.62% (+0.35%)",
-    "[L16 -> BF16] OPD_KL=0.1782 (-0.0083) | Top1=87.72% (+0.45%)",
-    "[L17 -> BF16] OPD_KL=0.1875 (+0.0010) | Top1=87.22% (-0.05%)",
-    "[L18 -> BF16] OPD_KL=0.1826 (-0.0039) | Top1=87.28% (+0.01%)",
-    "[L19 -> BF16] OPD_KL=0.1824 (-0.0041) | Top1=87.34% (+0.07%)",
-    "[L20 -> BF16] OPD_KL=0.1840 (-0.0025) | Top1=87.40% (+0.13%)",
-    "[L21 -> BF16] OPD_KL=0.1847 (-0.0018) | Top1=87.34% (+0.07%)",
-    "[L22 -> BF16] OPD_KL=0.1835 (-0.0030) | Top1=87.31% (+0.04%)",
-    "[L23 -> BF16] OPD_KL=0.1851 (-0.0014) | Top1=87.33% (+0.06%)",
-    "[hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging"
+    "GRAD PARITY OK: 0.0",
+    "Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]",
+    "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 642.97it/s]"
   ]
 }
