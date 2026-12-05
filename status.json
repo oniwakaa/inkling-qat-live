@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-05T16:02:45.600280+00:00",
-  "state": "STOPPED",
-  "overall_pct": 90.0,
-  "current_stage": "Thunder DELETED (zsh/hr) \u00b7 Exporting & Verifying v4 on M4",
-  "elapsed_str": "4h 07m",
+  "updated_at": "2026-12-05T16:38:59.435360+00:00",
+  "state": "DONE",
+  "overall_pct": 100.0,
+  "current_stage": "DONE",
+  "elapsed_str": "4h 43m",
   "eta_left_str": "0m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$4.54 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$5.21 spent this run",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
@@ -16,7 +16,7 @@
   "throughput_str": "OPD KL 0.1322",
   "throughput_sub": "A100-80GB 0% util \u00b7 0.0GB",
   "cu": {
-    "balance": 8.96,
+    "balance": 8.29,
     "rate_hr": 0.0,
     "est_run_total": 4.2
   },
@@ -59,9 +59,9 @@
     },
     {
       "name": "4. Gate 4 Export & M4 Verify",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "HE-20 + Math-5 + SWA + DFlash2 + 3d-bench"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "v4 7.59GiB: HE-20 75% (93.3% cl!), Math-5 80% (4/5, 0 lp), 27 T/s"
     }
   ],
   "kl_history": [
@@ -140,12 +140,12 @@
       "tool": "a=3.74"
     },
     {
-      "label": "Gate 0: V3_kd_a05 (Stage 5)",
-      "direct": "SWA 6/8 FAIL",
-      "code": "KILLED",
-      "think": "regressed",
-      "closed": "a=3.50",
-      "tool": "dropped"
+      "label": "FINAL V4_opd (run1+q3_9,11,12)",
+      "direct": "7.59 GiB",
+      "code": "HE-20 75% (93.3% cl!)",
+      "think": "Math-5 80% (0 lp!)",
+      "closed": "OPD KL 0.1321",
+      "tool": "27 T/s a=3.6-3.8"
     }
   ],
   "log_tail": [
