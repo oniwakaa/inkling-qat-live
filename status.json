@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T14:27:28.174373+00:00",
+  "updated_at": "2026-12-05T14:32:24.779160+00:00",
   "state": "RUNNING",
-  "overall_pct": 66.0,
-  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 40/200 \u00b7 loss 0.1467 \u00b7 lr 2.41e-05 \u00b7 OPD KL 0.1396 (+0.59% T1)",
-  "elapsed_str": "2h 32m",
+  "overall_pct": 67.5,
+  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 50/200 \u00b7 loss 0.0764 \u00b7 lr 2.32e-05 \u00b7 OPD KL 0.1396 (+0.59% T1)",
+  "elapsed_str": "2h 37m",
   "eta_left_str": "~45m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.80 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.89 spent this run",
   "gpu": {
     "util_pct": 98,
     "vram_used_gib": 40.1,
     "vram_total_gib": 80.0,
     "temp_c": 59,
-    "power_w": 324
+    "power_w": 319
   },
   "throughput_str": "OPD KL 0.1396",
   "throughput_sub": "A100-80GB 98% util \u00b7 40.1GB",
   "cu": {
-    "balance": 10.7,
+    "balance": 10.61,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -54,8 +54,8 @@
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
       "status": "running",
-      "pct": 20.0,
-      "detail": "step 40/200 \u00b7 loss 0.1467 \u00b7 lr 2.41e-05 \u00b7 OPD KL 0.1396 (+0.59% T1)"
+      "pct": 25.0,
+      "detail": "step 50/200 \u00b7 loss 0.0764 \u00b7 lr 2.32e-05 \u00b7 OPD KL 0.1396 (+0.59% T1)"
     },
     {
       "name": "4. Gate 4 Export & M4 Verify",
@@ -114,7 +114,6 @@
     }
   ],
   "log_tail": [
-    "GRAD PARITY OK: 0.0",
     "Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]",
     "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 642.97it/s]",
     "Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]",
@@ -127,6 +126,7 @@
     "[step  20/200 569.0s] lr=2.50e-05 loss=0.0997 gnorm=0.34",
     "==> [EVAL step  25] OPD_KL=0.1396 Top1=88.78% (+0.59%) | C0_KL=0.1756 Top1=85.43% (+0.76%) *BEST*",
     "[step  30/200 955.1s] lr=2.47e-05 loss=0.1052 gnorm=0.98",
-    "[step  40/200 1238.7s] lr=2.41e-05 loss=0.1467 gnorm=0.98"
+    "[step  40/200 1238.7s] lr=2.41e-05 loss=0.1467 gnorm=0.98",
+    "[step  50/200 1522.4s] lr=2.32e-05 loss=0.0764 gnorm=0.27"
   ]
 }
