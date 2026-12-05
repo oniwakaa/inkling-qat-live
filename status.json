@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:24:03.445951+00:00",
+  "updated_at": "2026-12-05T13:27:25.338048+00:00",
   "state": "RUNNING",
-  "overall_pct": 30.8,
-  "current_stage": "Gate 2: Teacher OPD Cache + 24-Layer Sensitivity Sweep",
-  "elapsed_str": "1h 29m",
-  "eta_left_str": "~2.0h",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.63 spent this run",
+  "overall_pct": 47.2,
+  "current_stage": "Gate 2 Sensitivity Sweep \u00b7 Caching 52.8GB teacher logits on 355 rollouts",
+  "elapsed_str": "1h 32m",
+  "eta_left_str": "~1.6h",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.69 spent this run",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 0.0,
+    "util_pct": 97,
+    "vram_used_gib": 57.5,
     "vram_total_gib": 80.0,
-    "temp_c": 33,
-    "power_w": 66
+    "temp_c": 52,
+    "power_w": 286
   },
   "throughput_str": "L0/24",
-  "throughput_sub": "A100-80GB 0% util \u00b7 0.0GB",
+  "throughput_sub": "A100-80GB 97% util \u00b7 57.5GB",
   "cu": {
-    "balance": 11.87,
+    "balance": 11.81,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -41,15 +41,15 @@
     },
     {
       "name": "1b. Harvest Batch 2 (run1)",
-      "status": "running",
-      "pct": 5.0,
-      "detail": "prefilling B=195 on run1"
+      "status": "done",
+      "pct": 100.0,
+      "detail": "355 total rollouts (~600K student CoT tok)"
     },
     {
       "name": "2. Gate 2 Teacher + 24L Sweep",
-      "status": "pending",
-      "pct": 0.0,
-      "detail": "Waiting for Batch 2 harvest"
+      "status": "running",
+      "pct": 15.0,
+      "detail": "Caching 52.8GB teacher logits on 355 rollouts"
     },
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
@@ -129,6 +129,19 @@
     }
   ],
   "log_tail": [
-    "[hf-sync] pushed 1 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging"
+    "Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]",
+    "Fetching 50 files:  72%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f  | 36/50 [00:00<00:00, 357.65it/s]",
+    "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 410.14it/s]",
+    "Fetching 8 files:   0%|          | 0/8 [00:00<?, ?it/s]",
+    "Fetching 8 files:  12%|\u2588\u258e        | 1/8 [00:00<00:01,  4.68it/s]",
+    "Fetching 8 files:  25%|\u2588\u2588\u258c       | 2/8 [00:00<00:02,  2.41it/s]",
+    "Fetching 8 files:  50%|\u2588\u2588\u2588\u2588\u2588     | 4/8 [00:00<00:00,  5.26it/s]",
+    "Fetching 8 files:  62%|\u2588\u2588\u2588\u2588\u2588\u2588\u258e   | 5/8 [00:01<00:00,  4.09it/s]",
+    "Fetching 8 files:  88%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a | 7/8 [00:22<00:05,  5.11s/it]",
+    "=== GATE 2A: CACHING EXACT 52.8 GB TEACHER LOGITS ON M4 STUDENT ROLLOUTS ===",
+    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:41<00:00,  8.66s/it]",
+    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:41<00:00,  5.22s/it]",
+    "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
+    "[opd-cache] 50/355 rollouts cached (70.7s)"
   ]
 }
