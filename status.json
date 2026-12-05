@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:47:25.422976+00:00",
+  "updated_at": "2026-12-05T13:52:24.234667+00:00",
   "state": "RUNNING",
-  "overall_pct": 55.3,
-  "current_stage": "Gate 2 Sensitivity Sweep \u00b7 L13/23 \u00b7 dKL=-0.0126 \u00b7 dTop1=+0.45%",
-  "elapsed_str": "1h 52m",
+  "overall_pct": 58.1,
+  "current_stage": "Gate 2 Sensitivity Sweep \u00b7 L19/23 \u00b7 dKL=-0.0041 \u00b7 dTop1=+0.07%",
+  "elapsed_str": "1h 57m",
   "eta_left_str": "~1.6h",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.06 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$2.15 spent this run",
   "gpu": {
-    "util_pct": 98,
-    "vram_used_gib": 16.7,
+    "util_pct": 97,
+    "vram_used_gib": 16.0,
     "vram_total_gib": 80.0,
     "temp_c": 53,
-    "power_w": 300
+    "power_w": 297
   },
-  "throughput_str": "L14/24",
-  "throughput_sub": "A100-80GB 98% util \u00b7 16.7GB",
+  "throughput_str": "L20/24",
+  "throughput_sub": "A100-80GB 97% util \u00b7 16.0GB",
   "cu": {
-    "balance": 11.44,
+    "balance": 11.35,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -48,8 +48,8 @@
     {
       "name": "2. Gate 2 Teacher + 24L Sweep",
       "status": "running",
-      "pct": 68.8,
-      "detail": "L13/23 \u00b7 dKL=-0.0126 \u00b7 dTop1=+0.45%"
+      "pct": 87.5,
+      "detail": "L19/23 \u00b7 dKL=-0.0041 \u00b7 dTop1=+0.07%"
     },
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
@@ -129,12 +129,6 @@
     }
   ],
   "log_tail": [
-    "[L00 -> BF16] OPD_KL=0.1853 (-0.0012) | Top1=87.32% (+0.05%)",
-    "[L01 -> BF16] OPD_KL=0.1850 (-0.0015) | Top1=87.27% (+0.00%)",
-    "[L02 -> BF16] OPD_KL=0.1842 (-0.0023) | Top1=87.36% (+0.09%)",
-    "[L03 -> BF16] OPD_KL=0.1846 (-0.0019) | Top1=87.36% (+0.09%)",
-    "[L04 -> BF16] OPD_KL=0.1850 (-0.0015) | Top1=87.31% (+0.04%)",
-    "[L05 -> BF16] OPD_KL=0.1844 (-0.0021) | Top1=87.40% (+0.13%)",
     "[L06 -> BF16] OPD_KL=0.1791 (-0.0074) | Top1=87.38% (+0.11%)",
     "[L07 -> BF16] OPD_KL=0.1774 (-0.0091) | Top1=87.58% (+0.31%)",
     "[L08 -> BF16] OPD_KL=0.1755 (-0.0110) | Top1=87.59% (+0.32%)",
@@ -142,6 +136,12 @@
     "[L10 -> BF16] OPD_KL=0.1770 (-0.0095) | Top1=87.51% (+0.24%)",
     "[L11 -> BF16] OPD_KL=0.1706 (-0.0159) | Top1=87.73% (+0.46%)",
     "[L12 -> BF16] OPD_KL=0.1711 (-0.0154) | Top1=87.69% (+0.42%)",
-    "[L13 -> BF16] OPD_KL=0.1739 (-0.0126) | Top1=87.72% (+0.45%)"
+    "[L13 -> BF16] OPD_KL=0.1739 (-0.0126) | Top1=87.72% (+0.45%)",
+    "[L14 -> BF16] OPD_KL=0.1772 (-0.0093) | Top1=87.60% (+0.33%)",
+    "[L15 -> BF16] OPD_KL=0.1755 (-0.0110) | Top1=87.62% (+0.35%)",
+    "[L16 -> BF16] OPD_KL=0.1782 (-0.0083) | Top1=87.72% (+0.45%)",
+    "[L17 -> BF16] OPD_KL=0.1875 (+0.0010) | Top1=87.22% (-0.05%)",
+    "[L18 -> BF16] OPD_KL=0.1826 (-0.0039) | Top1=87.28% (+0.01%)",
+    "[L19 -> BF16] OPD_KL=0.1824 (-0.0041) | Top1=87.34% (+0.07%)"
   ]
 }
