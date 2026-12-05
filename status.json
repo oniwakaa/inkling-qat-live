@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T13:32:24.748416+00:00",
+  "updated_at": "2026-12-05T13:37:27.647799+00:00",
   "state": "RUNNING",
-  "overall_pct": 47.2,
-  "current_stage": "Gate 2 Sensitivity Sweep \u00b7 Caching 52.8GB teacher logits on 355 rollouts",
-  "elapsed_str": "1h 37m",
+  "overall_pct": 49.7,
+  "current_stage": "Gate 2 Sensitivity Sweep \u00b7 L01/23 \u00b7 dKL=-0.0015 \u00b7 dTop1=+0.00%",
+  "elapsed_str": "1h 42m",
   "eta_left_str": "~1.6h",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.79 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.88 spent this run",
   "gpu": {
-    "util_pct": 96,
-    "vram_used_gib": 57.5,
+    "util_pct": 98,
+    "vram_used_gib": 16.7,
     "vram_total_gib": 80.0,
-    "temp_c": 52,
-    "power_w": 291
+    "temp_c": 53,
+    "power_w": 293
   },
-  "throughput_str": "L0/24",
-  "throughput_sub": "A100-80GB 96% util \u00b7 57.5GB",
+  "throughput_str": "L2/24",
+  "throughput_sub": "A100-80GB 98% util \u00b7 16.7GB",
   "cu": {
-    "balance": 11.71,
+    "balance": 11.62,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -48,8 +48,8 @@
     {
       "name": "2. Gate 2 Teacher + 24L Sweep",
       "status": "running",
-      "pct": 15.0,
-      "detail": "Caching 52.8GB teacher logits on 355 rollouts"
+      "pct": 31.2,
+      "detail": "L01/23 \u00b7 dKL=-0.0015 \u00b7 dTop1=+0.00%"
     },
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
@@ -129,19 +129,19 @@
     }
   ],
   "log_tail": [
-    "Fetching 8 files:  25%|\u2588\u2588\u258c       | 2/8 [00:00<00:02,  2.41it/s]",
-    "Fetching 8 files:  50%|\u2588\u2588\u2588\u2588\u2588     | 4/8 [00:00<00:00,  5.26it/s]",
-    "Fetching 8 files:  62%|\u2588\u2588\u2588\u2588\u2588\u2588\u258e   | 5/8 [00:01<00:00,  4.09it/s]",
-    "Fetching 8 files:  88%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a | 7/8 [00:22<00:05,  5.11s/it]",
-    "=== GATE 2A: CACHING EXACT 52.8 GB TEACHER LOGITS ON M4 STUDENT ROLLOUTS ===",
-    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:41<00:00,  8.66s/it]",
-    "Fetching 8 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 8/8 [00:41<00:00,  5.22s/it]",
     "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
     "[opd-cache] 50/355 rollouts cached (70.7s)",
     "[opd-cache] 100/355 rollouts cached (140.7s)",
     "[opd-cache] 150/355 rollouts cached (210.3s)",
     "[opd-cache] 200/355 rollouts cached (279.8s)",
     "[opd-cache] 250/355 rollouts cached (349.6s)",
-    "[opd-cache] 300/355 rollouts cached (419.4s)"
+    "[opd-cache] 300/355 rollouts cached (419.4s)",
+    "[opd-cache] 350/355 rollouts cached (489.0s)",
+    "[opd-cache] 355/355 rollouts cached (496.0s)",
+    "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
+    "[BASE run1] OPD_KL=0.1865 Top1=87.27% | C0_KL=0.1773 Top1=85.43%",
+    "=== GATE 2B: SINGLE-LAYER EXACT BF16 SENSITIVITY SWEEP (L0..23) ===",
+    "[L00 -> BF16] OPD_KL=0.1853 (-0.0012) | Top1=87.32% (+0.05%)",
+    "[L01 -> BF16] OPD_KL=0.1850 (-0.0015) | Top1=87.27% (+0.00%)"
   ]
 }
