@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-05T15:42:23.968831+00:00",
+  "updated_at": "2026-12-05T15:47:25.025710+00:00",
   "state": "RUNNING",
-  "overall_pct": 85.5,
-  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 170/200 \u00b7 loss 0.0617 \u00b7 lr 3.57e-06 \u00b7 OPD KL 0.1321 (+0.95% T1)",
-  "elapsed_str": "3h 47m",
+  "overall_pct": 87.0,
+  "current_stage": "Gate 3 OPD JSD Training \u00b7 step 180/200 \u00b7 loss 0.1184 \u00b7 lr 2.73e-06 \u00b7 OPD KL 0.1321 (+0.95% T1)",
+  "elapsed_str": "3h 52m",
   "eta_left_str": "~45m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$4.17 spent this run",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$4.26 spent this run",
   "gpu": {
-    "util_pct": 98,
+    "util_pct": 99,
     "vram_used_gib": 40.1,
     "vram_total_gib": 80.0,
-    "temp_c": 56,
-    "power_w": 297
+    "temp_c": 58,
+    "power_w": 282
   },
   "throughput_str": "OPD KL 0.1321",
-  "throughput_sub": "A100-80GB 98% util \u00b7 40.1GB",
+  "throughput_sub": "A100-80GB 99% util \u00b7 40.1GB",
   "cu": {
-    "balance": 9.33,
+    "balance": 9.24,
     "rate_hr": 1.1,
     "est_run_total": 4.2
   },
@@ -54,8 +54,8 @@
     {
       "name": "3. Gate 3 OPD JSD Spine KD",
       "status": "running",
-      "pct": 85.0,
-      "detail": "step 170/200 \u00b7 loss 0.0617 \u00b7 lr 3.57e-06 \u00b7 OPD KL 0.1321 (+0.95% T1)"
+      "pct": 90.0,
+      "detail": "step 180/200 \u00b7 loss 0.1184 \u00b7 lr 2.73e-06 \u00b7 OPD KL 0.1321 (+0.95% T1)"
     },
     {
       "name": "4. Gate 4 Export & M4 Verify",
@@ -144,7 +144,6 @@
     }
   ],
   "log_tail": [
-    "[step  80/200 2579.3s] lr=1.90e-05 loss=0.0966 gnorm=0.39",
     "[step  90/200 2863.0s] lr=1.72e-05 loss=0.0718 gnorm=0.38",
     "[step 100/200 3146.5s] lr=1.53e-05 loss=0.0518 gnorm=0.25",
     "==> [EVAL step 100] OPD_KL=0.1333 Top1=89.00% (+0.81%) | C0_KL=0.1713 Top1=85.68% (+1.01%)",
@@ -157,6 +156,7 @@
     "==> [EVAL step 150] OPD_KL=0.1328 Top1=89.09% (+0.90%) | C0_KL=0.1684 Top1=85.78% (+1.11%) *BEST*",
     "[step 160/200 5153.0s] lr=4.70e-06 loss=0.1633 gnorm=0.45",
     "[step 170/200 5437.0s] lr=3.57e-06 loss=0.0617 gnorm=0.27",
-    "==> [EVAL step 175] OPD_KL=0.1321 Top1=89.14% (+0.95%) | C0_KL=0.1673 Top1=85.81% (+1.14%) *BEST*"
+    "==> [EVAL step 175] OPD_KL=0.1321 Top1=89.14% (+0.95%) | C0_KL=0.1673 Top1=85.81% (+1.14%) *BEST*",
+    "[step 180/200 5824.2s] lr=2.73e-06 loss=0.1184 gnorm=0.35"
   ]
 }
