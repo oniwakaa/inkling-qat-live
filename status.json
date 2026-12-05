@@ -1,307 +1,147 @@
 {
-  "updated_at": "2026-12-02T17:18:17.586061+00:00",
-  "state": "DONE",
-  "overall_pct": 100.0,
-  "current_stage": "ALL COMPLETE \u00b7 Local M4 256K Benchmarks Verified",
-  "elapsed_str": "35h 14m",
-  "eta_left_str": "0m",
-  "eta_finish_local": "100% Complete (0 CU/hr)",
+  "updated_at": "2026-12-05T13:08:06.469741+00:00",
+  "state": "RUNNING",
+  "overall_pct": 38.6,
+  "current_stage": "Gate 1B Thunder Harvest (Batch 2/2) \u00b7 st 1024/1792 \u00b7 done 96/195 \u00b7 1131ms/st \u00b7 172 tok/s \u00b7 54.5GB",
+  "elapsed_str": "1h 13m",
+  "eta_left_str": "~2.0h",
+  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$1.34 spent this run",
   "gpu": {
-    "util_pct": 0,
-    "vram_used_gib": 0.0,
-    "vram_total_gib": 95.6,
-    "temp_c": 0,
-    "power_w": 0
+    "util_pct": 84,
+    "vram_used_gib": 64.4,
+    "vram_total_gib": 80.0,
+    "temp_c": 49,
+    "power_w": 246
   },
-  "throughput_str": "NIAH 10/10 (298K)",
-  "throughput_sub": "HE 71.3% \u00b7 MBPP 69.7% \u00b7 11.34 GiB @ 298K",
+  "throughput_str": "172 tok/s",
+  "throughput_sub": "1131 ms/st \u00b7 54.5 GB",
   "cu": {
-    "balance": 70.23,
-    "rate_hr": 0.0,
-    "est_run_total": 92
+    "balance": 12.16,
+    "rate_hr": 1.1,
+    "est_run_total": 4.2
   },
   "matrix": [
     {
-      "name": "1a. P1 On-Policy Pool",
+      "name": "0. Red-Team Audit & Fixes",
       "status": "done",
       "pct": 100.0,
-      "detail": "verified on HF (run2_edited)"
+      "detail": "Fixed swa=512->1024, seq=4096, Stage5 ctrl, Q8 cfg"
     },
     {
-      "name": "1b. P1 FISH + Const-Chan",
+      "name": "0b. Gate 0 Local M4 ($0)",
       "status": "done",
       "pct": 100.0,
-      "detail": "64x4K FISH + rank-1 loop edit"
+      "detail": "run1 V4_clean beats run2 V2_clean (+15pt HE, 4x less loop); Stage5 a=0.5 killed"
     },
     {
-      "name": "1c. P1 Sparse Sweep",
+      "name": "1a. Harvest Batch 1 (run1)",
       "status": "done",
       "pct": 100.0,
-      "detail": "winner: combo_fish_k1400_s05_rank1_a2"
+      "detail": "160 rollouts (97/160 closed, 53.5GB, 42m)"
     },
     {
-      "name": "1d. P1 Gate S1 + NIAH",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "NIAH 8/8 \u00b7 HE 75.6% (4 lp) \u00b7 AIME 20%"
+      "name": "1b. Harvest Batch 2 (run1)",
+      "status": "running",
+      "pct": 57.1,
+      "detail": "st 1024/1792 \u00b7 done 96/195 \u00b7 1131ms/st \u00b7 172 tok/s \u00b7 54.5GB"
     },
     {
-      "name": "2a. P2 QAT L18..20",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.270\u21920.204 \u00b7 flip 0.119% (HF)"
+      "name": "2. Gate 2 Teacher + 24L Sweep",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "Waiting for Batch 2 harvest"
     },
     {
-      "name": "2b. P2 QAT L21..23",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.22358\u21920.19221 \u00b7 flip 0.106%"
+      "name": "3. Gate 3 OPD JSD Spine KD",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "50/50 OPD JSD_0.85 + chunk_00 (swa=1024, seq=4096)"
     },
     {
-      "name": "2c. P2 QAT L0..2",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.12941\u21920.21305 \u00b7 flip 0.073%"
-    },
-    {
-      "name": "2d. P2 QAT L3..5",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "KL 0.20685\u21920.18856 \u00b7 flip 0.082%"
-    },
-    {
-      "name": "2e. P2 Gate S2",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "Gate S2 complete"
-    },
-    {
-      "name": "3. Post-QAT Loop Elim",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "Winner: P2+P1b+Prime-Attn (AIME 30%, Think 6/7 0 lp)"
+      "name": "4. Gate 4 Export & M4 Verify",
+      "status": "pending",
+      "pct": 0.0,
+      "detail": "HE-20 + Math-5 + SWA + DFlash2 + 3d-bench"
     }
   ],
   "kl_history": [
     {
-      "stage": "s2_L21..23",
-      "step": 1,
-      "kl": 0.2236
-    },
-    {
-      "stage": "s2_L21..23",
-      "step": 10,
-      "kl": 0.1992
-    },
-    {
-      "stage": "s2_L21..23",
+      "stage": "v3_s4b",
       "step": 20,
-      "kl": 0.1994
+      "kl": 0.1908
     },
     {
-      "stage": "s2_L21..23",
-      "step": 30,
-      "kl": 0.1716
-    },
-    {
-      "stage": "s2_L21..23",
+      "stage": "v3_s4b",
       "step": 40,
-      "kl": 0.1838
+      "kl": 0.1798
     },
     {
-      "stage": "s2_L21..23",
-      "step": 50,
-      "kl": 0.1864
-    },
-    {
-      "stage": "s2_L21..23",
+      "stage": "v3_s4b",
       "step": 60,
-      "kl": 0.203
+      "kl": 0.1723
     },
     {
-      "stage": "s2_L21..23",
-      "step": 70,
-      "kl": 0.2013
-    },
-    {
-      "stage": "s2_L21..23",
+      "stage": "v3_s4b",
       "step": 80,
-      "kl": 0.199
-    },
-    {
-      "stage": "s2_L21..23",
-      "step": 90,
-      "kl": 0.2013
-    },
-    {
-      "stage": "s2_L21..23",
-      "step": 100,
-      "kl": 0.1372
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 1,
-      "kl": 0.1294
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 10,
-      "kl": 0.1988
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 20,
-      "kl": 0.2133
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 30,
-      "kl": 0.1866
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 40,
-      "kl": 0.1599
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 50,
-      "kl": 0.1858
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 60,
-      "kl": 0.1526
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 70,
-      "kl": 0.1841
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 80,
-      "kl": 0.2007
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 90,
-      "kl": 0.2684
-    },
-    {
-      "stage": "s2_L0..2",
-      "step": 100,
-      "kl": 0.2381
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 1,
-      "kl": 0.2069
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 10,
-      "kl": 0.2406
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 20,
-      "kl": 0.153
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 30,
-      "kl": 0.167
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 40,
-      "kl": 0.1924
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 50,
-      "kl": 0.221
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 60,
-      "kl": 0.2252
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 70,
-      "kl": 0.2289
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 80,
-      "kl": 0.1675
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 90,
-      "kl": 0.1976
-    },
-    {
-      "stage": "s2_L3..5",
-      "step": 100,
-      "kl": 0.195
+      "kl": 0.1713
     }
   ],
   "scoreboard": [
     {
-      "label": "Teacher BF16 (52.8 GB)",
-      "direct": "17/20",
-      "code": "4/4",
-      "think": "6/7",
-      "closed": "6/7",
-      "tool": "2/2"
+      "label": "Gate 0: V0 (QAT v2, Q8 attn)",
+      "direct": "SWA 7/8",
+      "code": "HE 71.3% full",
+      "think": "3d 56/100",
+      "closed": "78.5% cl",
+      "tool": "a=3.42"
     },
     {
-      "label": "C2 Base (6.28 GiB)",
-      "direct": "15/20",
-      "code": "HE 73.8%",
-      "think": "AIME 16.7%",
-      "closed": "AIME 25%",
-      "tool": "2/2"
+      "label": "Gate 0: V2_clean (run2, 0 KD)",
+      "direct": "SWA 8/8",
+      "code": "HE-20 35% (58% cl)",
+      "think": "Math-5 20%",
+      "closed": "4 HE lp",
+      "tool": "a=3.74"
     },
     {
-      "label": "P1 Gate S1 (Sparse Edit)",
-      "direct": "15/20",
-      "code": "HE 75.6%",
-      "think": "6/7 (0 lp)",
-      "closed": "NIAH 8/8",
-      "tool": "2/2"
+      "label": "Gate 0: V4_clean (run1, 0 KD)",
+      "direct": "SWA 8/8",
+      "code": "HE-20 50% (77% cl)",
+      "think": "Math-5 40%",
+      "closed": "1 HE lp",
+      "tool": "a=3.85"
     },
     {
-      "label": "Final QAT v2 + Prime-Attn",
-      "direct": "15/20",
-      "code": "Think 3/4",
-      "think": "6/7 (0 lp)",
-      "closed": "AIME 30% (60% cl)",
-      "tool": "2/2"
+      "label": "Gate 0: V3_kd (run2 + 80st KD)",
+      "direct": "SWA 8/8",
+      "code": "HE-20 70% (80% cl)",
+      "think": "Math-5 60%",
+      "closed": "3d 71/100",
+      "tool": "a=3.74"
     },
     {
-      "label": "Local M4 QAT v2 (4K med)",
-      "direct": "NIAH 10/10 (298K)",
-      "code": "HE 71.3% (78.5% cl)",
-      "think": "MBPP 69.7% (84.0% cl)",
-      "closed": "11.34 GiB @ 298K",
-      "tool": "25-26 T/s MTP"
+      "label": "Gate 0: V3_kd_a05 (Stage 5)",
+      "direct": "SWA 6/8 FAIL",
+      "code": "KILLED",
+      "think": "regressed",
+      "closed": "a=3.50",
+      "tool": "dropped"
     }
   ],
   "log_tail": [
-    "Stage A Winner: p2_plus_p1b_plus_prime_attn (AIME-30@16K: 9/30=30.0%, cl=15 [60%], lp=6)",
-    "Stage A Gate B: Direct 15/20 (Biz 12/13, 0 lp) | Think 6/7 (7/7 closed, 0 lp) | Tool 2/2 | Long 2/2",
-    "Stage B Unlikelihood REJECTED by zero-regression gate (AIME 0/30) -> reverted to Stage A winner",
-    "Verified on HF: run2_edited/sparse_edit/final_nonexpert_delta.safetensors (1,303.57 MB)",
-    "Colab VM STOPPED: 0 active sessions, 0.00 CU/hr, 70.23 CUs remaining",
-    "Local M4 MLX download & export in progress (0 CUs)...",
-    "Exported weights/inkling-2-mini-t5-g64-qat-v2 (7.1349 GiB) + verified 3/3 local M4 prompts (7.39 GiB peak)",
-    "Launched local M4 HumanEval + MBPP + NIAH 16K-256K (thinking=medium, 0 CUs)",
-    "Local M4 HumanEval (med, 4K): 117/164 (71.34%, closed 78.52%, 11 lp, 24.9 T/s)",
-    "Local M4 MBPP-Sanitized (med, 4K): 179/257 (69.65%, closed 84.04%, 31 lp, 26.0 T/s)",
-    "Local M4 NIAH 16K-256K (up to 298,106 tok): 10/10 (100.0%), 11.34 GiB peak, 9.21 T/s decode!"
+    "Fetching 50 files:   0%|          | 0/50 [00:00<?, ?it/s]",
+    "Fetching 50 files: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:00<00:00, 653.55it/s]",
+    "=== GATE 1B (THUNDER): ZERO-SYNC HIGH-BATCH HARVEST (288 prompts, B=224, base=run1) ===",
+    "[fast-eval] installed zero-copy GQA attention under eager mask path (cos>=0.99998)",
+    "[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.",
+    "[b1 st=  64/1792] done=  0/195 | 1284ms/st | agg=152 tok/s | vram=32.0GB",
+    "[b1 st= 128/1792] done=  4/195 | 1099ms/st | agg=177 tok/s | vram=34.6GB",
+    "[b1 st= 256/1792] done= 27/195 | 1021ms/st | agg=191 tok/s | vram=39.6GB",
+    "[b1 st= 384/1792] done= 49/195 | 1023ms/st | agg=191 tok/s | vram=44.7GB",
+    "[b1 st= 512/1792] done= 62/195 | 1042ms/st | agg=187 tok/s | vram=49.7GB",
+    "[b1 st= 640/1792] done= 73/195 | 1072ms/st | agg=182 tok/s | vram=51.6GB",
+    "[b1 st= 768/1792] done= 82/195 | 1095ms/st | agg=178 tok/s | vram=52.6GB",
+    "[b1 st= 896/1792] done= 91/195 | 1115ms/st | agg=175 tok/s | vram=53.5GB",
+    "[b1 st=1024/1792] done= 96/195 | 1131ms/st | agg=172 tok/s | vram=54.5GB"
   ]
 }
