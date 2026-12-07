@@ -1,167 +1,214 @@
 {
-  "updated_at": "2026-12-05T16:38:59.435360+00:00",
+  "updated_at": "2026-12-07T08:42:00+00:00",
   "state": "DONE",
   "overall_pct": 100.0,
-  "current_stage": "DONE",
-  "elapsed_str": "4h 43m",
+  "current_stage": "v6 Complete · HE-20 80% (16/20, 0 lp) · Math-5 100% · SWA 8/8 · 7.56 GiB",
+  "elapsed_str": "5h 43m (G4)",
   "eta_left_str": "0m",
-  "eta_finish_local": "Thunder ~$1.10/hr \u00b7 ~$5.21 spent this run",
+  "eta_finish_local": "Colab 0.00/hr · 0 VMs",
   "gpu": {
     "util_pct": 0,
     "vram_used_gib": 0.0,
-    "vram_total_gib": 80.0,
+    "vram_total_gib": 96.0,
     "temp_c": 0,
     "power_w": 0
   },
-  "throughput_str": "OPD KL 0.1322",
-  "throughput_sub": "A100-80GB 0% util \u00b7 0.0GB",
+  "kpis": {
+    "he20": "16/20 (80.0%)",
+    "he20_sub": "93.8% closed acc · 0 loops · 22.3 T/s (BF16 ceiling 18/20)",
+    "math_swa": "5/5 & 8/8 (100%)",
+    "math_swa_sub": "Math 26.9 T/s (0 lp) · SWA 10.0 tok (0 think leak)",
+    "size": "7.563 GiB"
+  },
+  "throughput_str": "C0 KL 0.1624",
+  "throughput_sub": "OPD KL 0.1170 (90.6% T1) · C0 86.2% T1 (All-Time Record)",
   "cu": {
-    "balance": 8.29,
+    "balance": 28.09,
     "rate_hr": 0.0,
-    "est_run_total": 4.2
+    "est_run_total": 109.4
   },
   "matrix": [
     {
-      "name": "0. Red-Team Audit & Fixes",
+      "name": "Gate 0 · M4 Causal Audit",
       "status": "done",
       "pct": 100.0,
-      "detail": "Fixed swa=512->1024, seq=4096, Stage5 ctrl, Q8 cfg"
+      "detail": "Isolated v5 R2 (75/25 + 1792 cap) poisoning; v5_r1 hit 6/6 on HE-6diag T=0.75"
     },
     {
-      "name": "0b. Gate 0 Local M4 ($0)",
+      "name": "Gate 1 · BF16 Teacher Ceiling",
       "status": "done",
       "pct": 100.0,
-      "detail": "run1 V4_clean beats run2 V2_clean (+15pt HE, 4x less loop); Stage5 a=0.5 killed"
+      "detail": "52.8 GB BF16: HE-20 18/20 (90%), HE-40 34/40 (85%), HE-6diag T=0.75 6/6 (100%); 3d-bench med hit 24.5K cap"
     },
     {
-      "name": "1a. Harvest Batch 1 (run1)",
+      "name": "Gate 2A · v6 R1 Closed OPD (120st)",
       "status": "done",
       "pct": 100.0,
-      "detail": "160 rollouts (97/160 closed, 53.5GB, 42m)"
+      "detail": "307/560 100%-closed rollouts (incl. 64 none) · C0_KL 0.2526→0.1652 (86.05% T1)"
     },
     {
-      "name": "1b. Harvest Batch 2 (run1)",
+      "name": "Gate 2B · v6 R2 Closed OPD (80st)",
       "status": "done",
       "pct": 100.0,
-      "detail": "355 total rollouts (~600K student CoT tok)"
+      "detail": "240/384 (62.5%) closed · 50/50 OPD/C0 · OPD_KL 0.1172 (90.5% T1) · C0_KL 0.1631"
     },
     {
-      "name": "2. Gate 2 Teacher + 24L Sweep",
+      "name": "Gate 3 · v6 SimPO Polish (40st)",
       "status": "done",
       "pct": 100.0,
-      "detail": "Top loop core: L11(-0.0159), L12(-0.0154), L09(-0.0147) -> q3_L9_11_12 OPD KL 0.1522 (+0.92% T1)"
+      "detail": "34 pairs (32 concise + 2 closure) · OPD_KL 0.1170 · C0_KL 0.1624 (86.2% T1) · 60% win"
     },
     {
-      "name": "3. Gate 3 OPD JSD Spine KD",
+      "name": "Gate 4 · M4 Export & Benchmarks",
       "status": "done",
       "pct": 100.0,
-      "detail": "OPD KL 0.1322 (Top1 89.08% +0.89%) \u00b7 C0 KL 0.1678"
-    },
-    {
-      "name": "4. Gate 4 Export & M4 Verify",
-      "status": "done",
-      "pct": 100.0,
-      "detail": "v4 7.59GiB: HE-20 75% (93.3% cl!), Math-5 80% (4/5, 0 lp), 27 T/s"
+      "detail": "7.563 GiB MLX · HE-20 16/20 (0 lp) · Math-5 5/5 · SWA 8/8 · 3d-bench low 16/20 auto (56/100)"
     }
   ],
   "kl_history": [
-    {
-      "stage": "v4_opd",
-      "step": 25,
-      "kl": 0.1396
-    },
-    {
-      "stage": "v4_opd",
-      "step": 50,
-      "kl": 0.1354
-    },
-    {
-      "stage": "v4_opd",
-      "step": 75,
-      "kl": 0.1342
-    },
-    {
-      "stage": "v4_opd",
-      "step": 100,
-      "kl": 0.1333
-    },
-    {
-      "stage": "v4_opd",
-      "step": 125,
-      "kl": 0.1329
-    },
-    {
-      "stage": "v4_opd",
-      "step": 150,
-      "kl": 0.1328
-    },
-    {
-      "stage": "v4_opd",
-      "step": 175,
-      "kl": 0.1321
-    },
-    {
-      "stage": "v4_opd",
-      "step": 200,
-      "kl": 0.1322
-    }
+    {"stage": "v6_base", "step": 0, "kl": 0.2526},
+    {"stage": "v6_r1", "step": 25, "kl": 0.1794},
+    {"stage": "v6_r1", "step": 50, "kl": 0.1703},
+    {"stage": "v6_r1", "step": 75, "kl": 0.1660},
+    {"stage": "v6_r1", "step": 100, "kl": 0.1652},
+    {"stage": "v6_r2", "step": 125, "kl": 0.1638},
+    {"stage": "v6_r2", "step": 175, "kl": 0.1629},
+    {"stage": "v6_simpo", "step": 200, "kl": 0.1623},
+    {"stage": "v6_simpo_q8", "step": 220, "kl": 0.1624}
   ],
   "scoreboard": [
     {
-      "label": "Gate 0: V0 (QAT v2, Q8 attn)",
-      "direct": "SWA 7/8",
-      "code": "HE 71.3% full",
-      "think": "3d 56/100",
-      "closed": "78.5% cl",
-      "tool": "a=3.42"
+      "label": "Upstream BF16 Teacher",
+      "size": "52.8 GiB",
+      "kl": "0.000 / 0.000",
+      "swa": "—",
+      "math": "—",
+      "he20": "18/20 (90% T=0)",
+      "bench3d": "Unclosed @24.5K (med)",
+      "tps": "Cloud G4"
     },
     {
-      "label": "Gate 0: V2_clean (run2, 0 KD)",
-      "direct": "SWA 8/8",
-      "code": "HE-20 35% (58% cl)",
-      "think": "Math-5 20%",
-      "closed": "4 HE lp",
-      "tool": "a=3.74"
+      "label": "v6 (q3_g64 + 4b emb + SimPO)",
+      "size": "7.56 / 8.70G",
+      "kl": "0.1170 / 0.1624",
+      "swa": "8/8 (100%, 0 leak)",
+      "math": "5/5 (100%, 0 lp)",
+      "he20": "16/20 (80%, 93.8% cl, 0 lp)",
+      "bench3d": "56/100 (low, 16/20 auto)*",
+      "tps": "22.3–26.9 T/s",
+      "hl": true
     },
     {
-      "label": "Gate 0: V4_clean (run1, 0 KD)",
-      "direct": "SWA 8/8",
-      "code": "HE-20 50% (77% cl)",
-      "think": "Math-5 40%",
-      "closed": "1 HE lp",
-      "tool": "a=3.85"
+      "label": "v5 (top512 q3_g128, R2 75/25)",
+      "size": "7.66 / 8.93G",
+      "kl": "0.1209 / 0.1666",
+      "swa": "8/8 (100%)",
+      "math": "5/5 (100%, 0 lp)",
+      "he20": "13/20 T.75 · 11/20 T0",
+      "bench3d": "Unclosed @24.5K (med)",
+      "tps": "15.4–24.1 T/s"
     },
     {
-      "label": "Gate 0: V3_kd (run2 + 80st KD)",
-      "direct": "SWA 8/8",
-      "code": "HE-20 70% (80% cl)",
-      "think": "Math-5 60%",
-      "closed": "3d 71/100",
-      "tool": "a=3.74"
+      "label": "v4 (whole q3_L9,11,12, 1-rd OPD)",
+      "size": "7.59 / 9.51G",
+      "kl": "0.1321 / 0.1675",
+      "swa": "7/8 (37.5% cl)",
+      "math": "4/5 (80%, 0 lp)",
+      "he20": "15/20 T0 (93.3% cl, 1 lp)",
+      "bench3d": "75/100 (med, 20/20 auto)",
+      "tps": "16.1–27.0 T/s"
     },
     {
-      "label": "FINAL V4_opd (run1+q3_9,11,12)",
-      "direct": "7.59 GiB",
-      "code": "HE-20 75% (93.3% cl!)",
-      "think": "Math-5 80% (0 lp!)",
-      "closed": "OPD KL 0.1321",
-      "tool": "27 T/s a=3.6-3.8"
+      "label": "v3 (run2 + 80st Fwd-KL)",
+      "size": "7.01 / 8.44G",
+      "kl": "— / 0.1713",
+      "swa": "8/8 (100%)",
+      "math": "3/5 (60%)",
+      "he20": "14/20 T0 (80% cl, 2 lp)",
+      "bench3d": "71/100 (16/20 auto)",
+      "tps": "16.8–33.9 T/s"
+    },
+    {
+      "label": "QAT v2 (run2, 0 KD)",
+      "size": "6.96 / 8.43G",
+      "kl": "—",
+      "swa": "8/8 (100%)",
+      "math": "1/5 (20%)",
+      "he20": "7/20 T0 (58% cl, 4 lp)",
+      "bench3d": "56/100 (16/20 auto)",
+      "tps": "29.9–36.5 T/s"
+    }
+  ],
+  "gallery_3d": [
+    {
+      "id": "inkling-2-mini-v6",
+      "label": "Inkling-2-Mini v6 (7.56 GiB · effort=low)",
+      "total": 56,
+      "auto": 16,
+      "sub": "S7 G4 C9 M10 A10",
+      "meshes": 113,
+      "tris": "9,930",
+      "featured": true,
+      "note": "Untouched 1-shot effort=low (9.3K tok, 250 LOC, 8.4m, 18.7 T/s, 0 errors). Note: at effort=medium seed=7, BOTH 52.8GB BF16 teacher and v6 hit 24.5K cap in thinking. Low effort rendered cleanly with CanvasTexture stripes/siding & smoke, but has floating tier-4 gap, tilted foam ring, and buried pines."
+    },
+    {
+      "id": "inkling-2-mini-v4",
+      "label": "Inkling-2-Mini v4 (7.59 GiB · effort=med)",
+      "total": 75,
+      "auto": 20,
+      "sub": "S10 G8 C13 M12 A12",
+      "meshes": 131,
+      "tris": "10,462",
+      "note": "Untouched 1-shot effort=medium (18.2K tok, 648 LOC, 19m, 16.1 T/s, 9.51 GiB). First Inkling to hit 20/20 auto; CanvasTexture stripes/siding, copper cupola, flickering lights."
+    },
+    {
+      "id": "bonsai-2.5-27b",
+      "label": "Bonsai 2.5 27B (5.94 GiB · budget-forced)",
+      "total": 80,
+      "auto": 20,
+      "sub": "S10 G10 C14 M13 A13",
+      "meshes": 183,
+      "tris": "8,406",
+      "note": "27B dense 1.6-bit MLX (24.3K tok w/ </think> budget-forcing, ~45m, 6.7–9.5 T/s). 5 CanvasTextures, Fresnel lens, lofted rowboat, grounded cottage & 5 pines."
+    },
+    {
+      "id": "antigravity",
+      "label": "Antigravity (Frontier Cloud Reference)",
+      "total": 90,
+      "auto": 20,
+      "sub": "S14 G13 C15 M14 A14",
+      "meshes": 205,
+      "tris": "11,810",
+      "note": "Frontier cloud upper bound: 20/20 auto, crisp silhouette, strong lighthouse/cottage/pier/rowboat/pines/materials/beacon."
+    },
+    {
+      "id": "inkling-2-mini-v3",
+      "label": "Inkling-2-Mini v3 (7.01 GiB · Fwd-KL)",
+      "total": 71,
+      "auto": 16,
+      "sub": "S12 G8 C13 M11 A11",
+      "meshes": 94,
+      "tris": "6,820",
+      "note": "1-shot effort=medium (522 LOC, 16.8 T/s). Solid tapered tower & pier inside rim; pilings dipped to y=-1.245 (missed bounds_ok)."
+    },
+    {
+      "id": "inkling-2-mini",
+      "label": "Inkling-2-Mini QAT v2 (6.96 GiB · Base)",
+      "total": 56,
+      "auto": 16,
+      "sub": "S7 G3 C11 M10 A9",
+      "meshes": 111,
+      "tris": "7,132",
+      "note": "Pre-OPD QAT v2 baseline: floating lantern/windows, overhanging cottage, sideways rowboat."
     }
   ],
   "log_tail": [
-    "Validating                    :           |   0%",
-    "Validating                    :           |   0%",
-    "...n1_spine_bf16.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB",
-    "Validating                    :           |   0%",
-    "...n1_spine_bf16.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB",
-    "Validating                    :           |   0%",
-    "...n1_spine_bf16.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%",
-    "Processing Files (1 / 1)      : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB, 72.2MB/s",
-    "New Data Upload               : 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB, 72.2MB/s",
-    "Validating                    : \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 100%",
-    "...n1_spine_bf16.safetensors: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 1.41GB / 1.41GB",
-    "[hf-sync] pushed 2 file(s) -> oniwaka/inkling-2-mini-t5-g64-qat-staging",
-    "==> SAVED & UPLOADED v4_opd_run1_spine_bf16.safetensors | Q8 OPD_KL=0.1321 Top1=89.1% | C0_KL=0.1675"
+    "[Colab G4 96GB] V6 PIPELINE COMPLETE (EXIT RC: 0, 5h43m) -> Colab stopped (0.00 CU/hr, 28.09 CUs left)",
+    "[BF16 Ceiling] HE-20 T=0: 18/20 (90.0%) | HE-40 T=0: 34/40 (85.0%) | HE-6diag T=0.75: 6/6 (100%) | 3d-bench med: hit 24.5K cap",
+    "[v6 Q8 Parity] OPD_KL=0.1170 (90.59% T1) | C0_KL=0.1624 (86.20% T1, ALL-TIME RECORD) | trKL=0.0000 | SimPO 60% win",
+    "[M4 Export] weights/inkling-2-mini-t5-g64-v6/model.safetensors = 7.563 GiB (top-512 q3_g64 + 4-bit embed_tokens)",
+    "[M4 Gate 4A] Math-5 (T=0): 5/5 (100%, 0 lp, 1456 tok, 26.9 T/s, 8.37 GiB) | SWA-863 (none): 8/8 (100%, 10.0 tok, 0 leak)",
+    "[M4 Gate 4B] HE-20 (T=0.75): 16/20 (80.0% ALL-TIME RECORD, 93.8% closed acc, 0 loops, 22.3 T/s, 8.70 GiB) — solved HE/32,39,93!",
+    "[M4 Gate 4C] 3d-bench v6: effort=medium hit 24.5K cap (matching 52.8GB BF16); effort=low seed=42 closed 9.3K tok (16/20 auto, 56/100)"
   ]
 }
